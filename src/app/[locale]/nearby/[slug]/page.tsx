@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import { hasLocale } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
@@ -7,6 +8,7 @@ import Footer from '@/components/Footer';
 import NearbyPlaces from '@/components/NearbyPlaces';
 import { routing } from '@/i18n/routing';
 import { copy } from '@/nearby/labels';
+import { guideLabels } from '@/nearby/guide-labels';
 import { visitFee, visitHours } from '@/nearby/visit-details';
 import { directions, localizedPath, nearbyAlternates, placePath, places, siteOrigin } from '@/nearby/places';
 
@@ -41,12 +43,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+function GuideSection({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="space-y-3">
+      <h2 className="font-display text-2xl font-semibold">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
 export default async function AttractionPage({ params }: Props) {
   const { locale, place } = await getPlace(params);
   setRequestLocale(locale);
   const t = copy[locale];
+  const guide = guideLabels[locale];
   const name = place.name[locale];
-  const { history, walk, photoTip, tip } = place.text[locale];
+  const { history, walk, photoTip, tip, planning } = place.text[locale];
   const map = directions(place);
   const nearbyPath = localizedPath(locale, '/nearby');
   const fees = visitFee(place.slug, locale, t.fees[place.access]);
@@ -55,8 +67,26 @@ export default async function AttractionPage({ params }: Props) {
     .filter((item) => item.area === place.area && item.slug !== place.slug)
     .sort((first, second) => Number(second.stop === place.stop) - Number(first.stop === place.stop))
     .slice(0, 3);
-  const faq = [[t.feeQuestion, fees], [t.arrivalQuestion, place.stop], [t.tipQuestion, tip]];
-  const facts = [[t.address, place.address], [t.operator, place.operator], [t.hours, hours], [t.tickets, fees], [t.arrival, place.stop]];
+  const transit = guide.startAt(place.stop);
+  const next = related[0];
+  const nextLabel = next ? guide.pairWith(next.name[locale]) : t.all;
+  const nextPath = next ? localizedPath(locale, placePath(next)) : nearbyPath;
+  const faq = [
+    { question: guide.whenQuestion, answer: hours, source: place.source },
+    { question: t.feeQuestion, answer: fees, source: place.source },
+    { question: t.arrivalQuestion, answer: transit, source: map },
+    { question: guide.shortQuestion, answer: planning },
+    { question: t.tipQuestion, answer: tip },
+    { question: guide.photoQuestion, answer: photoTip },
+    { question: guide.nextQuestion, answer: nextLabel, source: nextPath },
+  ];
+  const facts = [
+    [guide.localName, place.name.da],
+    [t.address, place.address],
+    [t.operator, place.operator],
+    [guide.area, t.areas[place.area]],
+    [t.arrival, place.stop],
+  ];
   const canonical = nearbyAlternates(locale, placePath(place)).canonical;
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -85,8 +115,12 @@ export default async function AttractionPage({ params }: Props) {
             <a href={nearbyPath} className="text-sm underline">← {t.nearby}</a>
             <h1 className="mt-4 text-4xl font-semibold wrap-break-word sm:text-5xl">{name}</h1>
             <p className="mt-4 max-w-2xl text-lg text-white/90">{history}</p>
-            <p className="mt-4 text-sm text-white/90">{place.address}</p>
-            <a className="mt-5 inline-block rounded-md bg-white px-4 py-2 text-sm font-semibold text-nature-800" href={map}>{t.map} ↗</a>
+            <p className="mt-4 max-w-2xl text-sm text-white/90">{hours}</p>
+            <p className="mt-2 text-sm text-white/90">{place.address}</p>
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <a className="rounded-md bg-white px-4 py-2 text-sm font-semibold text-nature-800" href={map}>{t.map} ↗</a>
+              <a className="rounded-md border border-white/70 px-4 py-2 text-sm font-semibold" href={map}>{guide.reviewsLink} ↗</a>
+            </div>
           </div>
         </div>
         {place.photo && (
@@ -97,10 +131,25 @@ export default async function AttractionPage({ params }: Props) {
             {' · '}{t.photoResize}
           </p>
         )}
-        <article className="mx-auto max-w-4xl space-y-10 px-6 py-10">
-          <section className="space-y-4">
-            <h2 className="text-2xl font-semibold">{t.visit}</h2>
+        <article className="mx-auto max-w-4xl space-y-9 px-6 py-10 leading-relaxed sm:space-y-11">
+          <GuideSection title={guide.discover}>
+            <p>{planning}</p>
+          </GuideSection>
+          <GuideSection title={guide.advice}>
             <p>{tip}</p>
+            <a href={nextPath} className="underline" style={{ color: 'var(--accent)' }}>{nextLabel}</a>
+          </GuideSection>
+          <GuideSection title={guide.highlights}>
+            <ul className="grid gap-3 sm:grid-cols-2">
+              <li className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>{walk}</li>
+              <li className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>{photoTip}</li>
+            </ul>
+          </GuideSection>
+          <GuideSection title={guide.about}>
+            <p><strong>{t.operator}</strong> · {place.operator}</p>
+            <p>{history}</p>
+          </GuideSection>
+          <GuideSection title={guide.basic}>
             <dl className="divide-y rounded-xl border px-4" style={{ background: 'var(--card-bg)', borderColor: 'var(--border-color)' }}>
               {facts.map(([label, value]) => (
                 <div key={label} className="grid gap-1 py-3 sm:grid-cols-[11rem_1fr]" style={{ borderColor: 'var(--border-color)' }}>
@@ -109,30 +158,54 @@ export default async function AttractionPage({ params }: Props) {
                 </div>
               ))}
             </dl>
+          </GuideSection>
+          <GuideSection title={t.hours}>
+            <p>{hours}</p>
             <a href={place.source} className="inline-block underline" style={{ color: 'var(--accent)' }}>{t.source} ↗</a>
-          </section>
-          <section className="space-y-3">
-            <h2 className="text-2xl font-semibold">{t.route}</h2>
+          </GuideSection>
+          <GuideSection title={t.tickets}>
+            <p>{fees}</p>
+          </GuideSection>
+          <GuideSection title={t.arrival}>
+            <p>{transit}</p>
+          </GuideSection>
+          <GuideSection title={guide.experience}>
+            <p>{history}</p>
+            <p>{walk}</p>
+          </GuideSection>
+          <GuideSection title={t.route}>
             <ol className="list-decimal space-y-2 pl-6">
-              <li>{t.arrival} · {place.stop}</li>
+              <li>{transit}</li>
               <li>{walk}</li>
-              <li>{t.photo} · {photoTip}</li>
+              <li>{photoTip}</li>
+              <li><a className="underline" href={nextPath}>{nextLabel}</a></li>
             </ol>
-          </section>
-          <section className="space-y-3">
-            <h2 className="text-2xl font-semibold">{t.faq}</h2>
-            {faq.map(([question, answer]) => (
+          </GuideSection>
+          <GuideSection title={guide.etiquette}>
+            <p>{tip}</p>
+          </GuideSection>
+          <GuideSection title={t.photo}>
+            <p>{photoTip}</p>
+          </GuideSection>
+          <GuideSection title={guide.stay}>
+            <p>{guide.stayByArea[place.area]}</p>
+          </GuideSection>
+          <GuideSection title={t.faq}>
+            {faq.map(({ question, answer, source }) => (
               <details className="rounded-lg border p-4" key={question} style={{ borderColor: 'var(--border-color)' }}>
                 <summary className="cursor-pointer font-semibold">{question}</summary>
-                <p className="mt-2">{answer}</p>
+                <p className="mt-2">{source ? <a className="underline" href={source}>{answer}</a> : answer}</p>
               </details>
             ))}
-          </section>
-          <section className="space-y-2">
-            <h2 className="text-2xl font-semibold">{t.arrival}</h2>
+          </GuideSection>
+          <GuideSection title={guide.reviews}>
+            <p>{guide.reviewTip}</p>
+            <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{guide.reviewsLink} ↗</a>
+          </GuideSection>
+          <GuideSection title={guide.directions}>
             <p>{place.address} · {place.stop}</p>
             <a href={map} className="underline" style={{ color: 'var(--accent)' }}>{t.map} ↗</a>
-          </section>
+          </GuideSection>
           {related.length > 0 && <NearbyPlaces locale={locale} list={related} heading={t.related} />}
           <a className="inline-block underline" href={nearbyPath} style={{ color: 'var(--accent)' }}>{t.all} →</a>
         </article>

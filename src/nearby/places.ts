@@ -4,7 +4,7 @@ import data from './places.json';
 export type Access = 'museum' | 'freeMuseum' | 'garden' | 'outdoor' | 'church' | 'event' | 'civic' | 'towerChurch' | 'market';
 export type Area = 'gardens' | 'harbour' | 'oldTown' | 'water';
 
-type VisitCopy = { history: string; walk: string; photoTip: string; tip: string };
+type VisitCopy = { history: string; walk: string; photoTip: string; tip: string; planning: string };
 type Photo = { url: string; source: string; author: string; license: string; licenseUrl: string; width: number; height: number };
 
 export type Place = {

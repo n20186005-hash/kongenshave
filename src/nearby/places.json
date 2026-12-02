@@ -27,25 +27,29 @@
         "history": "Christian IV built this Dutch Renaissance castle as a royal retreat. Inside, compare the slender towers outside with the ceremonial interiors and the Crown Jewels below ground.",
         "walk": "Enter from Øster Voldgade, work through the historic rooms, then follow the treasury signs before returning to the garden.",
         "photoTip": "Frame the castle from the garden path across the moat, with a little room above the copper spires.",
-        "tip": "Reserve the interior for a separate stop from the free King’s Garden. The castle rooms and treasury are on different levels."
+        "tip": "Reserve the interior for a separate stop from the free King’s Garden. The castle rooms and treasury are on different levels.",
+        "planning": "Start with the rooms upstairs and save time for the treasury below. The castle’s stairs make it a different outing from a stroll in the garden."
       },
       "da": {
         "history": "Christian IV opførte renæssanceslottet som lystslot. De slanke tårne, de kongelige rum og kronjuvelerne i kælderen fortæller hver sin del af historien.",
         "walk": "Gå ind fra Øster Voldgade, se de historiske rum, og følg derefter skiltningen til skatkammeret.",
         "photoTip": "Fotografér slottet fra havestien på den anden side af voldgraven, med luft over tårnspirene.",
-        "tip": "Sæt særskilt tid af til slottet og den gratis Kongens Have. Skatkammeret og de øvrige rum ligger på forskellige etager."
+        "tip": "Sæt særskilt tid af til slottet og den gratis Kongens Have. Skatkammeret og de øvrige rum ligger på forskellige etager.",
+        "planning": "Sæt tid af til gemakkerne ovenpå og skatkammeret nedenunder. Slottets trapper gør besøget til en anden etape end turen i haven."
       },
       "zh": {
         "history": "克里斯蒂安四世把这座荷兰文艺复兴式城堡用作皇家行宫。花园里的铜尖塔、楼上的礼仪厅和地下的王冠珠宝各有看点。",
         "walk": "从 Øster Voldgade 一侧进宫，先看历史房间，再按指示去宝库，最后回到国王花园。",
         "photoTip": "在护城河对面的园路取景，为铜绿尖塔留出上方空间。",
-        "tip": "城堡需要单独购票。宫室与宝库分处不同楼层，建议与免费花园分开安排时间。"
+        "tip": "城堡需要单独购票。宫室与宝库分处不同楼层，建议与免费花园分开安排时间。",
+        "planning": "先留时间看楼上的宫室，再下到宝库。宫内要走楼梯，带婴儿车可把园林与宫殿分成两段安排。"
       },
       "de": {
         "history": "Christian IV. ließ das Schloss im Stil der niederländischen Renaissance als Rückzugsort bauen. Auf die schlanken Türme folgen prächtige Räume und die Kronjuwelen im Untergeschoss.",
         "walk": "Betritt das Schloss von Øster Voldgade, besichtige die historischen Räume und folge dann den Schildern zur Schatzkammer.",
         "photoTip": "Fotografiere vom Gartenweg über den Graben und lass über den kupfernen Turmspitzen Platz.",
-        "tip": "Plane das Schloss getrennt vom kostenlosen Königsgarten. Die Räume und die Schatzkammer liegen auf verschiedenen Ebenen."
+        "tip": "Plane das Schloss getrennt vom kostenlosen Königsgarten. Die Räume und die Schatzkammer liegen auf verschiedenen Ebenen.",
+        "planning": "Plane zuerst die Gemächer und dann die Schatzkammer im Untergeschoss. Die Treppen machen den Schlossbesuch zu einer eigenen Etappe neben dem Garten."
       }
     }
   },
@@ -62,7 +66,7 @@
     "operator": "Statens Naturhistoriske Museum · Københavns Universitet",
     "access": "garden",
     "area": "gardens",
-    "source": "https://www.visitcopenhagen.com/copenhagen/planning/the-botanical-garden-gdk422317",
+    "source": "https://snm.dk/en/opening-hours",
     "photo": {
       "url": "/nearby/botanical-garden.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Botanical_Garden,_Copenhagen.jpg",
@@ -77,25 +81,29 @@
         "history": "The university garden is a living plant collection. The nineteenth-century Palm House rises over outdoor beds arranged by plant groups and growing conditions.",
         "walk": "Enter on Gothersgade, circle the pond and plant beds, then decide whether to visit the Palm House.",
         "photoTip": "Shoot across the water toward the greenhouse, using the shoreline to lead the eye.",
-        "tip": "The outdoor garden and Palm House have different hours and admission arrangements."
+        "tip": "The outdoor garden and Palm House have different hours and admission arrangements.",
+        "planning": "If you have time for only one loop, walk around the pond for the Palm House view. For a longer visit, add the glasshouse as its own ticketed stop."
       },
       "da": {
         "history": "Universitetets have er en levende plantesamling. Palmehuset fra 1800-tallet rager op over bede med planter fra forskellige voksesteder.",
         "walk": "Gå ind fra Gothersgade, tag en runde om søen, og beslut derefter, om du vil ind i Palmehuset.",
         "photoTip": "Brug søbredden som linje i billedet, når du fotograferer væksthuset over vandet.",
-        "tip": "Den udendørs have og Palmehuset har forskellige åbningstider og adgangsregler."
+        "tip": "Den udendørs have og Palmehuset har forskellige åbningstider og adgangsregler.",
+        "planning": "Har du kun tid til én runde, så gå rundt om søen med udsigt til Palmehuset. Tilføj væksthuset med særskilt billet, hvis du har mere tid."
       },
       "zh": {
         "history": "这座大学植物园收集和栽培活体植物。十九世纪的棕榈温室俯瞰按植物类群和生长环境布置的室外种植区。",
         "walk": "从 Gothersgade 入园，绕池塘走一圈，再看当天是否适合进棕榈温室。",
         "photoTip": "隔水把温室拍进画面，以池岸线引导视线。",
-        "tip": "室外园区与棕榈温室的时间、收费规则不同，出发前分别查看。"
+        "tip": "室外园区与棕榈温室的时间、收费规则不同，出发前分别查看。",
+        "planning": "时间只够走一圈，就绕池塘看棕榈温室的全景。时间宽裕，再把温室单独排进路线。"
       },
       "de": {
         "history": "Der Universitätsgarten beherbergt eine lebende Pflanzensammlung. Das Palmenhaus aus dem 19. Jahrhundert überragt Beete, die nach Pflanzengruppen und Standort geordnet sind.",
         "walk": "Geh von der Gothersgade hinein, umrunde den Teich und entscheide dann, ob du das Palmenhaus besuchst.",
         "photoTip": "Fotografiere über das Wasser und nutze das Ufer als Linie zum Gewächshaus.",
-        "tip": "Für Freigelände und Palmenhaus gelten unterschiedliche Öffnungszeiten und Eintrittsregeln."
+        "tip": "Für Freigelände und Palmenhaus gelten unterschiedliche Öffnungszeiten und Eintrittsregeln.",
+        "planning": "Für eine kurze Runde geh um den Teich mit Blick auf das Palmenhaus. Für einen längeren Besuch ergänze das Gewächshaus als eigene Station mit Eintritt."
       }
     }
   },
@@ -127,25 +135,29 @@
         "history": "Denmark’s national gallery spans centuries of Danish and international art. A bright passage connects the historic building with its modern extension.",
         "walk": "Start with the Danish and Nordic galleries, cross the sculpture street and pick one temporary exhibition if time allows.",
         "photoTip": "Use the forecourt for the historic facade and look down the glazed passage for an interior architectural view.",
-        "tip": "Choose a collection before arriving. The museum is easy to combine with the adjacent Østre Anlæg park."
+        "tip": "Choose a collection before arriving. The museum is easy to combine with the adjacent Østre Anlæg park.",
+        "planning": "Choose one collection before entering. Start with Danish painting for context, then cross into the modern wing to compare how the building and the art both change."
       },
       "da": {
         "history": "Statens Museum for Kunst viser dansk og international kunst fra flere århundreder. Den lyse skulpturgade forbinder den ældre bygning med tilbygningen.",
         "walk": "Begynd med den danske og nordiske kunst, kryds skulpturgaden, og vælg en særudstilling, hvis tiden rækker.",
         "photoTip": "Tag et billede af den historiske facade fra forpladsen og af glasgangen fra en af enderne.",
-        "tip": "Vælg en samling på forhånd. Kombinér eventuelt besøget med en tur i Østre Anlæg."
+        "tip": "Vælg en samling på forhånd. Kombinér eventuelt besøget med en tur i Østre Anlæg.",
+        "planning": "Vælg én samling på forhånd. Begynd med dansk maleri, og fortsæt til den moderne fløj for at sammenligne både kunst og bygning."
       },
       "zh": {
         "history": "丹麦国家美术馆收藏跨越多个世纪的丹麦与国际艺术。采光明亮的长廊把旧馆和现代扩建部分连在一起。",
         "walk": "先看丹麦与北欧藏品，穿过雕塑长廊，有余时再选一场临展。",
         "photoTip": "从前庭拍历史立面，进馆后可从玻璃长廊的一端取景。",
-        "tip": "提前选定感兴趣的展区。出馆后可以直接接着走旁边的 Østre Anlæg 公园。"
+        "tip": "提前选定感兴趣的展区。出馆后可以直接接着走旁边的 Østre Anlæg 公园。",
+        "planning": "进馆前先选一个重点。想了解丹麦艺术就从绘画看起，再走到现代馆，对比展品和建筑空间的变化。"
       },
       "de": {
         "history": "Die Nationalgalerie zeigt dänische und internationale Kunst aus mehreren Jahrhunderten. Eine helle Passage verbindet Altbau und moderne Erweiterung.",
         "walk": "Beginne bei der dänischen und nordischen Kunst, durchquere die Skulpturenstraße und wähle bei genügend Zeit eine Sonderausstellung.",
         "photoTip": "Nimm die historische Fassade vom Vorplatz und die Glaspassage von einem ihrer Enden auf.",
-        "tip": "Such dir vorab eine Sammlung aus. Der angrenzende Park Østre Anlæg eignet sich für einen Spaziergang danach."
+        "tip": "Such dir vorab eine Sammlung aus. Der angrenzende Park Østre Anlæg eignet sich für einen Spaziergang danach.",
+        "planning": "Wähle vorab eine Sammlung. Beginne mit dänischer Malerei und wechsle dann in den modernen Flügel, um Kunst und Architektur zu vergleichen."
       }
     }
   },
@@ -177,25 +189,29 @@
         "history": "Tobacco manufacturer Heinrich Hirschsprung and his wife Pauline assembled the Danish art collection behind this small museum. Look for the Skagen painters and their treatment of coastal light.",
         "walk": "Enter from Stockholmsgade, take in the nineteenth-century paintings room by room, then stroll the park edge.",
         "photoTip": "From the path outside, give the low facade space between the trees.",
-        "tip": "The collection makes a compact second stop after SMK. Check stroller and bag rules before arriving."
+        "tip": "The collection makes a compact second stop after SMK. Check stroller and bag rules before arriving.",
+        "planning": "Slow down at the Skagen paintings. Compare how the painters use bright outdoor light and the softer light inside a room before moving on."
       },
       "da": {
         "history": "Tobaksfabrikanten Heinrich Hirschsprung og hans kone Pauline samlede den danske kunst i det lille museum. Læg mærke til, hvordan skagensmalerne malede lyset ved kysten.",
         "walk": "Gå ind fra Stockholmsgade, se malerierne fra 1800-tallet rum for rum, og gå en tur langs parken bagefter.",
         "photoTip": "Fra stien står den lave facade fint indrammet af træerne.",
-        "tip": "Samlingsmuseet passer godt efter et besøg på SMK. Tjek reglerne for klapvogne og tasker."
+        "tip": "Samlingsmuseet passer godt efter et besøg på SMK. Tjek reglerne for klapvogne og tasker.",
+        "planning": "Brug god tid ved skagensmalerne. Sammenlign det kraftige udelys med det bløde lys i stuerne."
       },
       "zh": {
         "history": "烟草商人海因里希·赫希施普龙与妻子保琳收藏的丹麦艺术是展馆的基础。特别值得比较斯卡恩画家处理海岸光线的方法。",
         "walk": "从 Stockholmsgade 入馆，按房间看十九世纪画作，出门后沿公园边走。",
         "photoTip": "从园路上拍矮而宽的正面，让两侧的树木留在画面里。",
-        "tip": "与国家美术馆连游时可将这个小馆作为第二站。带童车或大包先查寄存与借用规则。"
+        "tip": "与国家美术馆连游时可将这个小馆作为第二站。带童车或大包先查寄存与借用规则。",
+        "planning": "看到斯卡恩画派时放慢脚步。对照室外强光和室内柔光的处理，看完这一组再离开。"
       },
       "de": {
         "history": "Der Tabakunternehmer Heinrich Hirschsprung und seine Frau Pauline trugen diese dänische Kunstsammlung zusammen. Besonders sehenswert ist der Umgang der Skagen-Maler mit dem Küstenlicht.",
         "walk": "Geh von der Stockholmsgade hinein, sieh dir die Gemälde des 19. Jahrhunderts Raum für Raum an und spaziere am Parkrand weiter.",
         "photoTip": "Rücke die niedrige Fassade vom Weg aus zwischen die Bäume.",
-        "tip": "Das kleine Museum passt gut nach dem SMK. Regeln für Kinderwagen und Taschen vorher prüfen."
+        "tip": "Das kleine Museum passt gut nach dem SMK. Regeln für Kinderwagen und Taschen vorher prüfen.",
+        "planning": "Nimm dir Zeit für die Skagen-Malerei. Vergleiche helles Licht im Freien mit weicherem Licht im Innenraum."
       }
     }
   },
@@ -227,25 +243,29 @@
         "history": "C. L. David’s former townhouse holds Islamic art, European decorative arts and Danish painting. Manuscripts, ceramics and metalwork reward a slow look at their surfaces.",
         "walk": "Start with the Islamic collection, then make time for the smaller rooms in the townhouse before crossing to the garden.",
         "photoTip": "Photograph the townhouse front from the garden side of Kronprinsessegade.",
-        "tip": "Admission is free. Check the museum guidance before bringing children or large bags."
+        "tip": "Admission is free. Check the museum guidance before bringing children or large bags.",
+        "planning": "Pick one material to follow through the Islamic collection, such as ceramics or manuscripts. The smaller rooms reward a slower pace."
       },
       "da": {
         "history": "C. L. Davids tidligere byhus rummer islamisk kunst, europæisk kunsthåndværk og dansk maleri. Se især på detaljerne i manuskripter, keramik og metalarbejde.",
         "walk": "Begynd i den islamiske samling, og fortsæt gennem byhusets mindre rum, før du krydser gaden til haven.",
         "photoTip": "Fotografér facaden fra havesiden af Kronprinsessegade.",
-        "tip": "Der er gratis adgang. Læs museets råd om børn og store tasker inden besøget."
+        "tip": "Der er gratis adgang. Læs museets råd om børn og store tasker inden besøget.",
+        "planning": "Følg ét materiale i den islamiske samling, for eksempel keramik eller håndskrifter. De små rum fortjener god tid."
       },
       "zh": {
         "history": "大卫原来的城市住宅收藏伊斯兰艺术、欧洲工艺和丹麦绘画。手抄本、陶器与金属器适合近看纹样和表面。",
         "walk": "先看伊斯兰艺术，再逛住宅格局较小的展室，出门穿过街道就到花园。",
         "photoTip": "站在 Kronprinsessegade 的花园侧，朝住宅正面取景。",
-        "tip": "博物馆免费开放。携带孩子或大件行李前可先查参观守则。"
+        "tip": "博物馆免费开放。携带孩子或大件行李前可先查参观守则。",
+        "planning": "在伊斯兰艺术展中挑一条线索，例如陶瓷或手稿。展厅不大，放慢脚步更能看出工艺细节。"
       },
       "de": {
         "history": "Im ehemaligen Stadthaus von C. L. David findest du islamische Kunst, europäisches Kunsthandwerk und dänische Malerei. Manuskripte, Keramik und Metallarbeiten lohnen einen genauen Blick.",
         "walk": "Beginne bei der islamischen Sammlung, besuche die kleineren Räume und geh danach über die Straße in den Garten.",
         "photoTip": "Nimm die Fassade von der Gartenseite der Kronprinsessegade auf.",
-        "tip": "Der Eintritt ist frei. Hinweise für Kinder und größere Taschen stehen beim Museum."
+        "tip": "Der Eintritt ist frei. Hinweise für Kinder und größere Taschen stehen beim Museum.",
+        "planning": "Verfolge in der islamischen Sammlung ein Material, etwa Keramik oder Handschriften. Die kleinen Räume lohnen sich für einen ruhigen Besuch."
       }
     }
   },
@@ -262,7 +282,7 @@
     "operator": "Rundetaarn",
     "access": "museum",
     "area": "gardens",
-    "source": "https://www.rundetaarn.dk/en/tickets/",
+    "source": "https://www.rundetaarn.dk/en/visit-us/",
     "photo": {
       "url": "/nearby/round-tower.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Round_Tower.jpg",
@@ -277,25 +297,29 @@
         "history": "Christian IV’s seventeenth-century tower was built for astronomy. Its broad spiral ramp circles the core before the final stairs to the lookout.",
         "walk": "Follow the ramp from Købmagergade, pause at the exhibition hall when open, then take the last stairs to the rooftop.",
         "photoTip": "On top, look toward the old-city spires. On the ramp, wait for a clear curve between visitors.",
-        "tip": "The viewing platform requires stairs even though most of the climb uses a ramp."
+        "tip": "The viewing platform requires stairs even though most of the climb uses a ramp.",
+        "planning": "There is still a staircase near the top after the spiral ramp. For a lower-effort visit, make the ramp and Library Hall the focus."
       },
       "da": {
         "history": "Christian IV lod tårnet opføre i 1600-tallet til astronomiske observationer. Sneglegangen fører rundt om kernen inden den sidste trappe til udsigten.",
         "walk": "Gå op ad sneglegangen fra Købmagergade, se bibliotekssalen, hvis den er åben, og tag trappen til platformen.",
         "photoTip": "Kig efter den gamle bys spir fra toppen. I sneglegangen kan du vente på et frit sving.",
-        "tip": "Størstedelen af opstigningen går ad rampen, og den sidste del kræver trapper."
+        "tip": "Størstedelen af opstigningen går ad rampen, og den sidste del kræver trapper.",
+        "planning": "Efter sneglegangen er der stadig trin til toppen. Vælg sneglegangen og Bibliotekssalen, hvis du vil have en lettere tur."
       },
       "zh": {
         "history": "克里斯蒂安四世兴建圆塔用于天文观测。宽阔的螺旋坡道绕内核向上，登观景台仍要走最后一段楼梯。",
         "walk": "从 Købmagergade 入塔，沿坡道上行，开放时进展厅稍停，然后登顶。",
         "photoTip": "在塔顶拍老城尖塔群，或在坡道弯口等人少时拍连续曲线。",
-        "tip": "坡道覆盖大部分上行路程。需要无台阶路线时，先确认观景台的楼梯条件。"
+        "tip": "坡道覆盖大部分上行路程。需要无台阶路线时，先确认观景台的楼梯条件。",
+        "planning": "走完螺旋坡道，顶部还有楼梯。想少爬一些，可把重点放在坡道和图书馆大厅。"
       },
       "de": {
         "history": "Christian IV. ließ den Bau im 17. Jahrhundert für die Astronomie errichten. Eine breite spiralförmige Rampe führt um den Turmkern, bevor die letzten Stufen zur Aussicht folgen.",
         "walk": "Gehe von der Købmagergade die Rampe hinauf, halte bei geöffnetem Ausstellungssaal an und steige dann zur Plattform.",
         "photoTip": "Oben lohnen sich die Altstadttürme. Auf der Rampe warte auf einen freien Blick in die Kurve.",
-        "tip": "Die letzten Stufen bleiben auch bei Nutzung der Rampe erforderlich."
+        "tip": "Die letzten Stufen bleiben auch bei Nutzung der Rampe erforderlich.",
+        "planning": "Nach der Spiralrampe folgen oben noch Stufen. Für einen kürzeren Besuch konzentriere dich auf Rampe und Bibliothekssaal."
       }
     }
   },
@@ -327,25 +351,29 @@
         "history": "The seventeenth-century canal gave ships a link to the city center. Historic vessels and narrow painted houses still make the working-port layout easy to read.",
         "walk": "Start at the landward end by Kongens Nytorv, walk one quay, then cross at the harbour end for the return view.",
         "photoTip": "Use the quieter opposite quay for a wide view of the colorful row and moored boats.",
-        "tip": "Walking the quays is free. Canal cruises, cafés and restaurants charge separately."
+        "tip": "Walking the quays is free. Canal cruises, cafés and restaurants charge separately.",
+        "planning": "Walk out along one quay and return along the other. The colourful façades read as a single row from across the water, while the near side reveals the shopfronts and moored boats."
       },
       "da": {
         "history": "Kanalen fra 1600-tallet førte skibe ind til bymidten. De gamle fartøjer og de smalle, malede huse fortæller stadig om havnens indretning.",
         "walk": "Start ved Kongens Nytorv, følg den ene kaj, og gå tilbage langs den anden side af kanalen.",
         "photoTip": "Fra den roligere kaj får du de farvede huse og fortøjede både med i samme billede.",
-        "tip": "Det er gratis at gå på kajerne. Kanalrundfarter og spisesteder koster særskilt."
+        "tip": "Det er gratis at gå på kajerne. Kanalrundfarter og spisesteder koster særskilt.",
+        "planning": "Gå ud ad den ene kaj og tilbage ad den anden. På afstand ser du hele husrækken, tæt på lægger du mærke til butikker og både."
       },
       "zh": {
         "history": "十七世纪开挖的运河把船只带进市中心。狭长彩楼、老船和两侧码头仍保留旧港的轮廓。",
         "walk": "从国王新广场一端沿一侧码头走，到靠海的一端再绕到对岸看回程风景。",
         "photoTip": "在较安静的对岸，用广角把彩楼和系泊船只一起拍进画面。",
-        "tip": "码头步行免费，游船和餐饮另计。人多时给自行车和行人留出空间。"
+        "tip": "码头步行免费，游船和餐饮另计。人多时给自行车和行人留出空间。",
+        "planning": "沿一岸走出去，从另一岸返回。对岸适合看整排彩色房屋，近岸更适合看店面和停泊的船。"
       },
       "de": {
         "history": "Der Kanal aus dem 17. Jahrhundert brachte Schiffe ins Stadtzentrum. Historische Boote und schmale bunte Häuser zeigen bis heute den Aufbau des früheren Hafens.",
         "walk": "Starte am Kongens Nytorv, geh am Kai entlang und wechsle am Hafenende für den Rückweg ans andere Ufer.",
         "photoTip": "Vom ruhigeren gegenüberliegenden Kai passen Häuserreihe und Boote in dasselbe Bild.",
-        "tip": "Der Spaziergang ist kostenlos. Hafenrundfahrten und Gastronomie kosten separat."
+        "tip": "Der Spaziergang ist kostenlos. Hafenrundfahrten und Gastronomie kosten separat.",
+        "planning": "Geh auf einer Kaiseite hinaus und auf der anderen zurück. Gegenüber wirkt die Häuserzeile als Ganzes, aus der Nähe fallen Läden und Boote auf."
       }
     }
   },
@@ -377,25 +405,29 @@
         "history": "Christian V laid out this square in the late seventeenth century. His equestrian statue anchors the space between the theatre, hotel fronts and the approach to Nyhavn.",
         "walk": "Start beside the metro exits, round the central island, and leave on the Nyhavn side to see the square open toward the canal.",
         "photoTip": "Stand at the edge of the central planting to frame the statue and the Old Stage together.",
-        "tip": "Allow time for several street crossings. It works well as the meeting point for the harbour walk."
+        "tip": "Allow time for several street crossings. It works well as the meeting point for the harbour walk.",
+        "planning": "Use the equestrian statue to get your bearings. Stay long enough to pick out the Old Stage and the opening toward Nyhavn before continuing down to the water."
       },
       "da": {
         "history": "Christian V anlagde pladsen sidst i 1600-tallet. Hans rytterstatue står mellem teatret, hotellerne og åbningen mod Nyhavn.",
         "walk": "Begynd ved metroen, gå rundt om pladsens midte, og fortsæt mod Nyhavn.",
         "photoTip": "Ved kanten af beplantningen kan du fotografere rytterstatuen med Gamle Scene i baggrunden.",
-        "tip": "Sæt tid af til at krydse gaderne. Pladsen er et oplagt mødested før en havnetur."
+        "tip": "Sæt tid af til at krydse gaderne. Pladsen er et oplagt mødested før en havnetur.",
+        "planning": "Brug rytterstatuen som pejlemærke. Find Gamle Scene og åbningen mod Nyhavn, før du går mod vandet."
       },
       "zh": {
         "history": "克里斯蒂安五世在十七世纪晚期开辟广场。骑马像位于广场中心，周围是剧院、酒店和通往新港的街口。",
         "walk": "从地铁口出发，绕过中央花坛，再由新港一侧离开。",
         "photoTip": "在中央绿地边缘取景，可把骑马像和皇家剧院旧舞台并入一张照片。",
-        "tip": "广场周边需要过街，适合作为港边步行路线的集合点。"
+        "tip": "广场周边需要过街，适合作为港边步行路线的集合点。",
+        "planning": "以骑马雕像辨认方向。先找出皇家剧院旧舞台和通往新港的路口，再顺势走到水边。"
       },
       "de": {
         "history": "Christian V. ließ den Platz im späten 17. Jahrhundert anlegen. Sein Reiterstandbild steht zwischen Theater, Hotelfassaden und dem Zugang nach Nyhavn.",
         "walk": "Starte am Metroausgang, umrunde die bepflanzte Mitte und geh weiter in Richtung Nyhavn.",
         "photoTip": "Am Rand der Bepflanzung lassen sich Reiterstandbild und Alte Bühne gemeinsam aufnehmen.",
-        "tip": "Rechne mit Straßenquerungen. Der Platz eignet sich als Treffpunkt vor dem Hafenspaziergang."
+        "tip": "Rechne mit Straßenquerungen. Der Platz eignet sich als Treffpunkt vor dem Hafenspaziergang.",
+        "planning": "Orientiere dich am Reiterstandbild. Suche das Alte Theater und den Übergang zu Nyhavn, bevor du zum Wasser gehst."
       }
     }
   },
@@ -427,25 +459,29 @@
         "history": "Four Rococo palaces enclose the octagonal square in Frederiksstaden. The equestrian statue of Frederik V marks the axis from the Marble Church toward the harbour.",
         "walk": "Enter from Frederiksgade, cross the public square using the pedestrian paths, then find the museum entrance if you have a ticket.",
         "photoTip": "Look back from the harbour side for the statue, palace fronts and church dome in one frame.",
-        "tip": "The square is public. The museum has its own hours and ticket, and guards can regulate access during ceremonies."
+        "tip": "The square is public. The museum has its own hours and ticket, and guards can regulate access during ceremonies.",
+        "planning": "Stand in the square for the full palace ensemble. If the museum is on your plan, go to Christian VIII’s Palace and allow separate time for the interiors."
       },
       "da": {
         "history": "Fire rokokopalæer omkranser den ottekantede plads. Frederik V's rytterstatue markerer aksen fra Marmorkirken til havnen.",
         "walk": "Kom ad Frederiksgade, gå over pladsen via fodgængerarealerne, og find museumsindgangen, hvis du har billet.",
         "photoTip": "Fra havnesiden kan statuen, palæerne og kirkekuplen stå på samme linje i billedet.",
-        "tip": "Slotspladsen er offentlig. Museet har billet og egne åbningstider. Følg vagtens anvisninger ved ceremonier."
+        "tip": "Slotspladsen er offentlig. Museet har billet og egne åbningstider. Følg vagtens anvisninger ved ceremonier.",
+        "planning": "Se først hele anlægget fra pladsen. Gå derefter til Christians VIII’s Palæ, hvis du har sat tid af til museets interiører."
       },
       "zh": {
         "history": "四座洛可可宫殿围合成八角形广场。腓特烈五世骑马像标出从大理石教堂延伸到港边的中轴。",
         "walk": "沿 Frederiksgade 走进广场，从人行通道穿过，再按门票前往博物馆入口。",
         "photoTip": "从港口一边回拍，把骑马像、宫殿和教堂穹顶排在一条线上。",
-        "tip": "广场可以步行进入，宫内博物馆有独立门票和开放时间。典礼期间听从卫兵指引。"
+        "tip": "广场可以步行进入，宫内博物馆有独立门票和开放时间。典礼期间听从卫兵指引。",
+        "planning": "先在广场看完整的宫殿群。要进馆就去克里斯蒂安八世宫，把室内参观另留一段时间。"
       },
       "de": {
         "history": "Vier Rokokopaläste bilden einen achteckigen Platz. Das Reiterstandbild Frederiks V. markiert die Achse zwischen Marmorkirche und Hafen.",
         "walk": "Komm über die Frederiksgade, quere den Platz auf den Fußwegen und suche bei gebuchtem Besuch den Museumseingang.",
         "photoTip": "Von der Hafenseite passen Denkmal, Paläste und Kirchenkuppel auf die gleiche Achse.",
-        "tip": "Der Platz ist öffentlich. Für das Museum gelten eigene Öffnungszeiten und Preise. Bei Zeremonien den Anweisungen der Wache folgen."
+        "tip": "Der Platz ist öffentlich. Für das Museum gelten eigene Öffnungszeiten und Preise. Bei Zeremonien den Anweisungen der Wache folgen.",
+        "planning": "Betrachte zuerst das ganze Ensemble vom Platz. Für das Museum geh ins Palais Christians VIII. und plane Zeit für die Innenräume ein."
       }
     }
   },
@@ -477,25 +513,29 @@
         "history": "Frederik’s Church anchors the Frederiksstaden axis with its large copper dome. Construction started in the eighteenth century and the church opened in 1894.",
         "walk": "Approach from Amalienborg along Frederiksgade, look up from the square, then enter quietly when visitor access is open.",
         "photoTip": "From the palace end of Frederiksgade, the dome sits almost perfectly on the street axis.",
-        "tip": "Services affect visitor access. Check dome-tour availability separately from entry to the church."
+        "tip": "Services affect visitor access. Check dome-tour availability separately from entry to the church.",
+        "planning": "Approach along Frederiksgade so the dome slowly fills the view. Leave room for worshippers if you continue into the church."
       },
       "da": {
         "history": "Frederiks Kirkes kobberkuppel ligger på Frederiksstadens akse. Byggeriet begyndte i 1700-tallet, og kirken blev indviet i 1894.",
         "walk": "Gå fra Amalienborg ad Frederiksgade, se kuplen udefra, og gå stille ind, når der er åbent for besøgende.",
         "photoTip": "Fra slotsenden af Frederiksgade ligger kuplen næsten midt i gadeforløbet.",
-        "tip": "Gudstjenester påvirker adgangen. Rundvisninger i kuplen har egne tider."
+        "tip": "Gudstjenester påvirker adgangen. Rundvisninger i kuplen har egne tider.",
+        "planning": "Gå ad Frederiksgade, hvor kuplen langsomt fylder synsfeltet. Giv plads til kirkegængere, hvis du går ind."
       },
       "zh": {
         "history": "铜穹顶使腓特烈教堂成为腓特烈城区中轴上的地标。教堂十八世纪开工，直到 1894 年才开堂。",
         "walk": "从阿马林堡沿 Frederiksgade 过去，先在外面看穹顶，开放时再安静入内。",
         "photoTip": "从宫殿一端沿街回拍，穹顶正好位于街道上方。",
-        "tip": "礼拜可能影响室内参观。穹顶导览另有安排，出门前分开查看。"
+        "tip": "礼拜可能影响室内参观。穹顶导览另有安排，出门前分开查看。",
+        "planning": "沿腓特烈街走近，穹顶会逐步占满视野。进教堂参观时，把通道和座席留给礼拜者。"
       },
       "de": {
         "history": "Die Kupferkuppel der Frederiks Kirke prägt die Achse von Frederiksstaden. Der Bau begann im 18. Jahrhundert, die Kirche öffnete 1894.",
         "walk": "Geh vom Schlossplatz über die Frederiksgade zur Kirche, betrachte die Kuppel und tritt bei geöffnetem Besucherzugang leise ein.",
         "photoTip": "Vom Schlossende der Frederiksgade sitzt die Kuppel fast genau in der Straßenachse.",
-        "tip": "Gottesdienste beeinflussen den Zugang. Kuppelführungen haben eigene Termine."
+        "tip": "Gottesdienste beeinflussen den Zugang. Kuppelführungen haben eigene Termine.",
+        "planning": "Geh durch die Frederiksgade, bis die Kuppel das Blickfeld füllt. Lass im Kirchenraum Platz für Gottesdienstbesucher."
       }
     }
   },
@@ -527,25 +567,29 @@
         "history": "The museum occupies the former Royal Frederik’s Hospital. The historic setting gives a useful contrast to the Danish chairs, objects and applied design inside.",
         "walk": "Enter from Bredgade, begin with the chair displays, then compare materials and joints in nearby design galleries.",
         "photoTip": "Frame the gateway from Bredgade or look toward the courtyard for the historic hospital architecture.",
-        "tip": "Check the exhibition calendar before visiting for a specific display. The ticket desk closes ahead of the museum."
+        "tip": "Check the exhibition calendar before visiting for a specific display. The ticket desk closes ahead of the museum.",
+        "planning": "Compare furniture at eye level before heading into the courtyard. Looking at the legs and joints first brings out details that are easy to miss when you only look at the overall silhouette."
       },
       "da": {
         "history": "Museet ligger i det tidligere Kongelige Frederiks Hospital. Det historiske anlæg danner ramme om danske stole, brugsting og designhistorie.",
         "walk": "Gå ind fra Bredgade, begynd med stolene, og sammenlign derefter materialer og samlinger i de øvrige udstillinger.",
         "photoTip": "Fotografér porten fra Bredgade eller hospitalsbygningerne fra gården.",
-        "tip": "Tjek programmet, hvis du kommer for en bestemt udstilling. Billetsalget lukker før museet."
+        "tip": "Tjek programmet, hvis du kommer for en bestemt udstilling. Billetsalget lukker før museet.",
+        "planning": "Se møblerne tæt på, før du går ud i gården. Ben og samlinger viser detaljer, man let overser i den samlede form."
       },
       "zh": {
         "history": "丹麦设计博物馆设在原皇家腓特烈医院建筑内。历史院落与室内的家具、工艺品和现代设计形成鲜明层次。",
         "walk": "从 Bredgade 入馆，重点看椅子，再比较其他展厅的材质、连接方式与功能。",
         "photoTip": "在 Bredgade 拍入口，或从院内取景看旧医院建筑。",
-        "tip": "要看某场临展先查展期。售票结束时间比闭馆早。"
+        "tip": "要看某场临展先查展期。售票结束时间比闭馆早。",
+        "planning": "先在展厅近距离看家具，再去庭院。先观察椅腿和接合处，就能看到只看整体轮廓时容易错过的细节。"
       },
       "de": {
         "history": "Das Museum nutzt das ehemalige Königliche Frederik-Hospital. Die historischen Gebäude umgeben Galerien für dänische Stühle, Objekte und angewandtes Design.",
         "walk": "Betritt das Museum von der Bredgade, starte bei den Stühlen und vergleiche Materialien und Verbindungen in den übrigen Räumen.",
         "photoTip": "Fotografiere den Eingang von der Bredgade oder die Hospitalarchitektur vom Hof aus.",
-        "tip": "Prüfe den Ausstellungskalender. Der Kartenverkauf endet vor der Schließzeit."
+        "tip": "Prüfe den Ausstellungskalender. Der Kartenverkauf endet vor der Schließzeit.",
+        "planning": "Vergleiche die Möbel aus der Nähe, bevor du in den Hof gehst. Beine und Verbindungen zeigen Details, die in der Silhouette leicht untergehen."
       }
     }
   },
@@ -577,25 +621,29 @@
         "history": "This star-shaped fort preserves moats, bastions and red military buildings. It remains in military use, with designated public paths through the site.",
         "walk": "Use a public gate, cross to the central buildings, and follow the signed path to a rampart viewpoint before leaving toward Langelinie.",
         "photoTip": "From a public rampart path, align the moat and sloping bank to show the geometry of the fort.",
-        "tip": "Stay on marked paths. Gates and access can change during military events, and the ramparts have exposed edges."
+        "tip": "Stay on marked paths. Gates and access can change during military events, and the ramparts have exposed edges.",
+        "planning": "Use the marked public paths past the barracks. Keep the rampart walk separate from any area signed for military use, and leave extra time to go around the moat."
       },
       "da": {
         "history": "Det stjerneformede fæstningsanlæg har voldgrave, bastioner og røde militærbygninger. Området bruges stadig af Forsvaret og har afmærkede offentlige stier.",
         "walk": "Brug en offentlig port, gå forbi de centrale bygninger, og følg en åben voldsti mod Langelinie.",
         "photoTip": "Lad voldgraven og skråningen vise fæstningens form på billedet.",
-        "tip": "Bliv på åbne stier. Militære aktiviteter kan ændre adgangen, og voldene har stejle kanter."
+        "tip": "Bliv på åbne stier. Militære aktiviteter kan ændre adgangen, og voldene har stejle kanter.",
+        "planning": "Følg de afmærkede offentlige stier forbi kasernerne. Respektér militære afspærringer, og sæt tid af til turen rundt om voldgraven."
       },
       "zh": {
         "history": "星形堡垒保留了壕沟、棱堡和红色营房。这里仍承担军事用途，公众可在指定路线步行。",
         "walk": "从开放大门进堡，经过中部营房，再循标示上城垣，最后往 Langelinie 方向离开。",
         "photoTip": "在允许步行的城垣段，把护城河和斜坡排在一起，能看清堡垒的几何轮廓。",
-        "tip": "只走开放路线。军事活动可能影响出入口，土坡边缘也需要留出距离。"
+        "tip": "只走开放路线。军事活动可能影响出入口，土坡边缘也需要留出距离。",
+        "planning": "沿标示的公共路穿过营房地带。遇到军事区域的标识就留在开放步道，想绕护城河要多留些时间。"
       },
       "de": {
         "history": "Im sternförmigen Kastell sind Wassergräben, Bastionen und rote Militärgebäude erhalten. Die Anlage wird weiter militärisch genutzt und hat ausgewiesene öffentliche Wege.",
         "walk": "Nutze ein öffentliches Tor, geh an den Zentralgebäuden vorbei und folge einem ausgeschilderten Wallweg in Richtung Langelinie.",
         "photoTip": "Richte Graben und Böschung so aus, dass die Geometrie der Festung erkennbar wird.",
-        "tip": "Bleib auf markierten Wegen. Veranstaltungen können den Zugang ändern. Steile Böschungen brauchen Abstand."
+        "tip": "Bleib auf markierten Wegen. Veranstaltungen können den Zugang ändern. Steile Böschungen brauchen Abstand.",
+        "planning": "Bleib bei den Kasernen auf den markierten öffentlichen Wegen. Beachte militärische Sperrbereiche und plane Zeit für die Runde am Graben ein."
       }
     }
   },
@@ -627,25 +675,29 @@
         "history": "Edvard Eriksen’s bronze, unveiled in 1913, translates Hans Christian Andersen’s tale into a small figure above Copenhagen’s harbour.",
         "walk": "Walk north along Langelinie from Gefion Fountain, stop on the paved promenade by the statue, then continue along the shoreline.",
         "photoTip": "Use a longer focal length from the pavement to include the bronze and water without climbing onto the rocks.",
-        "tip": "The statue is small and the shore can be slippery. Early visits leave more room on the path."
+        "tip": "The statue is small and the shore can be slippery. Early visits leave more room on the path.",
+        "planning": "Make this a short stop on a harbour walk. Step aside on the promenade after taking your picture so the next visitor can use the same viewpoint."
       },
       "da": {
         "history": "Edvard Eriksens bronzefigur blev afsløret i 1913. Den lille figur på stenen ved havnen er inspireret af H.C. Andersens eventyr.",
         "walk": "Gå nordpå fra Gefionspringvandet langs Langelinie, og hold pause ved figuren fra promenaden.",
         "photoTip": "Brug en længere brændvidde fra stien til at få figuren og vandet med i billedet.",
-        "tip": "Figuren er lille, og stenene ved vandet kan være glatte. Om morgenen er der ofte bedre plads."
+        "tip": "Figuren er lille, og stenene ved vandet kan være glatte. Om morgenen er der ofte bedre plads.",
+        "planning": "Brug figuren som et kort stop på havneturen. Træd til side på promenaden efter billedet, så andre kan komme til."
       },
       "zh": {
         "history": "爱德华·埃里克森创作的青铜像于 1913 年亮相，把安徒生童话中的人物放在哥本哈根水边的一块岩石上。",
         "walk": "从盖费昂喷泉沿 Langelinie 向北走，到铜像旁的铺装步道停留，再沿岸继续。",
         "photoTip": "在步道上用较长焦距拍铜像与水面，拍完整画面无需踩到礁石。",
-        "tip": "铜像比很多人预想的小，礁石湿滑。清早步道人少，取景更方便。"
+        "tip": "铜像比很多人预想的小，礁石湿滑。清早步道人少，取景更方便。",
+        "planning": "把雕像作为港边散步中的一站。拍完往步道一侧让开，让后面的游客也能在岸上取景。"
       },
       "de": {
         "history": "Edvard Eriksens Bronze wurde 1913 enthüllt. Die kleine Figur auf einem Felsen am Hafen geht auf Hans Christian Andersens Märchen zurück.",
         "walk": "Geh vom Gefion-Brunnen an der Langelinie nach Norden und halte auf der befestigten Promenade an.",
         "photoTip": "Ein längeres Objektiv bringt Bronze und Wasser ins Bild. Bleib auf dem Gehweg.",
-        "tip": "Die Figur ist klein und die Felsen können rutschig sein. Morgens bleibt mehr Platz auf der Promenade."
+        "tip": "Die Figur ist klein und die Felsen können rutschig sein. Morgens bleibt mehr Platz auf der Promenade.",
+        "planning": "Plane die Figur als kurzen Halt am Hafen ein. Tritt nach dem Foto auf der Promenade zur Seite, damit andere an den Blickpunkt kommen."
       }
     }
   },
@@ -677,25 +729,29 @@
         "history": "Anders Bundgaard’s fountain depicts Gefion driving four oxen in the legend of Zealand’s creation. The long pools visually connect the sculpture to the harbour approach.",
         "walk": "Start at the lower basin, climb beside the fountain to see the figures from the side, then walk toward St Alban’s Church.",
         "photoTip": "From the bottom, use the stepped basins to lead up to the oxen and Gefion.",
-        "tip": "The sculpture is visible when the water is off. Keep off the basin edges, especially after rain."
+        "tip": "The sculpture is visible when the water is off. Keep off the basin edges, especially after rain.",
+        "planning": "Walk around the basin to see how the oxen, figure and water are arranged. From the side, the raised edge separates the sculpture from the harbour background."
       },
       "da": {
         "history": "Anders Bundgaards springvand viser Gefion med de fire okser fra sagnet om Sjællands tilblivelse. De trinvise bassiner forbinder skulpturen med havnestien.",
         "walk": "Begynd ved det nederste bassin, gå op langs siden, og fortsæt til den engelske kirke.",
         "photoTip": "Fra bunden kan bassinerne føre blikket mod Gefion og okserne.",
-        "tip": "Skulpturen kan ses, når vandet er slukket. Hold dig på stien ved våde bassinkanter."
+        "tip": "Skulpturen kan ses, når vandet er slukket. Hold dig på stien ved våde bassinkanter.",
+        "planning": "Gå rundt om bassinet og se samspillet mellem figuren, okserne og vandet. Fra siden skiller kanten skulpturen fra havnen bagved."
       },
       "zh": {
         "history": "安德斯·邦德高创作的喷泉表现盖费昂驱使四头牛耕出西兰岛的传说。连续水池把雕塑与港边步道串在一起。",
         "walk": "从下层水池开始，沿侧边走上去看牛群的轮廓，再去圣奥尔本教堂。",
         "photoTip": "站在低处沿阶梯水池向上拍，把盖费昂和四头牛放在画面顶端。",
-        "tip": "停水时仍可观赏雕塑。下雨后池沿容易滑，请留在步道上。"
+        "tip": "停水时仍可观赏雕塑。下雨后池沿容易滑，请留在步道上。",
+        "planning": "沿池边换几个角度，看公牛、女神与水流如何组合。侧面取景时，抬高的池沿能把雕塑与港区背景分开。"
       },
       "de": {
         "history": "Anders Bundgaard zeigt die Göttin Gefion mit vier Ochsen beim Pflügen Seelands. Die gestaffelten Becken verbinden die Skulptur optisch mit dem Hafenweg.",
         "walk": "Beginne am unteren Becken, geh seitlich nach oben und weiter zur anglikanischen Kirche.",
         "photoTip": "Vom unteren Becken führen die Stufen im Bild zur Göttin und den Ochsen hinauf.",
-        "tip": "Die Skulptur ist auch ohne Wasser sichtbar. Bleib bei nassen Becken auf dem Gehweg."
+        "tip": "Die Skulptur ist auch ohne Wasser sichtbar. Bleib bei nassen Becken auf dem Gehweg.",
+        "planning": "Geh um das Becken und vergleiche Figur, Ochsen und Wasser. Von der Seite hebt der erhöhte Rand die Skulptur vom Hafen ab."
       }
     }
   },
@@ -727,25 +783,29 @@
         "history": "Copenhagen’s Anglican church was consecrated in 1887. The steep roof and flint-faced Gothic Revival walls stand out beside the water and Gefion Fountain.",
         "walk": "Approach by the fountain, walk around the exterior on the public path, and look inside if the church is open to visitors.",
         "photoTip": "Stand across the moat-side path to include the spire and water together.",
-        "tip": "The parish is active. Consult its service and visitor times before planning an interior visit."
+        "tip": "The parish is active. Consult its service and visitor times before planning an interior visit.",
+        "planning": "Start outside with the stonework and pointed windows. Plan the interior around the church’s own visitor and worship schedule."
       },
       "da": {
         "history": "Den anglikanske kirke blev indviet i 1887. Det nygotiske spir og flintestensfacaden ligger markant ved voldgraven og springvandet.",
         "walk": "Kom fra springvandet, se kirken fra den offentlige sti, og gå ind, hvis besøgsadgangen er åben.",
         "photoTip": "På stien på den anden side af voldgraven kan du få både vand og spir med.",
-        "tip": "Kirken har en aktiv menighed. Tjek tiderne for gudstjenester og besøgsadgang."
+        "tip": "Kirken har en aktiv menighed. Tjek tiderne for gudstjenester og besøgsadgang.",
+        "planning": "Begynd udenfor med murværket og de spidse vinduer. Planlæg besøget indenfor efter kirkens besøgs- og gudstjenestetider."
       },
       "zh": {
         "history": "哥本哈根这座圣公会教堂于 1887 年奉献启用。哥特复兴式尖顶和燧石外墙立在喷泉旁水边。",
         "walk": "从喷泉方向过去，沿公共步道看外观，教堂开放时再入内。",
         "photoTip": "从壕沟对岸的步道取景，让尖塔和水面同框。",
-        "tip": "堂区仍举行礼拜。想进教堂要先对照礼拜与访客开放时间。"
+        "tip": "堂区仍举行礼拜。想进教堂要先对照礼拜与访客开放时间。",
+        "planning": "先在外面看石砌立面和尖拱窗。想进内部，就把参观排在教堂公布的访客时段。"
       },
       "de": {
         "history": "Die anglikanische Kirche wurde 1887 geweiht. Feuersteinfassade und neugotischer Turm heben sich neben dem Brunnen am Wasser ab.",
         "walk": "Komm vom Brunnen, besichtige den Bau vom öffentlichen Weg und geh bei geöffnetem Zugang hinein.",
         "photoTip": "Vom gegenüberliegenden Weg passen Turm und Wassergraben zusammen aufs Bild.",
-        "tip": "Die Gemeinde nutzt die Kirche weiterhin. Gottesdienst- und Besucherzeiten vor dem Besuch vergleichen."
+        "tip": "Die Gemeinde nutzt die Kirche weiterhin. Gottesdienst- und Besucherzeiten vor dem Besuch vergleichen.",
+        "planning": "Beginne draußen bei Steinmauerwerk und Spitzbogenfenstern. Richte den Innenbesuch nach den Besuchs- und Gottesdienstzeiten."
       }
     }
   },
@@ -777,25 +837,29 @@
         "history": "Churchillparken is a small memorial green between the city and the fort. Its paths link wartime memorials with the harbour walk.",
         "walk": "Enter from Esplanaden, pause at the resistance memorials, then follow the park paths toward the fountain and fort gate.",
         "photoTip": "Use the tree-lined path to frame a memorial while leaving space for pedestrians.",
-        "tip": "It is a short outdoor stop. Allow more time if including the separate church, fountain and Kastellet."
+        "tip": "It is a short outdoor stop. Allow more time if including the separate church, fountain and Kastellet.",
+        "planning": "Use the park as the quiet walking section between the harbour sights. Take a bench break before heading toward the Citadel or the fountain."
       },
       "da": {
         "history": "Churchillparken er et lille grønt mindested mellem byen og Kastellet. Stierne forbinder krigsmindesmærker med turen langs havnen.",
         "walk": "Gå ind fra Esplanaden, hold pause ved mindesmærkerne, og fortsæt mod springvandet og Kastellets port.",
         "photoTip": "Indram et mindesmærke med træerne fra siden af stien.",
-        "tip": "Parken er et kort stop i sig selv. Beregn ekstra tid til kirken, springvandet og Kastellet."
+        "tip": "Parken er et kort stop i sig selv. Beregn ekstra tid til kirken, springvandet og Kastellet.",
+        "planning": "Brug parken som den rolige del af havneturen. Tag en pause på en bænk, før du går til Kastellet eller springvandet."
       },
       "zh": {
         "history": "丘吉尔公园是城市街道与堡垒之间的一片纪念绿地，园路将战争纪念物和港边步行路线串联起来。",
         "walk": "从 Esplanaden 一侧进入，在纪念物旁停留，然后沿园路走向喷泉和堡门。",
         "photoTip": "利用行道树框住纪念物，站在路边给步行者留出通道。",
-        "tip": "公园本身适合短暂停留。若还看喷泉、教堂和堡垒，分别安排时间。"
+        "tip": "公园本身适合短暂停留。若还看喷泉、教堂和堡垒，分别安排时间。",
+        "planning": "把公园当作港区景点之间的慢行段。坐一会儿，再接要塞或喷泉。"
       },
       "de": {
         "history": "Die kleine Gedenkgrünanlage verbindet die Stadt mit dem Kastell. Wege führen zwischen Kriegsdenkmälern und dem Hafen entlang.",
         "walk": "Geh von der Esplanaden hinein, halte an den Gedenkorten und folge den Wegen zu Brunnen und Festungstor.",
         "photoTip": "Nutze die Bäume als Rahmen für ein Denkmal und halte den Gehweg frei.",
-        "tip": "Der Park selbst ist ein kurzer Halt. Für Kirche, Brunnen und Kastell zusätzliche Zeit einplanen."
+        "tip": "Der Park selbst ist ein kurzer Halt. Für Kirche, Brunnen und Kastell zusätzliche Zeit einplanen.",
+        "planning": "Nutze den Park als ruhige Etappe zwischen den Hafenzielen. Mach eine kurze Bankpause, bevor du zur Zitadelle oder zum Brunnen gehst."
       }
     }
   },
@@ -827,25 +891,29 @@
         "history": "The museum occupies the former Royal Academy of Surgery. Its anatomical theatre and medical objects connect the history of teaching with changing ideas about the body.",
         "walk": "Begin in the historic building on Bredgade, look for the anatomy theatre and pick an exhibition suited to your group.",
         "photoTip": "Photograph the entrance from the street and check the museum’s photography rules inside.",
-        "tip": "Some displays include human remains. Read the museum’s visitor guidance if coming with children."
+        "tip": "Some displays include human remains. Read the museum’s visitor guidance if coming with children.",
+        "planning": "Read the exhibition descriptions before choosing rooms with children. Start with instruments and teaching spaces if you prefer a visit focused on the history of medicine."
       },
       "da": {
         "history": "Museet ligger i det tidligere Kongelige Kirurgiske Akademi. Det anatomiske teater og genstandene viser, hvordan læger har undervist og undersøgt kroppen.",
         "walk": "Gå ind fra Bredgade, find det anatomiske teater, og vælg en udstilling, der passer til selskabet.",
         "photoTip": "Fotografér indgangen fra gaden, og følg reglerne for foto på de enkelte udstillinger.",
-        "tip": "Nogle udstillinger viser menneskelige rester. Læs museets vejledning før et besøg med børn."
+        "tip": "Nogle udstillinger viser menneskelige rester. Læs museets vejledning før et besøg med børn.",
+        "planning": "Læs udstillingsbeskrivelserne, før du vælger rum med børn. Begynd med instrumenter og undervisningsrum, hvis turen skal handle om medicinhistorie."
       },
       "zh": {
         "history": "博物馆位于旧皇家外科学院。解剖阶梯教室和医疗藏品呈现丹麦医学如何教授、观察并理解人体。",
         "walk": "从 Bredgade 的历史入口进馆，先了解解剖教室，再选适合同行者的展区。",
         "photoTip": "在街边拍入口，馆内拍照前看各展区规则。",
-        "tip": "部分展品含人体遗存。带孩子同游可先阅读场馆提示。"
+        "tip": "部分展品含人体遗存。带孩子同游可先阅读场馆提示。",
+        "planning": "带孩子先看展览介绍再挑展厅。想从医学史切入，可以先看器械和旧教学空间。"
       },
       "de": {
         "history": "Das Museum befindet sich in der ehemaligen Königlichen Chirurgischen Akademie. Anatomietheater und historische Instrumente zeigen, wie Medizin gelehrt und der Körper erforscht wurde.",
         "walk": "Betritt das Gebäude von der Bredgade, suche das Anatomietheater und wähle eine Ausstellung für deine Gruppe.",
         "photoTip": "Nimm den Eingang von der Straße auf. Innen gelten die Fotoregeln der Ausstellungen.",
-        "tip": "Einige Ausstellungen zeigen menschliche Überreste. Für einen Besuch mit Kindern vorher die Hinweise lesen."
+        "tip": "Einige Ausstellungen zeigen menschliche Überreste. Für einen Besuch mit Kindern vorher die Hinweise lesen.",
+        "planning": "Lies mit Kindern zuerst die Ausstellungsbeschreibungen. Für Medizingeschichte beginne mit Instrumenten und Lehrsälen."
       }
     }
   },
@@ -877,25 +945,29 @@
         "history": "The 1874 Old Stage is a historic home for the Royal Danish Ballet. The masonry facade and its statues face the city’s principal square.",
         "walk": "See the facade from Kongens Nytorv, locate the labelled theatre entrance, then return shortly before your performance.",
         "photoTip": "Across the square, frame the entrance above the flowing pedestrian traffic.",
-        "tip": "A performance ticket is separate from viewing the facade. Check that your booking says Gamle Scene."
+        "tip": "A performance ticket is separate from viewing the facade. Check that your booking says Gamle Scene.",
+        "planning": "See the carved façade from the square before moving closer to the entrance. A performance works best as an evening plan of its own."
       },
       "da": {
         "history": "Gamle Scene fra 1874 er en af Den Kongelige Ballets scener. Stenfacaden og dens figurer vender ud mod Kongens Nytorv.",
         "walk": "Se facaden fra pladsen, find indgangen til Gamle Scene, og kom tilbage i god tid før forestillingen.",
         "photoTip": "Fra den modsatte side af pladsen kan du fotografere portalen, når der er en åbning i menneskestrømmen.",
-        "tip": "Forestillinger kræver billet. Kontrollér, at spillestedet på billetten er Gamle Scene."
+        "tip": "Forestillinger kræver billet. Kontrollér, at spillestedet på billetten er Gamle Scene.",
+        "planning": "Se den udsmykkede facade fra pladsen, før du går tættere på. Brug gerne en hel aften på en forestilling."
       },
       "zh": {
         "history": "皇家剧院旧舞台于 1874 年启用，是丹麦皇家芭蕾舞团的演出地之一。石砌立面与人物雕像面向国王新广场。",
         "walk": "先在广场看立面并确认标有 Gamle Scene 的入口，再按演出时间返回。",
         "photoTip": "隔着广场把入口拍进画面，等人流留出空隙时按快门。",
-        "tip": "剧场演出需订票。购票和找入口时认准 Gamle Scene。"
+        "tip": "剧场演出需订票。购票和找入口时认准 Gamle Scene。",
+        "planning": "先从广场看雕刻立面的整体，再走近入口看细节。想看演出，适合单独安排一个晚上。"
       },
       "de": {
         "history": "Die Alte Bühne von 1874 ist eine Spielstätte des Königlich Dänischen Balletts. Ihre steinerne Fassade mit Figuren blickt auf den Kongens Nytorv.",
         "walk": "Sieh die Fassade vom Platz, suche den Eingang Gamle Scene und komm rechtzeitig zur Vorstellung zurück.",
         "photoTip": "Von der anderen Platzseite lässt sich das Portal in einer Lücke im Fußgängerstrom fotografieren.",
-        "tip": "Für Vorstellungen brauchst du eine Karte. Achte auf den Spielort Gamle Scene."
+        "tip": "Für Vorstellungen brauchst du eine Karte. Achte auf den Spielort Gamle Scene.",
+        "planning": "Sieh die verzierte Fassade zuerst vom Platz und dann aus der Nähe. Eine Vorstellung eignet sich als eigener Abendplan."
       }
     }
   },
@@ -927,25 +999,29 @@
         "history": "The present palace stands above remains of earlier castles on Slotsholmen. The Royal Reception Rooms, ruins, kitchens and stables each show a different side of the site.",
         "walk": "Enter from Prins Jørgens Gård, locate the ticketed rooms you want to see, then take a separate walk across the public courtyards.",
         "photoTip": "From the riding ground, line up the curving buildings with the palace tower.",
-        "tip": "Palace attractions, parliament and tower have separate access arrangements. Royal events can affect the reception rooms."
+        "tip": "Palace attractions, parliament and tower have separate access arrangements. Royal events can affect the reception rooms.",
+        "planning": "Choose the Reception Rooms for ceremonial interiors or the ruins for the island’s earlier history. Start in the courtyards so you can see where the separately ticketed spaces sit."
       },
       "da": {
         "history": "Det nuværende slot på Slotsholmen står oven på rester af tidligere borge. Repræsentationslokalerne, ruinerne, køkkenet og staldene viser forskellige sider af stedet.",
         "walk": "Start i Prins Jørgens Gård, find de rum, du vil besøge, og sæt særskilt tid af til de offentlige gårde.",
         "photoTip": "Fra ridebanen kan du få de buede bygninger og tårnet med i samme billede.",
-        "tip": "De kongelige områder, Folketinget og tårnet har særskilt adgang. Kongelige arrangementer kan påvirke åbningen."
+        "tip": "De kongelige områder, Folketinget og tårnet har særskilt adgang. Kongelige arrangementer kan påvirke åbningen.",
+        "planning": "Vælg repræsentationslokalerne for de kongelige interiører eller ruinerne for øens tidlige historie. Begynd i gårdene for at finde de særskilte indgange."
       },
       "zh": {
         "history": "现宫殿建在宫堡岛历代城堡遗迹之上。皇家接待厅、遗址、厨房和马厩展示宫殿的不同用途。",
         "walk": "从 Prins Jørgens Gård 进入，确认预约场馆位置，再把公共庭院单独走一圈。",
         "photoTip": "从骑术场方向拍弧形建筑围出的空间和主塔。",
-        "tip": "王室参观区域、议会和塔楼各有规则。皇家活动可能影响接待厅开放。"
+        "tip": "王室参观区域、议会和塔楼各有规则。皇家活动可能影响接待厅开放。",
+        "planning": "想看王室礼仪空间就选接待厅，想了解宫堡岛早期历史就选遗迹。先进庭院辨认各参观入口，再决定买哪种票。"
       },
       "de": {
         "history": "Der heutige Palast steht über Resten früherer Burgen auf Slotsholmen. Empfangsräume, Ruinen, Küchen und Stallungen zeigen unterschiedliche Teile des Palastlebens.",
         "walk": "Beginne im Prins Jørgens Gård, gehe zu den gebuchten Räumen und umrunde separat die öffentlichen Höfe.",
         "photoTip": "Vom Reitplatz aus rahmen die geschwungenen Gebäude den Turm.",
-        "tip": "Parlament, Turm und Palasträume haben eigene Zugänge. Königliche Termine können den Besuch beeinflussen."
+        "tip": "Parlament, Turm und Palasträume haben eigene Zugänge. Königliche Termine können den Besuch beeinflussen.",
+        "planning": "Wähle die Empfangsräume für die höfische Ausstattung oder die Ruinen für die frühe Inselgeschichte. Verschaffe dir im Hof einen Überblick über die getrennten Eingänge."
       }
     }
   },
@@ -977,25 +1053,29 @@
         "history": "The National Museum occupies the former Prince’s Palace. Denmark’s prehistoric objects, including the Sun Chariot, make an effective starting point before the later galleries.",
         "walk": "Enter on Ny Vestergade, start in Danish prehistory, then pick one later collection depending on your interests.",
         "photoTip": "Frame the symmetrical entrance from the pavement and check gallery rules before photographing objects.",
-        "tip": "A focused visit works better than rushing through every floor. Use the museum map to choose a second route."
+        "tip": "A focused visit works better than rushing through every floor. Use the museum map to choose a second route.",
+        "planning": "Choose one period before you go inside. A focused visit to the Viking or prehistoric collections leaves more time to read the objects and labels."
       },
       "da": {
         "history": "Nationalmuseet ligger i det tidligere Prinsens Palæ. Solvognen og andre fund fra oldtiden er et godt udgangspunkt inden de nyere samlinger.",
         "walk": "Gå ind fra Ny Vestergade, begynd ved oldtiden, og vælg derefter en samling efter interesse.",
         "photoTip": "Fotografér den symmetriske facade fra fortovet, og læs fotoreglerne i udstillingerne.",
-        "tip": "Brug oversigtskortet til at vælge de vigtigste afdelinger. Giv dig tid ved de genstande, du helst vil se."
+        "tip": "Brug oversigtskortet til at vælge de vigtigste afdelinger. Giv dig tid ved de genstande, du helst vil se.",
+        "planning": "Vælg én periode, før du går ind. Med fokus på vikingetid eller oldtid får du mere tid til genstande og skilte."
       },
       "zh": {
         "history": "国家博物馆坐落在旧王子宫。可先看太阳车等史前藏品，再通过近现代展厅理解后续历史。",
         "walk": "走 Ny Vestergade 的入口，先参观丹麦史前展，再按兴趣选一个后续展区。",
         "photoTip": "在街对面取景拍对称入口，馆内拍展品前看展厅提示。",
-        "tip": "馆藏跨度大，建议用平面图分两段走，留时间读重点展品的说明。"
+        "tip": "馆藏跨度大，建议用平面图分两段走，留时间读重点展品的说明。",
+        "planning": "入馆前先选一个时期。把时间集中在维京时代或史前展区，就能慢慢读展品和说明。"
       },
       "de": {
         "history": "Das Nationalmuseum nutzt das frühere Prinzenpalais. Der Sonnenwagen und weitere Fundstücke aus der Vorgeschichte bieten einen Einstieg vor den späteren Sammlungen.",
         "walk": "Geh von der Ny Vestergade hinein, beginne in der dänischen Vorgeschichte und wähle danach eine weitere Abteilung.",
         "photoTip": "Nimm den symmetrischen Eingang vom Gehweg auf und prüfe innen die Fotoregeln.",
-        "tip": "Wähle die wichtigsten Abteilungen anhand des Plans. Für die besonderen Objekte lohnt sich Lesezeit."
+        "tip": "Wähle die wichtigsten Abteilungen anhand des Plans. Für die besonderen Objekte lohnt sich Lesezeit.",
+        "planning": "Wähle vorab eine Epoche. Mit Wikingerzeit oder Vorgeschichte als Schwerpunkt bleibt mehr Zeit für Objekte und Beschriftungen."
       }
     }
   },
@@ -1027,25 +1107,29 @@
         "history": "Carl Jacobsen’s collection brought ancient Mediterranean sculpture and modern art together. The Winter Garden connects galleries with very different light and scale.",
         "walk": "Enter from Dantes Plads, orient yourself at the Winter Garden, then choose the ancient galleries or modern paintings first.",
         "photoTip": "Use the Winter Garden’s central axis for the glass roof and palms, keeping circulation clear.",
-        "tip": "Check gallery closures and ticket conditions for the day, particularly if you want to see a specific collection."
+        "tip": "Check gallery closures and ticket conditions for the day, particularly if you want to see a specific collection.",
+        "planning": "Use the Winter Garden as a midpoint between the sculpture rooms and the paintings. Choose one wing if you only have time for a short visit."
       },
       "da": {
         "history": "Carl Jacobsen samlede antik middelhavsskulptur og nyere kunst. Vinterhaven forbinder sale med forskellige lysforhold og rumstørrelser.",
         "walk": "Gå ind fra Dantes Plads, orientér dig i Vinterhaven, og vælg antikke skulpturer eller malerier først.",
         "photoTip": "Brug Vinterhavens midterakse til glasloftet og palmerne, og hold gennemgangen fri.",
-        "tip": "Tjek eventuelle lukkede sale og billetreglerne, hvis du vil se en bestemt samling."
+        "tip": "Tjek eventuelle lukkede sale og billetreglerne, hvis du vil se en bestemt samling.",
+        "planning": "Brug Vinterhaven som pause mellem skulpturer og malerier. Vælg én fløj, hvis du har kort tid."
       },
       "zh": {
         "history": "卡尔·雅各布森把古地中海雕塑与近现代艺术汇集在这里。冬季花园连接光线与尺度差异很大的展室。",
         "walk": "从 Dantes Plads 入馆，在冬季花园确定方向，再选古代雕塑或近现代绘画作为第一站。",
         "photoTip": "沿冬季花园中轴拍棕榈和玻璃顶，保持通道畅通。",
-        "tip": "为某件作品专程前往时，先查展厅是否开放及当日门票规则。"
+        "tip": "为某件作品专程前往时，先查展厅是否开放及当日门票规则。",
+        "planning": "把冬季花园安排在雕塑和绘画两段之间。时间有限就只选一侧展厅慢慢看。"
       },
       "de": {
         "history": "Carl Jacobsen vereinte antike mediterrane Skulptur und moderne Kunst. Der Wintergarten verbindet Räume mit sehr unterschiedlichem Licht und Maßstab.",
         "walk": "Betritt das Museum am Dantes Plads, orientiere dich im Wintergarten und wähle zuerst Antike oder moderne Malerei.",
         "photoTip": "Fotografiere Palmen und Glasdach von der Mittelachse und halte den Durchgang frei.",
-        "tip": "Wer ein bestimmtes Werk sehen möchte, sollte die Öffnung der jeweiligen Galerie prüfen."
+        "tip": "Wer ein bestimmtes Werk sehen möchte, sollte die Öffnung der jeweiligen Galerie prüfen.",
+        "planning": "Nutze den Wintergarten als Pause zwischen Skulptur und Malerei. Für einen kurzen Besuch reicht ein Flügel."
       }
     }
   },
@@ -1077,25 +1161,29 @@
         "history": "Opened in 1843, Tivoli combines gardens, theatres and rides in the city center. The wooden roller coaster and the Pantomime Theatre reveal different periods of the park’s history.",
         "walk": "Enter from Vesterbrogade, circle the garden paths toward the lake, and save a second loop for the lights after dusk.",
         "photoTip": "Look across the lake at dusk for reflections and illuminated pavilions.",
-        "tip": "Opening follows seasons and events. Park entry and ride access are different products."
+        "tip": "Opening follows seasons and events. Park entry and ride access are different products.",
+        "planning": "Decide whether the day is for rides, gardens or an evening show. Look at admission and ride options separately before choosing a ticket."
       },
       "da": {
         "history": "Tivoli åbnede i 1843 og forener have, teater og forlystelser. Trærutsjebanen og Pantomimeteatret viser forskellige perioder af havens historie.",
         "walk": "Gå ind fra Vesterbrogade, tag en runde om søen, og vend tilbage, når lysene er tændt.",
         "photoTip": "Fotografér over søen i skumringen for at få pavillonerne og deres spejlinger med.",
-        "tip": "Åbningen følger sæsoner og arrangementer. Entré og ture i forlystelserne har særskilte priser."
+        "tip": "Åbningen følger sæsoner og arrangementer. Entré og ture i forlystelserne har særskilte priser.",
+        "planning": "Vælg mellem forlystelser, haver og aftenshow. Sammenlign entré og forlystelsesbilletter hver for sig."
       },
       "zh": {
         "history": "趣伏里 1843 年开园，在市中心把花园、剧场和游乐设施连在一起。木制过山车和哑剧剧场能看出公园不同时期的特色。",
         "walk": "从 Vesterbrogade 进园，先绕湖走花园，再留一圈给入夜后的灯景。",
         "photoTip": "傍晚隔湖取景，顺着亮起的亭台找水面倒影。",
-        "tip": "开园依季节和活动安排。入园票与游乐项目券分别查看。"
+        "tip": "开园依季节和活动安排。入园票与游乐项目券分别查看。",
+        "planning": "先定今天是玩项目、逛花园还是看夜场，再分开对照入园票和游乐项目票。"
       },
       "de": {
         "history": "Tivoli vereint seit 1843 Garten, Theater und Fahrgeschäfte. Holzachterbahn und Pantomimentheater erzählen von verschiedenen Phasen der Anlage.",
         "walk": "Geh von der Vesterbrogade hinein, umrunde den See und halte bei Einbruch der Dunkelheit noch einmal an.",
         "photoTip": "Fotografiere über den See, wenn sich die beleuchteten Pavillons im Wasser spiegeln.",
-        "tip": "Die Öffnung richtet sich nach Saison und Veranstaltungen. Eintritt und Fahrgeschäfte haben getrennte Angebote."
+        "tip": "Die Öffnung richtet sich nach Saison und Veranstaltungen. Eintritt und Fahrgeschäfte haben getrennte Angebote.",
+        "planning": "Entscheide dich zwischen Fahrgeschäften, Gartenrunde oder Abendshow. Vergleiche Eintritt und Fahrtickets getrennt."
       }
     }
   },
@@ -1127,25 +1215,29 @@
         "history": "Martin Nyrop’s brick City Hall opened in 1905. The gilded Absalon above the entrance and the National Romantic facade reward a close look.",
         "walk": "Approach from Rådhuspladsen, examine the facade and entrance, then ask at the visitor entrance about the hall and any tours.",
         "photoTip": "Step toward the far side of the square for the tower and broad facade in one frame.",
-        "tip": "The building is a working city hall. Check access for the interior and book any tower tour separately."
+        "tip": "The building is a working city hall. Check access for the interior and book any tower tour separately.",
+        "planning": "The square gives you the full profile of the clock tower. If you want to go inside, plan the public rooms and any guided tower visit as separate stops."
       },
       "da": {
         "history": "Martin Nyrops rådhus i røde mursten åbnede i 1905. Den forgyldte Absalon over indgangen og den nationalromantiske facade er værd at se nærmere på.",
         "walk": "Gå fra Rådhuspladsen til porten, og spørg ved besøgsindgangen om hallen og eventuelle rundvisninger.",
         "photoTip": "Fra den fjerneste side af pladsen er der plads til både tårn og facade i billedet.",
-        "tip": "Rådhuset er en arbejdsplads. Undersøg adgang til hallen og eventuel reservation til tårnet."
+        "tip": "Rådhuset er en arbejdsplads. Undersøg adgang til hallen og eventuel reservation til tårnet.",
+        "planning": "Fra pladsen ser du hele klokketårnet. Planlæg offentlige rum og en eventuel tårnrundvisning som hver sit stop."
       },
       "zh": {
         "history": "马丁·尼罗普设计的红砖市政厅于 1905 年启用。门上的镀金阿布萨隆像和民族浪漫主义立面适合慢看。",
         "walk": "从市政厅广场接近建筑，观察门厅和立面，再在访客入口询问大厅与导览安排。",
         "photoTip": "从广场远端拍宽阔立面和高塔。",
-        "tip": "市政厅仍用于办公。入内参观及登塔导览先查当日安排。"
+        "tip": "市政厅仍用于办公。入内参观及登塔导览先查当日安排。",
+        "planning": "市政厅广场能看完整钟楼轮廓。要进楼时，把公共区域和钟楼导览分开安排。"
       },
       "de": {
         "history": "Martin Nyrops Backsteinrathaus wurde 1905 eröffnet. Der vergoldete Absalon über dem Portal und die nationalromantische Fassade lohnen einen zweiten Blick.",
         "walk": "Überquere den Rathausplatz, betrachte den Eingang und frage am Besucherzugang nach Halle und Führungen.",
         "photoTip": "Von der entfernten Platzseite passen die breite Fassade und der Turm ins Bild.",
-        "tip": "Das Rathaus ist in Betrieb. Prüfe den Zugang und reserviere eine Turmführung separat."
+        "tip": "Das Rathaus ist in Betrieb. Prüfe den Zugang und reserviere eine Turmführung separat.",
+        "planning": "Vom Platz siehst du das ganze Profil des Uhrturms. Plane öffentliche Innenräume und eine Turmführung getrennt ein."
       }
     }
   },
@@ -1162,7 +1254,7 @@
     "operator": "Københavns Kommune · Thorvaldsens Museum",
     "access": "museum",
     "area": "oldTown",
-    "source": "https://www.visitcopenhagen.com/copenhagen/planning/thorvaldsens-museum-gdk410505",
+    "source": "https://www.thorvaldsensmuseum.dk/en/abningstider",
     "photo": {
       "url": "/nearby/thorvaldsens-museum.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Thorvaldsens_museum.jpg",
@@ -1177,25 +1269,29 @@
         "history": "The museum opened in 1848 for Bertel Thorvaldsen’s works and collections. Colored walls and patterned floors surround plaster models and finished sculptures.",
         "walk": "Start in the main sculpture rooms, compare the models with finished figures, then circle the exterior toward the canal.",
         "photoTip": "From the canal-side pavement, frame the colorful facade along its length.",
-        "tip": "This is a compact stop beside Christiansborg. Consult the museum for changing exhibitions and admission."
+        "tip": "This is a compact stop beside Christiansborg. Consult the museum for changing exhibitions and admission.",
+        "planning": "Spend time on the contrast between white sculpture, coloured walls and patterned floors. The rooms themselves are worth looking at between individual works."
       },
       "da": {
         "history": "Museet åbnede i 1848 for Bertel Thorvaldsens værker og samlinger. Farvede vægge og mønstrede gulve omgiver gipsmodeller og færdige skulpturer.",
         "walk": "Sammenlign modeller og færdige figurer i salene, og gå derefter langs kanalen udenfor.",
         "photoTip": "Fra kanalen kan du fotografere den farvede facade på langs.",
-        "tip": "Museet ligger tæt på Christiansborg. Se oplysninger om entré og særudstillinger inden besøget."
+        "tip": "Museet ligger tæt på Christiansborg. Se oplysninger om entré og særudstillinger inden besøget.",
+        "planning": "Læg mærke til kontrasten mellem hvide figurer, farvede vægge og mønstrede gulve. Kig også på rummene mellem værkerne."
       },
       "zh": {
         "history": "展馆于 1848 年开放，展出托瓦尔森的作品与收藏。彩墙、图案地砖与石膏模型及成品雕塑共同构成展览。",
         "walk": "先在雕塑展厅比较模型和成品，出门后沿运河看外立面。",
         "photoTip": "站在运河边步道，沿建筑长度拍摄彩色立面。",
-        "tip": "与克里斯蒂安堡宫相邻，适合加进同一趟行程。先查临展与门票。"
+        "tip": "与克里斯蒂安堡宫相邻，适合加进同一趟行程。先查临展与门票。",
+        "planning": "留意白色雕塑、彩色墙面与图案地板的对比。两件作品之间也抬头看看展厅本身。"
       },
       "de": {
         "history": "Seit 1848 beherbergt das Museum Werke und Sammlungen Bertel Thorvaldsens. Farbige Wände und gemusterte Böden umgeben Gipsmodelle und fertige Skulpturen.",
         "walk": "Vergleiche in den Skulpturensälen Modelle und fertige Figuren, dann geh außen am Kanal entlang.",
         "photoTip": "Vom Uferweg erhältst du einen flachen Blick längs der farbigen Fassade.",
-        "tip": "Der kurze Museumsbesuch lässt sich mit Christiansborg verbinden. Prüfe Eintritt und Sonderausstellungen."
+        "tip": "Der kurze Museumsbesuch lässt sich mit Christiansborg verbinden. Prüfe Eintritt und Sonderausstellungen.",
+        "planning": "Achte auf den Kontrast zwischen weißen Figuren, farbigen Wänden und gemusterten Böden. Die Räume verdienen zwischen den Werken einen eigenen Blick."
       }
     }
   },
@@ -1227,25 +1323,29 @@
         "history": "DAC occupies BLOX, a waterfront building assembled from offset volumes. The exhibitions examine buildings, streets and the ways people use them.",
         "walk": "Enter from Bryghuspladsen, work through the current exhibitions, then walk the exterior harbour edge to read the building in context.",
         "photoTip": "From the waterfront promenade, photograph the stacked glass forms against the harbour.",
-        "tip": "Check the current program for workshops and architecture walks, which may use separate bookings."
+        "tip": "Check the current program for workshops and architecture walks, which may use separate bookings.",
+        "planning": "Walk around BLOX first, then see the exhibitions. The harbour side and street side show why the same building feels different depending on the approach."
       },
       "da": {
         "history": "DAC ligger i BLOX, der består af forskudte bygningsvolumener ved havnen. Udstillingerne handler om bygninger, gader og den måde, byen bliver brugt på.",
         "walk": "Gå ind ved Bryghuspladsen, se udstillingerne, og betragt derefter bygningen fra havnestien.",
         "photoTip": "Fra promenaden kan du få glasvolumenerne og havnen i samme billede.",
-        "tip": "Byvandringer og workshops kan kræve særskilt reservation."
+        "tip": "Byvandringer og workshops kan kræve særskilt reservation.",
+        "planning": "Gå først rundt om BLOX og se derefter udstillingerne. Havne- og gadesiden viser, hvorfor bygningen opleves forskelligt fra de to retninger."
       },
       "zh": {
         "history": "丹麦建筑中心位于由错落体块构成的 BLOX。展览聚焦建筑、街道以及人与城市空间的关系。",
         "walk": "从 Bryghuspladsen 入馆，看完展览后沿港边走一段，回看整个体块和周边环境。",
         "photoTip": "在滨水步道取景，把叠起的玻璃盒子与港面放在一起。",
-        "tip": "建筑步行导览和工作坊可能另需预约，以场馆当期活动表为准。"
+        "tip": "建筑步行导览和工作坊可能另需预约，以场馆当期活动表为准。",
+        "planning": "先进馆前绕 BLOX 一圈。从港湾侧和街道侧各看一遍，就能体会这座建筑如何回应两种城市空间。"
       },
       "de": {
         "history": "Das Zentrum liegt im BLOX, einem aus versetzten Volumen gebildeten Neubau am Hafen. Die Ausstellungen erkunden Architektur, Straßen und Stadtnutzung.",
         "walk": "Geh vom Bryghuspladsen hinein, besuche die Ausstellungen und betrachte den Bau anschließend vom Hafenweg.",
         "photoTip": "Die gestapelten Glasvolumen lassen sich von der Promenade mit dem Hafen kombinieren.",
-        "tip": "Workshops und Architekturspaziergänge können eine eigene Buchung erfordern."
+        "tip": "Workshops und Architekturspaziergänge können eine eigene Buchung erfordern.",
+        "planning": "Geh zuerst um BLOX und besuche dann die Ausstellungen. Hafen- und Straßenseite erklären, warum sich das Gebäude je nach Zugang anders anfühlt."
       }
     }
   },
@@ -1277,25 +1377,29 @@
         "history": "The Royal Danish Library’s harbour extension is clad in dark polished stone. A tall atrium opens the building toward the water and links back to the historic library.",
         "walk": "Enter from the waterfront, look through the atrium, and check which exhibition rooms are open before crossing toward the courtyard.",
         "photoTip": "Use the promenade for a facade view and the atrium for a photograph of the diagonal bridges and harbour light.",
-        "tip": "Public areas, reading rooms and ticketed events have different access requirements. Keep conversations quiet inside."
+        "tip": "Public areas, reading rooms and ticketed events have different access requirements. Keep conversations quiet inside.",
+        "planning": "Compare the sloping stone façade from the quay with the harbour view inside the atrium. Give reading and study areas the same quiet you would in any library."
       },
       "da": {
         "history": "Det Kongelige Biblioteks havneudvidelse er beklædt med mørk poleret sten. Atriet åbner sig mod vandet og forbinder den nye og den historiske bygning.",
         "walk": "Gå ind fra havnen, se atriet og undersøg, hvilke udstillinger der er åbne, før du går videre mod gården.",
         "photoTip": "Brug promenaden til facaden og atriet til de skrå broer og lyset fra havnen.",
-        "tip": "Offentlige områder, læsesale og arrangementer har forskellige adgangsregler. Tal dæmpet indendørs."
+        "tip": "Offentlige områder, læsesale og arrangementer har forskellige adgangsregler. Tal dæmpet indendørs.",
+        "planning": "Sammenlign den skrå stenfacade fra kajen med havneblikket fra atriet. Vis hensyn og hold ro ved læsepladserne."
       },
       "zh": {
         "history": "皇家图书馆新翼以深色抛光石材面向港口。高挑中庭引入水面光线，并连接后方的旧图书馆。",
         "walk": "从水边入口进入，先看中庭，再按开放情况选择展厅或走向后侧庭院。",
         "photoTip": "滨水步道适合拍立面，中庭适合拍斜向连桥与水面光线。",
-        "tip": "公共区域、阅览室和售票活动的开放规则各异。馆内请放低音量。"
+        "tip": "公共区域、阅览室和售票活动的开放规则各异。馆内请放低音量。",
+        "planning": "先在码头看倾斜的石材立面，再进中庭回望港湾。经过阅览区时放轻声音。"
       },
       "de": {
         "history": "Die Hafenerweiterung der Königlichen Bibliothek ist mit dunklem poliertem Stein verkleidet. Ein hohes Atrium öffnet den Blick aufs Wasser und verbindet den Altbau.",
         "walk": "Geh vom Wasser hinein, betrachte das Atrium und prüfe die geöffneten Ausstellungsräume auf dem Weg zum Hof.",
         "photoTip": "Nimm die Fassade von der Promenade oder die schrägen Brücken im Atrium auf.",
-        "tip": "Für öffentliche Bereiche, Lesesäle und Veranstaltungen gelten verschiedene Regeln. Sprich im Gebäude leise."
+        "tip": "Für öffentliche Bereiche, Lesesäle und Veranstaltungen gelten verschiedene Regeln. Sprich im Gebäude leise.",
+        "planning": "Vergleiche die geneigte Steinfassade am Kai mit dem Hafenblick aus dem Atrium. Halte dich in den Lesebereichen leise."
       }
     }
   },
@@ -1327,25 +1431,29 @@
         "history": "The Baroque church is recognizable by its gilded exterior spiral spire. The tower climb changes from enclosed stairs to a narrow open-air section above Christianshavn.",
         "walk": "Walk from Christianshavn station via the canal, visit the church when open, then use the separate tower entrance if booked.",
         "photoTip": "Photograph the spiral from the opposite canal bank for a wider view of the surrounding neighborhood.",
-        "tip": "The tower has steep stairs and may close in bad weather. Book a timed climb and decide on the exterior option if heights are uncomfortable."
+        "tip": "The tower has steep stairs and may close in bad weather. Book a timed climb and decide on the exterior option if heights are uncomfortable.",
+        "planning": "Look at the spiral from the pavement before booking the climb. Choose the street view if steep steps or exposed heights would spoil the visit."
       },
       "da": {
         "history": "Barokkirken kendes på det forgyldte spir med den udvendige trappe. På tårnturen afløses indvendige trapper af et smalt stykke i det fri.",
         "walk": "Gå langs kanalen fra Christianshavn, besøg kirkerummet, når det er åbent, og brug tårnets særskilte indgang med billet.",
         "photoTip": "Fra den modsatte kanalbred kan du få spiret med sammen med kvarterets tage.",
-        "tip": "Tårnets stejle trapper passer ikke til alle, og vejret kan lukke ruten. Reservér en tid, hvis du vil op."
+        "tip": "Tårnets stejle trapper passer ikke til alle, og vejret kan lukke ruten. Reservér en tid, hvis du vil op.",
+        "planning": "Se spiralen fra fortovet, før du booker. Vælg udsigten fra gaden, hvis stejle trin eller højder gør turen mindre god."
       },
       "zh": {
         "history": "巴洛克式救世主教堂以镀金外螺旋塔尖著称。登塔先走室内楼梯，最后一段是暴露在户外的窄梯。",
         "walk": "从 Christianshavn 地铁站沿运河步行，开放时先进教堂，预约登塔则找单独入口。",
         "photoTip": "在运河对岸取景，把盘旋塔尖与街区屋顶一起拍进去。",
-        "tip": "陡梯不适合所有访客，恶劣天气也可能关闭。计划登塔可预订时段。"
+        "tip": "陡梯不适合所有访客，恶劣天气也可能关闭。计划登塔可预订时段。",
+        "planning": "先从街上看清塔尖螺旋再决定登塔。怕高或不适合走陡梯，就把街角外观作为这一站的重点。"
       },
       "de": {
         "history": "Die Barockkirche ist an der vergoldeten Außenspirale erkennbar. Auf geschlossene Treppen folgt oben eine schmale Strecke im Freien.",
         "walk": "Geh von der Metro Christianshavn am Kanal entlang zur Kirche. Der gebuchte Turmaufstieg hat einen eigenen Eingang.",
         "photoTip": "Vom gegenüberliegenden Kanalufer passt der Turm zusammen mit den Dächern ins Bild.",
-        "tip": "Steile Treppen und Wetter können den Turmbesuch einschränken. Reserviere bei Bedarf ein Zeitfenster."
+        "tip": "Steile Treppen und Wetter können den Turmbesuch einschränken. Reserviere bei Bedarf ein Zeitfenster.",
+        "planning": "Sieh die Spirale vom Gehweg, bevor du buchst. Bei Höhenangst oder Schwierigkeiten mit steilen Treppen lohnt der Blick von der Straße."
       }
     }
   },
@@ -1377,25 +1485,29 @@
         "history": "A former industrial welding hall on Refshaleøen gives this art center room for large-scale installations. Each exhibition uses the height and darkness differently.",
         "walk": "Follow signs from the Refshaleøen stop to the hall, check the current installations, then take the waterfront path back if time allows.",
         "photoTip": "Frame the industrial entrance from the forecourt and follow each installation’s photography rules.",
-        "tip": "Look at the program before travelling out. Sound, darkness or flashing light can vary by installation."
+        "tip": "Look at the program before travelling out. Sound, darkness or flashing light can vary by installation.",
+        "planning": "The large halls are part of the experience. Check the exhibition programme before crossing the harbour and leave time to view large installations from more than one position."
       },
       "da": {
         "history": "Den tidligere svejsehal på Refshaleøen giver plads til store kunstinstallationer. Udstillingerne bruger hallens højde, mørke og lyd på forskellige måder.",
         "walk": "Følg skiltene fra Refshaleøen til hallen, vælg udstillingerne, og gå eventuelt langs havnen på vejen tilbage.",
         "photoTip": "Fotografér industriindgangen fra forpladsen, og følg udstillingernes egne fotoregler.",
-        "tip": "Læs programmet før turen. Der kan være høj lyd, mørke eller blinkende lys i nogle værker."
+        "tip": "Læs programmet før turen. Der kan være høj lyd, mørke eller blinkende lys i nogle værker.",
+        "planning": "De store haller er en del af oplevelsen. Se programmet før turen over havnen, og oplev store installationer fra flere steder i rummet."
       },
       "zh": {
         "history": "雷夫斯哈勒岛的旧焊接厂房成为当代艺术中心。大型装置借助高挑空间，改变观众对光线、声音和尺度的感受。",
         "walk": "从 Refshaleøen 站循指示走到展馆，按当期展览选路线，再沿港边步道返回。",
         "photoTip": "从前庭取景拍工业建筑入口。各展览的馆内拍照规则可能不同。",
-        "tip": "专程前去前先看展览内容。部分装置会用到强声、昏暗空间或闪光。"
+        "tip": "专程前去前先看展览内容。部分装置会用到强声、昏暗空间或闪光。",
+        "planning": "大尺度展厅本身就是体验的一部分。过港前先看展览日历，进馆后给大型装置留时间，从几个位置换着看。"
       },
       "de": {
         "history": "Eine frühere Schweißhalle auf Refshaleøen bietet Platz für großformatige Installationen. Licht, Höhe und Klang spielen je nach Ausstellung eine andere Rolle.",
         "walk": "Folge von der Haltestelle Refshaleøen den Schildern zur Halle, wähle die Ausstellungen und geh bei Zeit am Wasser zurück.",
         "photoTip": "Fotografiere den Industrieeingang vom Vorplatz. Drinnen gelten die Regeln der jeweiligen Installation.",
-        "tip": "Prüfe das Programm vor der Anfahrt. Manche Werke nutzen Dunkelheit, lauten Ton oder Lichtblitze."
+        "tip": "Prüfe das Programm vor der Anfahrt. Manche Werke nutzen Dunkelheit, lauten Ton oder Lichtblitze.",
+        "planning": "Die großen Hallen gehören zum Erlebnis. Sieh vor der Hafenquerung ins Programm und betrachte große Installationen aus mehreren Positionen."
       }
     }
   },
@@ -1427,25 +1539,29 @@
         "history": "Daniel Libeskind designed angled interiors inside a historic building on Slotsholmen. The collection traces Jewish life in Denmark across several centuries.",
         "walk": "Follow the signs into Proviantpassagen, move slowly through the sloping interiors, then continue toward the library garden.",
         "photoTip": "Use the courtyard approach to show how the entrance sits among the older buildings.",
-        "tip": "Check museum guidance for accessibility and security before visiting. The entrance is in the passage away from the main road."
+        "tip": "Check museum guidance for accessibility and security before visiting. The entrance is in the passage away from the main road.",
+        "planning": "Give the sloping walls and angled rooms time alongside the objects. The compact layout makes this a focused historic stop on a walk through Slotsholmen."
       },
       "da": {
         "history": "Daniel Libeskind tegnede skrå rum i den historiske bygning på Slotsholmen. Samlingen fortæller om flere hundrede års jødisk liv i Danmark.",
         "walk": "Følg skiltene til Proviantpassagen, gå roligt gennem rummene, og fortsæt til Bibliotekshaven bagefter.",
         "photoTip": "Fra gården kan du vise indgangen i sammenhæng med de gamle bygninger.",
-        "tip": "Tjek tilgængelighed og sikkerhedsregler inden besøget. Indgangen ligger i passagen."
+        "tip": "Tjek tilgængelighed og sikkerhedsregler inden besøget. Indgangen ligger i passagen.",
+        "planning": "Se både genstandene og de skrå vægge og vinkler. Det kompakte museum er et koncentreret historisk stop på turen gennem Slotsholmen."
       },
       "zh": {
         "history": "丹尼尔·里伯斯金在宫堡岛的旧建筑里设计了倾斜展厅，用建筑与藏品讲述丹麦犹太社群几个世纪的历史。",
         "walk": "循标志进入 Proviantpassagen，慢走倾斜的展厅，出馆可接着去皇家图书馆花园。",
         "photoTip": "在前往入口的庭院方向取景，能看见展馆与旧建筑的关系。",
-        "tip": "先查看无障碍与安检规定。博物馆入口在通道内。"
+        "tip": "先查看无障碍与安检规定。博物馆入口在通道内。",
+        "planning": "看展品时也观察倾斜墙面与转折展厅。展馆紧凑，适合作为宫堡岛步行中的一站专心参观。"
       },
       "de": {
         "history": "Daniel Libeskind entwarf schräge Räume in einem historischen Haus auf Slotsholmen. Die Sammlung erzählt mehrere Jahrhunderte jüdischen Lebens in Dänemark.",
         "walk": "Folge den Schildern in die Proviantpassagen, geh langsam durch die schrägen Räume und weiter zum Bibliotheksgarten.",
         "photoTip": "Vom Hof aus lässt sich der Zugang im Zusammenhang mit den historischen Bauten zeigen.",
-        "tip": "Informiere dich über Barrierefreiheit und Sicherheitsregeln. Der Eingang liegt in der Passage."
+        "tip": "Informiere dich über Barrierefreiheit und Sicherheitsregeln. Der Eingang liegt in der Passage.",
+        "planning": "Nimm dir neben den Objekten Zeit für schräge Wände und abgewinkelte Räume. Das kompakte Museum passt gut in einen Rundgang auf Slotsholmen."
       }
     }
   },
@@ -1477,25 +1593,29 @@
         "history": "The former St Nicholas Church now houses contemporary art. Its old tower and tall church volumes give installations a distinctive setting.",
         "walk": "Leave Strøget at Nikolaj Plads, circle the tower base, then enter to see how the current show uses the church interior.",
         "photoTip": "From the square, step back from the base for a clear view of the tower above the former church.",
-        "tip": "Exhibitions and public access vary during installation periods. Check the calendar before making a special trip."
+        "tip": "Exhibitions and public access vary during installation periods. Check the calendar before making a special trip.",
+        "planning": "Walk around the former church first. Inside, look at how the current exhibition uses the tall nave and the building’s vertical space."
       },
       "da": {
         "history": "Den tidligere Sankt Nikolaj Kirke rummer nu samtidskunst. Det gamle tårn og de høje kirkerum præger mødet med installationerne.",
         "walk": "Drej fra Strøget ind på Nikolaj Plads, gå rundt om tårnet, og se, hvordan udstillingen bruger kirkerummet.",
         "photoTip": "Træd et stykke tilbage på pladsen for at få tårnet og taget med.",
-        "tip": "Udstillingsskift kan ændre åbningen. Tjek kalenderen før en særskilt tur."
+        "tip": "Udstillingsskift kan ændre åbningen. Tjek kalenderen før en særskilt tur.",
+        "planning": "Gå først rundt om den tidligere kirke. Se derefter, hvordan udstillingen bruger det høje kirkeskib og pladsen opad."
       },
       "zh": {
         "history": "旧圣尼古拉教堂改为当代艺术展馆。原来的塔楼和高挑教堂空间给装置作品留下很大的发挥余地。",
         "walk": "从 Strøget 折入 Nikolaj Plads，绕塔基一圈，再入内看当期作品如何使用教堂空间。",
         "photoTip": "在广场上退后一些，把塔身连同旧教堂屋顶拍进去。",
-        "tip": "换展施工期间的开放时间可能调整，专程去之前看展历。"
+        "tip": "换展施工期间的开放时间可能调整，专程去之前看展历。",
+        "planning": "先绕旧教堂看外观。进馆后注意当期展览怎样利用高挑的中殿和垂直空间。"
       },
       "de": {
         "history": "In der ehemaligen Nikolaikirche wird zeitgenössische Kunst gezeigt. Der alte Turm und der hohe Kirchenraum geben Installationen einen besonderen Rahmen.",
         "walk": "Biege vom Strøget zum Nikolaj Plads ab, umrunde den Turm und sieh, wie die aktuelle Ausstellung den Kirchenraum nutzt.",
         "photoTip": "Tritt auf dem Platz für einen Blick auf Turm und Kirchendach zurück.",
-        "tip": "Ausstellungswechsel können die Öffnung beeinflussen. Prüfe den Kalender vor dem Besuch."
+        "tip": "Ausstellungswechsel können die Öffnung beeinflussen. Prüfe den Kalender vor dem Besuch.",
+        "planning": "Geh zuerst um die ehemalige Kirche. Achte innen darauf, wie die Ausstellung das hohe Kirchenschiff und den Raum nach oben nutzt."
       }
     }
   },
@@ -1527,25 +1647,29 @@
         "history": "Two glass market halls and the outdoor space between them form a food stop near Nørreport. The stalls make it easy to compare takeaway meals and things to carry into the garden.",
         "walk": "Start at the Frederiksborggade side, walk through both halls before buying, then use the outdoor area for a pause.",
         "photoTip": "From the plaza, use the glass fronts and outdoor stalls to show the market layout.",
-        "tip": "Entry is free. Individual stall hours and seating differ, particularly around lunch and weekends."
+        "tip": "Entry is free. Individual stall hours and seating differ, particularly around lunch and weekends.",
+        "planning": "Look through both halls before ordering. Try one item to eat on the spot and choose something easy to carry if you are walking back to the garden."
       },
       "da": {
         "history": "To glashaller og de udendørs boder danner madmarkedet ved Nørreport. Her kan du finde en hurtig frokost eller proviant til Kongens Have.",
         "walk": "Start ved Frederiksborggade, se begge haller, inden du køber, og tag en pause udenfor.",
         "photoTip": "Et billede fra pladsen viser både glasfacaderne og boderne i det fri.",
-        "tip": "Der er fri adgang. Åbningstider og siddepladser varierer fra bod til bod."
+        "tip": "Der er fri adgang. Åbningstider og siddepladser varierer fra bod til bod.",
+        "planning": "Se begge haller, før du bestiller. Smag noget på stedet, og vælg noget nemt at tage med, hvis du går tilbage til haven."
       },
       "zh": {
         "history": "两座玻璃市场大厅和中间的室外摊位组成 Nørreport 旁的美食市场。可以先走一圈，比较即食午餐和适合带去公园的食物。",
         "walk": "从 Frederiksborggade 进市场，逛完两座大厅再挑食物，在室外区域稍歇。",
         "photoTip": "从广场拍玻璃立面和室外摊位，让人一眼看出市场布局。",
-        "tip": "入场免费。各摊位营业时间与座位不同，周末午餐高峰更适合买外带。"
+        "tip": "入场免费。各摊位营业时间与座位不同，周末午餐高峰更适合买外带。",
+        "planning": "点餐前先逛两座大厅。可以挑一样现场吃，回花园还有一段路就选方便带走的食物。"
       },
       "de": {
         "history": "Zwei verglaste Hallen und Außenstände bilden den Lebensmittelmarkt bei Nørreport. Das Angebot reicht von einem Mittagessen bis zum Proviant für den Königsgarten.",
         "walk": "Beginne an der Frederiksborggade, geh durch beide Hallen und mache draußen eine Pause.",
         "photoTip": "Zeige vom Platz aus die Glasfronten zusammen mit den Außenständen.",
-        "tip": "Der Zugang ist frei. Öffnungszeiten und Sitzplätze sind von Stand zu Stand unterschiedlich."
+        "tip": "Der Zugang ist frei. Öffnungszeiten und Sitzplätze sind von Stand zu Stand unterschiedlich.",
+        "planning": "Schau in beide Hallen, bevor du bestellst. Iss etwas vor Ort und wähle für den Rückweg zum Garten etwas, das sich gut mitnehmen lässt."
       }
     }
   }
