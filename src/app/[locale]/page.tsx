@@ -1,3 +1,9 @@
+import { hasLocale } from 'next-intl';
+import { notFound } from 'next/navigation';
+import { routing } from '@/i18n/routing';
+import { copy } from '@/nearby/labels';
+import { places } from '@/nearby/places';
+import NearbyPlaces from '@/components/NearbyPlaces';
 import { setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -20,6 +26,7 @@ export default async function HomePage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
   const baseUrl = 'https://www.kongenshave.com';
@@ -76,7 +83,7 @@ export default async function HomePage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <Header />
+      <Header nearbyLabel={copy[locale].nearby} />
       <main>
         <Hero />
         <Intro />
@@ -90,6 +97,9 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <MapEmbed />
+        <div id="nearby" className="section-padding mx-auto max-w-5xl scroll-mt-16">
+          <NearbyPlaces locale={locale} heading={copy[locale].nearby} list={places.slice(0, 6)} showAll />
+        </div>
       </main>
       <Footer />
     </>

@@ -5,7 +5,7 @@ import LanguageToggle from './LanguageToggle';
 import ThemeToggle from './ThemeToggle';
 import { useState, useEffect } from 'react';
 
-export default function Header() {
+export default function Header({ nearbyLabel }: { nearbyLabel?: string }) {
   const t = useTranslations('header');
   const locale = useLocale();
   const prefix = locale === 'en' ? '' : `/${locale}`;
@@ -29,21 +29,26 @@ export default function Header() {
       }}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-        <a href="/" className="font-display text-lg font-semibold tracking-tight" style={{ color: scrolled ? 'var(--text-primary)' : '#fff' }}>
+        <a href={prefix || '/'} className="font-display text-lg font-semibold tracking-tight" style={{ color: scrolled ? 'var(--text-primary)' : '#fff' }}>
           The King's Garden
         </a>
 
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="hidden lg:flex items-center gap-5">
           {(['gallery', 'reviews', 'map'] as const).map((section) => (
             <a
               key={section}
-              href={`/#${section}`}
+              href={`${prefix || '/'}#${section}`}
               className="text-sm font-medium transition-colors"
               style={{ color: linkColor }}
             >
               {t(section)}
             </a>
           ))}
+          {nearbyLabel && (
+            <a href={`${prefix}/nearby`} className="text-sm font-medium transition-colors" style={{ color: linkColor }}>
+              {nearbyLabel}
+            </a>
+          )}
           <a href={`${prefix}/picnic-spots`} className="text-sm font-medium transition-colors" style={{ color: linkColor }}>
             {t('picnic')}
           </a>

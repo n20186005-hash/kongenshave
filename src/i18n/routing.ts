@@ -13,6 +13,8 @@ export const routing = defineRouting({
     '/cookie-settings': '/cookie-settings',
     '/picnic-spots': '/picnic-spots',
     '/things-to-do': '/things-to-do',
+    '/nearby': '/nearby',
+    '/nearby/[slug]': '/nearby/[slug]',
   },
 });
 

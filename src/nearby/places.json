@@ -1,0 +1,1552 @@
+[
+  {
+    "slug": "rosenborg-castle",
+    "name": {
+      "en": "Rosenborg Castle",
+      "da": "Rosenborg Slot",
+      "zh": "罗森堡宫",
+      "de": "Schloss Rosenborg"
+    },
+    "address": "Øster Voldgade 4A, 1307 København",
+    "stop": "Nørreport",
+    "operator": "The Royal Danish Collection",
+    "access": "museum",
+    "area": "gardens",
+    "source": "https://denkongeligesamling.dk/en/rosenborg-castle/plan-your-visit/",
+    "photo": {
+      "url": "/nearby/rosenborg-castle.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Rosenborg_Castle,_Copenhagen.jpg",
+      "author": "Cha già José from Vienna, Austria",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "width": 960,
+      "height": 638
+    },
+    "text": {
+      "en": {
+        "history": "Christian IV built this Dutch Renaissance castle as a royal retreat. Inside, compare the slender towers outside with the ceremonial interiors and the Crown Jewels below ground.",
+        "walk": "Enter from Øster Voldgade, work through the historic rooms, then follow the treasury signs before returning to the garden.",
+        "photoTip": "Frame the castle from the garden path across the moat, with a little room above the copper spires.",
+        "tip": "Reserve the interior for a separate stop from the free King’s Garden. The castle rooms and treasury are on different levels."
+      },
+      "da": {
+        "history": "Christian IV opførte renæssanceslottet som lystslot. De slanke tårne, de kongelige rum og kronjuvelerne i kælderen fortæller hver sin del af historien.",
+        "walk": "Gå ind fra Øster Voldgade, se de historiske rum, og følg derefter skiltningen til skatkammeret.",
+        "photoTip": "Fotografér slottet fra havestien på den anden side af voldgraven, med luft over tårnspirene.",
+        "tip": "Sæt særskilt tid af til slottet og den gratis Kongens Have. Skatkammeret og de øvrige rum ligger på forskellige etager."
+      },
+      "zh": {
+        "history": "克里斯蒂安四世把这座荷兰文艺复兴式城堡用作皇家行宫。花园里的铜尖塔、楼上的礼仪厅和地下的王冠珠宝各有看点。",
+        "walk": "从 Øster Voldgade 一侧进宫，先看历史房间，再按指示去宝库，最后回到国王花园。",
+        "photoTip": "在护城河对面的园路取景，为铜绿尖塔留出上方空间。",
+        "tip": "城堡需要单独购票。宫室与宝库分处不同楼层，建议与免费花园分开安排时间。"
+      },
+      "de": {
+        "history": "Christian IV. ließ das Schloss im Stil der niederländischen Renaissance als Rückzugsort bauen. Auf die schlanken Türme folgen prächtige Räume und die Kronjuwelen im Untergeschoss.",
+        "walk": "Betritt das Schloss von Øster Voldgade, besichtige die historischen Räume und folge dann den Schildern zur Schatzkammer.",
+        "photoTip": "Fotografiere vom Gartenweg über den Graben und lass über den kupfernen Turmspitzen Platz.",
+        "tip": "Plane das Schloss getrennt vom kostenlosen Königsgarten. Die Räume und die Schatzkammer liegen auf verschiedenen Ebenen."
+      }
+    }
+  },
+  {
+    "slug": "botanical-garden",
+    "name": {
+      "en": "Botanical Garden",
+      "da": "Botanisk Have",
+      "zh": "哥本哈根植物园",
+      "de": "Botanischer Garten"
+    },
+    "address": "Gothersgade 128, 1123 København",
+    "stop": "Nørreport",
+    "operator": "Statens Naturhistoriske Museum · Københavns Universitet",
+    "access": "garden",
+    "area": "gardens",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/the-botanical-garden-gdk422317",
+    "photo": {
+      "url": "/nearby/botanical-garden.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Botanical_Garden,_Copenhagen.jpg",
+      "author": "GoEThe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "The university garden is a living plant collection. The nineteenth-century Palm House rises over outdoor beds arranged by plant groups and growing conditions.",
+        "walk": "Enter on Gothersgade, circle the pond and plant beds, then decide whether to visit the Palm House.",
+        "photoTip": "Shoot across the water toward the greenhouse, using the shoreline to lead the eye.",
+        "tip": "The outdoor garden and Palm House have different hours and admission arrangements."
+      },
+      "da": {
+        "history": "Universitetets have er en levende plantesamling. Palmehuset fra 1800-tallet rager op over bede med planter fra forskellige voksesteder.",
+        "walk": "Gå ind fra Gothersgade, tag en runde om søen, og beslut derefter, om du vil ind i Palmehuset.",
+        "photoTip": "Brug søbredden som linje i billedet, når du fotograferer væksthuset over vandet.",
+        "tip": "Den udendørs have og Palmehuset har forskellige åbningstider og adgangsregler."
+      },
+      "zh": {
+        "history": "这座大学植物园收集和栽培活体植物。十九世纪的棕榈温室俯瞰按植物类群和生长环境布置的室外种植区。",
+        "walk": "从 Gothersgade 入园，绕池塘走一圈，再看当天是否适合进棕榈温室。",
+        "photoTip": "隔水把温室拍进画面，以池岸线引导视线。",
+        "tip": "室外园区与棕榈温室的时间、收费规则不同，出发前分别查看。"
+      },
+      "de": {
+        "history": "Der Universitätsgarten beherbergt eine lebende Pflanzensammlung. Das Palmenhaus aus dem 19. Jahrhundert überragt Beete, die nach Pflanzengruppen und Standort geordnet sind.",
+        "walk": "Geh von der Gothersgade hinein, umrunde den Teich und entscheide dann, ob du das Palmenhaus besuchst.",
+        "photoTip": "Fotografiere über das Wasser und nutze das Ufer als Linie zum Gewächshaus.",
+        "tip": "Für Freigelände und Palmenhaus gelten unterschiedliche Öffnungszeiten und Eintrittsregeln."
+      }
+    }
+  },
+  {
+    "slug": "smk",
+    "name": {
+      "en": "National Gallery of Denmark",
+      "da": "Statens Museum for Kunst",
+      "zh": "丹麦国家美术馆",
+      "de": "Dänische Nationalgalerie"
+    },
+    "address": "Sølvgade 48–50, 1307 København",
+    "stop": "Nørreport",
+    "operator": "Statens Museum for Kunst",
+    "access": "museum",
+    "area": "gardens",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/smk-the-national-gallery-of-denmark-gdk427321",
+    "photo": {
+      "url": "/nearby/smk.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:K%C3%B8benhavn_Statens_Museum_for_Kunst_(Denmark%27s_National_Gallery).jpg",
+      "author": "JRodSilva",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "Denmark’s national gallery spans centuries of Danish and international art. A bright passage connects the historic building with its modern extension.",
+        "walk": "Start with the Danish and Nordic galleries, cross the sculpture street and pick one temporary exhibition if time allows.",
+        "photoTip": "Use the forecourt for the historic facade and look down the glazed passage for an interior architectural view.",
+        "tip": "Choose a collection before arriving. The museum is easy to combine with the adjacent Østre Anlæg park."
+      },
+      "da": {
+        "history": "Statens Museum for Kunst viser dansk og international kunst fra flere århundreder. Den lyse skulpturgade forbinder den ældre bygning med tilbygningen.",
+        "walk": "Begynd med den danske og nordiske kunst, kryds skulpturgaden, og vælg en særudstilling, hvis tiden rækker.",
+        "photoTip": "Tag et billede af den historiske facade fra forpladsen og af glasgangen fra en af enderne.",
+        "tip": "Vælg en samling på forhånd. Kombinér eventuelt besøget med en tur i Østre Anlæg."
+      },
+      "zh": {
+        "history": "丹麦国家美术馆收藏跨越多个世纪的丹麦与国际艺术。采光明亮的长廊把旧馆和现代扩建部分连在一起。",
+        "walk": "先看丹麦与北欧藏品，穿过雕塑长廊，有余时再选一场临展。",
+        "photoTip": "从前庭拍历史立面，进馆后可从玻璃长廊的一端取景。",
+        "tip": "提前选定感兴趣的展区。出馆后可以直接接着走旁边的 Østre Anlæg 公园。"
+      },
+      "de": {
+        "history": "Die Nationalgalerie zeigt dänische und internationale Kunst aus mehreren Jahrhunderten. Eine helle Passage verbindet Altbau und moderne Erweiterung.",
+        "walk": "Beginne bei der dänischen und nordischen Kunst, durchquere die Skulpturenstraße und wähle bei genügend Zeit eine Sonderausstellung.",
+        "photoTip": "Nimm die historische Fassade vom Vorplatz und die Glaspassage von einem ihrer Enden auf.",
+        "tip": "Such dir vorab eine Sammlung aus. Der angrenzende Park Østre Anlæg eignet sich für einen Spaziergang danach."
+      }
+    }
+  },
+  {
+    "slug": "hirschsprung-collection",
+    "name": {
+      "en": "The Hirschsprung Collection",
+      "da": "Den Hirschsprungske Samling",
+      "zh": "赫希施普龙收藏馆",
+      "de": "Hirschsprung-Sammlung"
+    },
+    "address": "Stockholmsgade 20, 2100 København Ø",
+    "stop": "Østerport",
+    "operator": "Den Hirschsprungske Samling",
+    "access": "museum",
+    "area": "gardens",
+    "source": "https://www.hirschsprung.dk/en/plan-your-visit/visitor-information",
+    "photo": {
+      "url": "/nearby/hirschsprung-collection.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Den_Hirschsprungske_Samling_-_DSC07319.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "Tobacco manufacturer Heinrich Hirschsprung and his wife Pauline assembled the Danish art collection behind this small museum. Look for the Skagen painters and their treatment of coastal light.",
+        "walk": "Enter from Stockholmsgade, take in the nineteenth-century paintings room by room, then stroll the park edge.",
+        "photoTip": "From the path outside, give the low facade space between the trees.",
+        "tip": "The collection makes a compact second stop after SMK. Check stroller and bag rules before arriving."
+      },
+      "da": {
+        "history": "Tobaksfabrikanten Heinrich Hirschsprung og hans kone Pauline samlede den danske kunst i det lille museum. Læg mærke til, hvordan skagensmalerne malede lyset ved kysten.",
+        "walk": "Gå ind fra Stockholmsgade, se malerierne fra 1800-tallet rum for rum, og gå en tur langs parken bagefter.",
+        "photoTip": "Fra stien står den lave facade fint indrammet af træerne.",
+        "tip": "Samlingsmuseet passer godt efter et besøg på SMK. Tjek reglerne for klapvogne og tasker."
+      },
+      "zh": {
+        "history": "烟草商人海因里希·赫希施普龙与妻子保琳收藏的丹麦艺术是展馆的基础。特别值得比较斯卡恩画家处理海岸光线的方法。",
+        "walk": "从 Stockholmsgade 入馆，按房间看十九世纪画作，出门后沿公园边走。",
+        "photoTip": "从园路上拍矮而宽的正面，让两侧的树木留在画面里。",
+        "tip": "与国家美术馆连游时可将这个小馆作为第二站。带童车或大包先查寄存与借用规则。"
+      },
+      "de": {
+        "history": "Der Tabakunternehmer Heinrich Hirschsprung und seine Frau Pauline trugen diese dänische Kunstsammlung zusammen. Besonders sehenswert ist der Umgang der Skagen-Maler mit dem Küstenlicht.",
+        "walk": "Geh von der Stockholmsgade hinein, sieh dir die Gemälde des 19. Jahrhunderts Raum für Raum an und spaziere am Parkrand weiter.",
+        "photoTip": "Rücke die niedrige Fassade vom Weg aus zwischen die Bäume.",
+        "tip": "Das kleine Museum passt gut nach dem SMK. Regeln für Kinderwagen und Taschen vorher prüfen."
+      }
+    }
+  },
+  {
+    "slug": "david-collection",
+    "name": {
+      "en": "The David Collection",
+      "da": "Davids Samling",
+      "zh": "大卫收藏馆",
+      "de": "David-Sammlung"
+    },
+    "address": "Kronprinsessegade 30, 1306 København",
+    "stop": "Kongens Nytorv",
+    "operator": "Davids Samling",
+    "access": "freeMuseum",
+    "area": "gardens",
+    "source": "https://www.davidmus.dk/planlaeg-dit-besog?culture=en-us",
+    "photo": {
+      "url": "/nearby/david-collection.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_David_Collection,_Copenhagen_(36010642330).jpg",
+      "author": "Richard Mortel from Riyadh, Saudi Arabia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "width": 960,
+      "height": 640
+    },
+    "text": {
+      "en": {
+        "history": "C. L. David’s former townhouse holds Islamic art, European decorative arts and Danish painting. Manuscripts, ceramics and metalwork reward a slow look at their surfaces.",
+        "walk": "Start with the Islamic collection, then make time for the smaller rooms in the townhouse before crossing to the garden.",
+        "photoTip": "Photograph the townhouse front from the garden side of Kronprinsessegade.",
+        "tip": "Admission is free. Check the museum guidance before bringing children or large bags."
+      },
+      "da": {
+        "history": "C. L. Davids tidligere byhus rummer islamisk kunst, europæisk kunsthåndværk og dansk maleri. Se især på detaljerne i manuskripter, keramik og metalarbejde.",
+        "walk": "Begynd i den islamiske samling, og fortsæt gennem byhusets mindre rum, før du krydser gaden til haven.",
+        "photoTip": "Fotografér facaden fra havesiden af Kronprinsessegade.",
+        "tip": "Der er gratis adgang. Læs museets råd om børn og store tasker inden besøget."
+      },
+      "zh": {
+        "history": "大卫原来的城市住宅收藏伊斯兰艺术、欧洲工艺和丹麦绘画。手抄本、陶器与金属器适合近看纹样和表面。",
+        "walk": "先看伊斯兰艺术，再逛住宅格局较小的展室，出门穿过街道就到花园。",
+        "photoTip": "站在 Kronprinsessegade 的花园侧，朝住宅正面取景。",
+        "tip": "博物馆免费开放。携带孩子或大件行李前可先查参观守则。"
+      },
+      "de": {
+        "history": "Im ehemaligen Stadthaus von C. L. David findest du islamische Kunst, europäisches Kunsthandwerk und dänische Malerei. Manuskripte, Keramik und Metallarbeiten lohnen einen genauen Blick.",
+        "walk": "Beginne bei der islamischen Sammlung, besuche die kleineren Räume und geh danach über die Straße in den Garten.",
+        "photoTip": "Nimm die Fassade von der Gartenseite der Kronprinsessegade auf.",
+        "tip": "Der Eintritt ist frei. Hinweise für Kinder und größere Taschen stehen beim Museum."
+      }
+    }
+  },
+  {
+    "slug": "round-tower",
+    "name": {
+      "en": "The Round Tower",
+      "da": "Rundetaarn",
+      "zh": "哥本哈根圆塔",
+      "de": "Runder Turm"
+    },
+    "address": "Købmagergade 52A, 1150 København",
+    "stop": "Nørreport",
+    "operator": "Rundetaarn",
+    "access": "museum",
+    "area": "gardens",
+    "source": "https://www.rundetaarn.dk/en/tickets/",
+    "photo": {
+      "url": "/nearby/round-tower.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Round_Tower.jpg",
+      "author": "Roger Wollstadt from Sarasota, Florida",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "width": 531,
+      "height": 750
+    },
+    "text": {
+      "en": {
+        "history": "Christian IV’s seventeenth-century tower was built for astronomy. Its broad spiral ramp circles the core before the final stairs to the lookout.",
+        "walk": "Follow the ramp from Købmagergade, pause at the exhibition hall when open, then take the last stairs to the rooftop.",
+        "photoTip": "On top, look toward the old-city spires. On the ramp, wait for a clear curve between visitors.",
+        "tip": "The viewing platform requires stairs even though most of the climb uses a ramp."
+      },
+      "da": {
+        "history": "Christian IV lod tårnet opføre i 1600-tallet til astronomiske observationer. Sneglegangen fører rundt om kernen inden den sidste trappe til udsigten.",
+        "walk": "Gå op ad sneglegangen fra Købmagergade, se bibliotekssalen, hvis den er åben, og tag trappen til platformen.",
+        "photoTip": "Kig efter den gamle bys spir fra toppen. I sneglegangen kan du vente på et frit sving.",
+        "tip": "Størstedelen af opstigningen går ad rampen, og den sidste del kræver trapper."
+      },
+      "zh": {
+        "history": "克里斯蒂安四世兴建圆塔用于天文观测。宽阔的螺旋坡道绕内核向上，登观景台仍要走最后一段楼梯。",
+        "walk": "从 Købmagergade 入塔，沿坡道上行，开放时进展厅稍停，然后登顶。",
+        "photoTip": "在塔顶拍老城尖塔群，或在坡道弯口等人少时拍连续曲线。",
+        "tip": "坡道覆盖大部分上行路程。需要无台阶路线时，先确认观景台的楼梯条件。"
+      },
+      "de": {
+        "history": "Christian IV. ließ den Bau im 17. Jahrhundert für die Astronomie errichten. Eine breite spiralförmige Rampe führt um den Turmkern, bevor die letzten Stufen zur Aussicht folgen.",
+        "walk": "Gehe von der Købmagergade die Rampe hinauf, halte bei geöffnetem Ausstellungssaal an und steige dann zur Plattform.",
+        "photoTip": "Oben lohnen sich die Altstadttürme. Auf der Rampe warte auf einen freien Blick in die Kurve.",
+        "tip": "Die letzten Stufen bleiben auch bei Nutzung der Rampe erforderlich."
+      }
+    }
+  },
+  {
+    "slug": "nyhavn",
+    "name": {
+      "en": "Nyhavn",
+      "da": "Nyhavn",
+      "zh": "新港",
+      "de": "Nyhavn"
+    },
+    "address": "Nyhavn, 1051 København",
+    "stop": "Kongens Nytorv",
+    "operator": "Københavns Kommune",
+    "access": "outdoor",
+    "area": "harbour",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/nyhavn-gdk474735",
+    "photo": {
+      "url": "/nearby/nyhavn.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nyhavn_Copenhagen_Photo.jpg",
+      "author": "Sean Glossop",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "The seventeenth-century canal gave ships a link to the city center. Historic vessels and narrow painted houses still make the working-port layout easy to read.",
+        "walk": "Start at the landward end by Kongens Nytorv, walk one quay, then cross at the harbour end for the return view.",
+        "photoTip": "Use the quieter opposite quay for a wide view of the colorful row and moored boats.",
+        "tip": "Walking the quays is free. Canal cruises, cafés and restaurants charge separately."
+      },
+      "da": {
+        "history": "Kanalen fra 1600-tallet førte skibe ind til bymidten. De gamle fartøjer og de smalle, malede huse fortæller stadig om havnens indretning.",
+        "walk": "Start ved Kongens Nytorv, følg den ene kaj, og gå tilbage langs den anden side af kanalen.",
+        "photoTip": "Fra den roligere kaj får du de farvede huse og fortøjede både med i samme billede.",
+        "tip": "Det er gratis at gå på kajerne. Kanalrundfarter og spisesteder koster særskilt."
+      },
+      "zh": {
+        "history": "十七世纪开挖的运河把船只带进市中心。狭长彩楼、老船和两侧码头仍保留旧港的轮廓。",
+        "walk": "从国王新广场一端沿一侧码头走，到靠海的一端再绕到对岸看回程风景。",
+        "photoTip": "在较安静的对岸，用广角把彩楼和系泊船只一起拍进画面。",
+        "tip": "码头步行免费，游船和餐饮另计。人多时给自行车和行人留出空间。"
+      },
+      "de": {
+        "history": "Der Kanal aus dem 17. Jahrhundert brachte Schiffe ins Stadtzentrum. Historische Boote und schmale bunte Häuser zeigen bis heute den Aufbau des früheren Hafens.",
+        "walk": "Starte am Kongens Nytorv, geh am Kai entlang und wechsle am Hafenende für den Rückweg ans andere Ufer.",
+        "photoTip": "Vom ruhigeren gegenüberliegenden Kai passen Häuserreihe und Boote in dasselbe Bild.",
+        "tip": "Der Spaziergang ist kostenlos. Hafenrundfahrten und Gastronomie kosten separat."
+      }
+    }
+  },
+  {
+    "slug": "kongens-nytorv",
+    "name": {
+      "en": "King’s New Square",
+      "da": "Kongens Nytorv",
+      "zh": "国王新广场",
+      "de": "Kongens Nytorv"
+    },
+    "address": "Kongens Nytorv, 1050 København",
+    "stop": "Kongens Nytorv",
+    "operator": "Københavns Kommune",
+    "access": "outdoor",
+    "area": "harbour",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/kongens-nytorv-gdk428111",
+    "photo": {
+      "url": "/nearby/kongens-nytorv.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kongens_Nytorv,_Copenhagen.jpg",
+      "author": "Stig Nygaard",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "width": 960,
+      "height": 387
+    },
+    "text": {
+      "en": {
+        "history": "Christian V laid out this square in the late seventeenth century. His equestrian statue anchors the space between the theatre, hotel fronts and the approach to Nyhavn.",
+        "walk": "Start beside the metro exits, round the central island, and leave on the Nyhavn side to see the square open toward the canal.",
+        "photoTip": "Stand at the edge of the central planting to frame the statue and the Old Stage together.",
+        "tip": "Allow time for several street crossings. It works well as the meeting point for the harbour walk."
+      },
+      "da": {
+        "history": "Christian V anlagde pladsen sidst i 1600-tallet. Hans rytterstatue står mellem teatret, hotellerne og åbningen mod Nyhavn.",
+        "walk": "Begynd ved metroen, gå rundt om pladsens midte, og fortsæt mod Nyhavn.",
+        "photoTip": "Ved kanten af beplantningen kan du fotografere rytterstatuen med Gamle Scene i baggrunden.",
+        "tip": "Sæt tid af til at krydse gaderne. Pladsen er et oplagt mødested før en havnetur."
+      },
+      "zh": {
+        "history": "克里斯蒂安五世在十七世纪晚期开辟广场。骑马像位于广场中心，周围是剧院、酒店和通往新港的街口。",
+        "walk": "从地铁口出发，绕过中央花坛，再由新港一侧离开。",
+        "photoTip": "在中央绿地边缘取景，可把骑马像和皇家剧院旧舞台并入一张照片。",
+        "tip": "广场周边需要过街，适合作为港边步行路线的集合点。"
+      },
+      "de": {
+        "history": "Christian V. ließ den Platz im späten 17. Jahrhundert anlegen. Sein Reiterstandbild steht zwischen Theater, Hotelfassaden und dem Zugang nach Nyhavn.",
+        "walk": "Starte am Metroausgang, umrunde die bepflanzte Mitte und geh weiter in Richtung Nyhavn.",
+        "photoTip": "Am Rand der Bepflanzung lassen sich Reiterstandbild und Alte Bühne gemeinsam aufnehmen.",
+        "tip": "Rechne mit Straßenquerungen. Der Platz eignet sich als Treffpunkt vor dem Hafenspaziergang."
+      }
+    }
+  },
+  {
+    "slug": "amalienborg",
+    "name": {
+      "en": "Amalienborg Palace",
+      "da": "Amalienborg",
+      "zh": "阿马林堡宫",
+      "de": "Schloss Amalienborg"
+    },
+    "address": "Amalienborg Slotsplads 5, 1257 København",
+    "stop": "Marmorkirken",
+    "operator": "The Royal Danish Collection",
+    "access": "museum",
+    "area": "harbour",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/amalienborg-palace-gdk492887",
+    "photo": {
+      "url": "/nearby/amalienborg.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Amalienborg_Palace_-_Copenhagen_-_Denmark.jpg",
+      "author": "Tony Webster",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "width": 960,
+      "height": 653
+    },
+    "text": {
+      "en": {
+        "history": "Four Rococo palaces enclose the octagonal square in Frederiksstaden. The equestrian statue of Frederik V marks the axis from the Marble Church toward the harbour.",
+        "walk": "Enter from Frederiksgade, cross the public square using the pedestrian paths, then find the museum entrance if you have a ticket.",
+        "photoTip": "Look back from the harbour side for the statue, palace fronts and church dome in one frame.",
+        "tip": "The square is public. The museum has its own hours and ticket, and guards can regulate access during ceremonies."
+      },
+      "da": {
+        "history": "Fire rokokopalæer omkranser den ottekantede plads. Frederik V's rytterstatue markerer aksen fra Marmorkirken til havnen.",
+        "walk": "Kom ad Frederiksgade, gå over pladsen via fodgængerarealerne, og find museumsindgangen, hvis du har billet.",
+        "photoTip": "Fra havnesiden kan statuen, palæerne og kirkekuplen stå på samme linje i billedet.",
+        "tip": "Slotspladsen er offentlig. Museet har billet og egne åbningstider. Følg vagtens anvisninger ved ceremonier."
+      },
+      "zh": {
+        "history": "四座洛可可宫殿围合成八角形广场。腓特烈五世骑马像标出从大理石教堂延伸到港边的中轴。",
+        "walk": "沿 Frederiksgade 走进广场，从人行通道穿过，再按门票前往博物馆入口。",
+        "photoTip": "从港口一边回拍，把骑马像、宫殿和教堂穹顶排在一条线上。",
+        "tip": "广场可以步行进入，宫内博物馆有独立门票和开放时间。典礼期间听从卫兵指引。"
+      },
+      "de": {
+        "history": "Vier Rokokopaläste bilden einen achteckigen Platz. Das Reiterstandbild Frederiks V. markiert die Achse zwischen Marmorkirche und Hafen.",
+        "walk": "Komm über die Frederiksgade, quere den Platz auf den Fußwegen und suche bei gebuchtem Besuch den Museumseingang.",
+        "photoTip": "Von der Hafenseite passen Denkmal, Paläste und Kirchenkuppel auf die gleiche Achse.",
+        "tip": "Der Platz ist öffentlich. Für das Museum gelten eigene Öffnungszeiten und Preise. Bei Zeremonien den Anweisungen der Wache folgen."
+      }
+    }
+  },
+  {
+    "slug": "marble-church",
+    "name": {
+      "en": "The Marble Church",
+      "da": "Frederiks Kirke",
+      "zh": "腓特烈教堂",
+      "de": "Marmorkirche"
+    },
+    "address": "Frederiksgade 4, 1265 København",
+    "stop": "Marmorkirken",
+    "operator": "Frederiks Kirke",
+    "access": "church",
+    "area": "harbour",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/the-marble-church-gdk414142",
+    "photo": {
+      "url": "/nearby/marble-church.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Frederik%27s_Church_In_Copenhagen,_Denmark.jpg",
+      "author": "John Samuel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 640
+    },
+    "text": {
+      "en": {
+        "history": "Frederik’s Church anchors the Frederiksstaden axis with its large copper dome. Construction started in the eighteenth century and the church opened in 1894.",
+        "walk": "Approach from Amalienborg along Frederiksgade, look up from the square, then enter quietly when visitor access is open.",
+        "photoTip": "From the palace end of Frederiksgade, the dome sits almost perfectly on the street axis.",
+        "tip": "Services affect visitor access. Check dome-tour availability separately from entry to the church."
+      },
+      "da": {
+        "history": "Frederiks Kirkes kobberkuppel ligger på Frederiksstadens akse. Byggeriet begyndte i 1700-tallet, og kirken blev indviet i 1894.",
+        "walk": "Gå fra Amalienborg ad Frederiksgade, se kuplen udefra, og gå stille ind, når der er åbent for besøgende.",
+        "photoTip": "Fra slotsenden af Frederiksgade ligger kuplen næsten midt i gadeforløbet.",
+        "tip": "Gudstjenester påvirker adgangen. Rundvisninger i kuplen har egne tider."
+      },
+      "zh": {
+        "history": "铜穹顶使腓特烈教堂成为腓特烈城区中轴上的地标。教堂十八世纪开工，直到 1894 年才开堂。",
+        "walk": "从阿马林堡沿 Frederiksgade 过去，先在外面看穹顶，开放时再安静入内。",
+        "photoTip": "从宫殿一端沿街回拍，穹顶正好位于街道上方。",
+        "tip": "礼拜可能影响室内参观。穹顶导览另有安排，出门前分开查看。"
+      },
+      "de": {
+        "history": "Die Kupferkuppel der Frederiks Kirke prägt die Achse von Frederiksstaden. Der Bau begann im 18. Jahrhundert, die Kirche öffnete 1894.",
+        "walk": "Geh vom Schlossplatz über die Frederiksgade zur Kirche, betrachte die Kuppel und tritt bei geöffnetem Besucherzugang leise ein.",
+        "photoTip": "Vom Schlossende der Frederiksgade sitzt die Kuppel fast genau in der Straßenachse.",
+        "tip": "Gottesdienste beeinflussen den Zugang. Kuppelführungen haben eigene Termine."
+      }
+    }
+  },
+  {
+    "slug": "designmuseum",
+    "name": {
+      "en": "Designmuseum Denmark",
+      "da": "Designmuseum Danmark",
+      "zh": "丹麦设计博物馆",
+      "de": "Designmuseum Dänemark"
+    },
+    "address": "Bredgade 68, 1260 København",
+    "stop": "Marmorkirken",
+    "operator": "Designmuseum Danmark",
+    "access": "museum",
+    "area": "harbour",
+    "source": "https://designmuseum.dk/en/besog-os/opening-hours-admission-2/",
+    "photo": {
+      "url": "/nearby/designmuseum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Designmuseum_Danmark.jpg",
+      "author": "Patti Manolis",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "The museum occupies the former Royal Frederik’s Hospital. The historic setting gives a useful contrast to the Danish chairs, objects and applied design inside.",
+        "walk": "Enter from Bredgade, begin with the chair displays, then compare materials and joints in nearby design galleries.",
+        "photoTip": "Frame the gateway from Bredgade or look toward the courtyard for the historic hospital architecture.",
+        "tip": "Check the exhibition calendar before visiting for a specific display. The ticket desk closes ahead of the museum."
+      },
+      "da": {
+        "history": "Museet ligger i det tidligere Kongelige Frederiks Hospital. Det historiske anlæg danner ramme om danske stole, brugsting og designhistorie.",
+        "walk": "Gå ind fra Bredgade, begynd med stolene, og sammenlign derefter materialer og samlinger i de øvrige udstillinger.",
+        "photoTip": "Fotografér porten fra Bredgade eller hospitalsbygningerne fra gården.",
+        "tip": "Tjek programmet, hvis du kommer for en bestemt udstilling. Billetsalget lukker før museet."
+      },
+      "zh": {
+        "history": "丹麦设计博物馆设在原皇家腓特烈医院建筑内。历史院落与室内的家具、工艺品和现代设计形成鲜明层次。",
+        "walk": "从 Bredgade 入馆，重点看椅子，再比较其他展厅的材质、连接方式与功能。",
+        "photoTip": "在 Bredgade 拍入口，或从院内取景看旧医院建筑。",
+        "tip": "要看某场临展先查展期。售票结束时间比闭馆早。"
+      },
+      "de": {
+        "history": "Das Museum nutzt das ehemalige Königliche Frederik-Hospital. Die historischen Gebäude umgeben Galerien für dänische Stühle, Objekte und angewandtes Design.",
+        "walk": "Betritt das Museum von der Bredgade, starte bei den Stühlen und vergleiche Materialien und Verbindungen in den übrigen Räumen.",
+        "photoTip": "Fotografiere den Eingang von der Bredgade oder die Hospitalarchitektur vom Hof aus.",
+        "tip": "Prüfe den Ausstellungskalender. Der Kartenverkauf endet vor der Schließzeit."
+      }
+    }
+  },
+  {
+    "slug": "kastellet",
+    "name": {
+      "en": "Kastellet",
+      "da": "Kastellet",
+      "zh": "卡斯特雷特城堡",
+      "de": "Kastell von Kopenhagen"
+    },
+    "address": "Gl. Hovedvagt, Kastellet, 2100 København Ø",
+    "stop": "Østerport",
+    "operator": "Forsvaret",
+    "access": "garden",
+    "area": "harbour",
+    "source": "https://www.forsvaret.dk/da/side/kastellet/ordensregler/",
+    "photo": {
+      "url": "/nearby/kastellet.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kastellet,_K%C3%B8benhavn.jpg",
+      "author": "Jiří Komárek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 638
+    },
+    "text": {
+      "en": {
+        "history": "This star-shaped fort preserves moats, bastions and red military buildings. It remains in military use, with designated public paths through the site.",
+        "walk": "Use a public gate, cross to the central buildings, and follow the signed path to a rampart viewpoint before leaving toward Langelinie.",
+        "photoTip": "From a public rampart path, align the moat and sloping bank to show the geometry of the fort.",
+        "tip": "Stay on marked paths. Gates and access can change during military events, and the ramparts have exposed edges."
+      },
+      "da": {
+        "history": "Det stjerneformede fæstningsanlæg har voldgrave, bastioner og røde militærbygninger. Området bruges stadig af Forsvaret og har afmærkede offentlige stier.",
+        "walk": "Brug en offentlig port, gå forbi de centrale bygninger, og følg en åben voldsti mod Langelinie.",
+        "photoTip": "Lad voldgraven og skråningen vise fæstningens form på billedet.",
+        "tip": "Bliv på åbne stier. Militære aktiviteter kan ændre adgangen, og voldene har stejle kanter."
+      },
+      "zh": {
+        "history": "星形堡垒保留了壕沟、棱堡和红色营房。这里仍承担军事用途，公众可在指定路线步行。",
+        "walk": "从开放大门进堡，经过中部营房，再循标示上城垣，最后往 Langelinie 方向离开。",
+        "photoTip": "在允许步行的城垣段，把护城河和斜坡排在一起，能看清堡垒的几何轮廓。",
+        "tip": "只走开放路线。军事活动可能影响出入口，土坡边缘也需要留出距离。"
+      },
+      "de": {
+        "history": "Im sternförmigen Kastell sind Wassergräben, Bastionen und rote Militärgebäude erhalten. Die Anlage wird weiter militärisch genutzt und hat ausgewiesene öffentliche Wege.",
+        "walk": "Nutze ein öffentliches Tor, geh an den Zentralgebäuden vorbei und folge einem ausgeschilderten Wallweg in Richtung Langelinie.",
+        "photoTip": "Richte Graben und Böschung so aus, dass die Geometrie der Festung erkennbar wird.",
+        "tip": "Bleib auf markierten Wegen. Veranstaltungen können den Zugang ändern. Steile Böschungen brauchen Abstand."
+      }
+    }
+  },
+  {
+    "slug": "little-mermaid",
+    "name": {
+      "en": "The Little Mermaid",
+      "da": "Den Lille Havfrue",
+      "zh": "小美人鱼铜像",
+      "de": "Kleine Meerjungfrau"
+    },
+    "address": "Langelinie, 2100 København Ø",
+    "stop": "Østerport",
+    "operator": "Københavns Kommune",
+    "access": "outdoor",
+    "area": "harbour",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/the-little-mermaid-gdk586951",
+    "photo": {
+      "url": "/nearby/little-mermaid.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tourists_at_The_Little_Mermaid,_Copenhagen_2022.jpg",
+      "author": "Thomas Dahlstrøm Nielsen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 640
+    },
+    "text": {
+      "en": {
+        "history": "Edvard Eriksen’s bronze, unveiled in 1913, translates Hans Christian Andersen’s tale into a small figure above Copenhagen’s harbour.",
+        "walk": "Walk north along Langelinie from Gefion Fountain, stop on the paved promenade by the statue, then continue along the shoreline.",
+        "photoTip": "Use a longer focal length from the pavement to include the bronze and water without climbing onto the rocks.",
+        "tip": "The statue is small and the shore can be slippery. Early visits leave more room on the path."
+      },
+      "da": {
+        "history": "Edvard Eriksens bronzefigur blev afsløret i 1913. Den lille figur på stenen ved havnen er inspireret af H.C. Andersens eventyr.",
+        "walk": "Gå nordpå fra Gefionspringvandet langs Langelinie, og hold pause ved figuren fra promenaden.",
+        "photoTip": "Brug en længere brændvidde fra stien til at få figuren og vandet med i billedet.",
+        "tip": "Figuren er lille, og stenene ved vandet kan være glatte. Om morgenen er der ofte bedre plads."
+      },
+      "zh": {
+        "history": "爱德华·埃里克森创作的青铜像于 1913 年亮相，把安徒生童话中的人物放在哥本哈根水边的一块岩石上。",
+        "walk": "从盖费昂喷泉沿 Langelinie 向北走，到铜像旁的铺装步道停留，再沿岸继续。",
+        "photoTip": "在步道上用较长焦距拍铜像与水面，拍完整画面无需踩到礁石。",
+        "tip": "铜像比很多人预想的小，礁石湿滑。清早步道人少，取景更方便。"
+      },
+      "de": {
+        "history": "Edvard Eriksens Bronze wurde 1913 enthüllt. Die kleine Figur auf einem Felsen am Hafen geht auf Hans Christian Andersens Märchen zurück.",
+        "walk": "Geh vom Gefion-Brunnen an der Langelinie nach Norden und halte auf der befestigten Promenade an.",
+        "photoTip": "Ein längeres Objektiv bringt Bronze und Wasser ins Bild. Bleib auf dem Gehweg.",
+        "tip": "Die Figur ist klein und die Felsen können rutschig sein. Morgens bleibt mehr Platz auf der Promenade."
+      }
+    }
+  },
+  {
+    "slug": "gefion-fountain",
+    "name": {
+      "en": "Gefion Fountain",
+      "da": "Gefionspringvandet",
+      "zh": "盖费昂喷泉",
+      "de": "Gefion-Brunnen"
+    },
+    "address": "Churchillparken, 1263 København",
+    "stop": "Østerport",
+    "operator": "Københavns Kommune",
+    "access": "outdoor",
+    "area": "harbour",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/gefion-fountain-gdk410604",
+    "photo": {
+      "url": "/nearby/gefion-fountain.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gefion_Fountain_Copenhagen.jpg",
+      "author": "Hartz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "Anders Bundgaard’s fountain depicts Gefion driving four oxen in the legend of Zealand’s creation. The long pools visually connect the sculpture to the harbour approach.",
+        "walk": "Start at the lower basin, climb beside the fountain to see the figures from the side, then walk toward St Alban’s Church.",
+        "photoTip": "From the bottom, use the stepped basins to lead up to the oxen and Gefion.",
+        "tip": "The sculpture is visible when the water is off. Keep off the basin edges, especially after rain."
+      },
+      "da": {
+        "history": "Anders Bundgaards springvand viser Gefion med de fire okser fra sagnet om Sjællands tilblivelse. De trinvise bassiner forbinder skulpturen med havnestien.",
+        "walk": "Begynd ved det nederste bassin, gå op langs siden, og fortsæt til den engelske kirke.",
+        "photoTip": "Fra bunden kan bassinerne føre blikket mod Gefion og okserne.",
+        "tip": "Skulpturen kan ses, når vandet er slukket. Hold dig på stien ved våde bassinkanter."
+      },
+      "zh": {
+        "history": "安德斯·邦德高创作的喷泉表现盖费昂驱使四头牛耕出西兰岛的传说。连续水池把雕塑与港边步道串在一起。",
+        "walk": "从下层水池开始，沿侧边走上去看牛群的轮廓，再去圣奥尔本教堂。",
+        "photoTip": "站在低处沿阶梯水池向上拍，把盖费昂和四头牛放在画面顶端。",
+        "tip": "停水时仍可观赏雕塑。下雨后池沿容易滑，请留在步道上。"
+      },
+      "de": {
+        "history": "Anders Bundgaard zeigt die Göttin Gefion mit vier Ochsen beim Pflügen Seelands. Die gestaffelten Becken verbinden die Skulptur optisch mit dem Hafenweg.",
+        "walk": "Beginne am unteren Becken, geh seitlich nach oben und weiter zur anglikanischen Kirche.",
+        "photoTip": "Vom unteren Becken führen die Stufen im Bild zur Göttin und den Ochsen hinauf.",
+        "tip": "Die Skulptur ist auch ohne Wasser sichtbar. Bleib bei nassen Becken auf dem Gehweg."
+      }
+    }
+  },
+  {
+    "slug": "st-albans-church",
+    "name": {
+      "en": "St Alban’s Church",
+      "da": "Sankt Albans Kirke",
+      "zh": "圣奥尔本教堂",
+      "de": "St. Alban’s Church"
+    },
+    "address": "Churchillparken 11, 1263 København",
+    "stop": "Østerport",
+    "operator": "St Alban’s Anglican Church",
+    "access": "church",
+    "area": "harbour",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/st-albans-church-the-anglican-church-gdk410677",
+    "photo": {
+      "url": "/nearby/st-albans-church.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:St_Alban%27s_Church_Copenhagen.jpg",
+      "author": "Einaz80",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 720,
+      "height": 960
+    },
+    "text": {
+      "en": {
+        "history": "Copenhagen’s Anglican church was consecrated in 1887. The steep roof and flint-faced Gothic Revival walls stand out beside the water and Gefion Fountain.",
+        "walk": "Approach by the fountain, walk around the exterior on the public path, and look inside if the church is open to visitors.",
+        "photoTip": "Stand across the moat-side path to include the spire and water together.",
+        "tip": "The parish is active. Consult its service and visitor times before planning an interior visit."
+      },
+      "da": {
+        "history": "Den anglikanske kirke blev indviet i 1887. Det nygotiske spir og flintestensfacaden ligger markant ved voldgraven og springvandet.",
+        "walk": "Kom fra springvandet, se kirken fra den offentlige sti, og gå ind, hvis besøgsadgangen er åben.",
+        "photoTip": "På stien på den anden side af voldgraven kan du få både vand og spir med.",
+        "tip": "Kirken har en aktiv menighed. Tjek tiderne for gudstjenester og besøgsadgang."
+      },
+      "zh": {
+        "history": "哥本哈根这座圣公会教堂于 1887 年奉献启用。哥特复兴式尖顶和燧石外墙立在喷泉旁水边。",
+        "walk": "从喷泉方向过去，沿公共步道看外观，教堂开放时再入内。",
+        "photoTip": "从壕沟对岸的步道取景，让尖塔和水面同框。",
+        "tip": "堂区仍举行礼拜。想进教堂要先对照礼拜与访客开放时间。"
+      },
+      "de": {
+        "history": "Die anglikanische Kirche wurde 1887 geweiht. Feuersteinfassade und neugotischer Turm heben sich neben dem Brunnen am Wasser ab.",
+        "walk": "Komm vom Brunnen, besichtige den Bau vom öffentlichen Weg und geh bei geöffnetem Zugang hinein.",
+        "photoTip": "Vom gegenüberliegenden Weg passen Turm und Wassergraben zusammen aufs Bild.",
+        "tip": "Die Gemeinde nutzt die Kirche weiterhin. Gottesdienst- und Besucherzeiten vor dem Besuch vergleichen."
+      }
+    }
+  },
+  {
+    "slug": "churchill-park",
+    "name": {
+      "en": "Churchill Park",
+      "da": "Churchillparken",
+      "zh": "丘吉尔公园",
+      "de": "Churchillpark"
+    },
+    "address": "Churchillparken, 1263 København",
+    "stop": "Østerport",
+    "operator": "Københavns Kommune",
+    "access": "outdoor",
+    "area": "harbour",
+    "source": "https://www.kk.dk/dagsordener-og-referater/Borgerrepr%C3%A6sentationen/m%C3%B8de-21052026/referat/punkt-9",
+    "photo": {
+      "url": "/nearby/churchill-park.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Churchillparken_with_War_Memorial.jpg",
+      "author": "Discosour",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "Churchillparken is a small memorial green between the city and the fort. Its paths link wartime memorials with the harbour walk.",
+        "walk": "Enter from Esplanaden, pause at the resistance memorials, then follow the park paths toward the fountain and fort gate.",
+        "photoTip": "Use the tree-lined path to frame a memorial while leaving space for pedestrians.",
+        "tip": "It is a short outdoor stop. Allow more time if including the separate church, fountain and Kastellet."
+      },
+      "da": {
+        "history": "Churchillparken er et lille grønt mindested mellem byen og Kastellet. Stierne forbinder krigsmindesmærker med turen langs havnen.",
+        "walk": "Gå ind fra Esplanaden, hold pause ved mindesmærkerne, og fortsæt mod springvandet og Kastellets port.",
+        "photoTip": "Indram et mindesmærke med træerne fra siden af stien.",
+        "tip": "Parken er et kort stop i sig selv. Beregn ekstra tid til kirken, springvandet og Kastellet."
+      },
+      "zh": {
+        "history": "丘吉尔公园是城市街道与堡垒之间的一片纪念绿地，园路将战争纪念物和港边步行路线串联起来。",
+        "walk": "从 Esplanaden 一侧进入，在纪念物旁停留，然后沿园路走向喷泉和堡门。",
+        "photoTip": "利用行道树框住纪念物，站在路边给步行者留出通道。",
+        "tip": "公园本身适合短暂停留。若还看喷泉、教堂和堡垒，分别安排时间。"
+      },
+      "de": {
+        "history": "Die kleine Gedenkgrünanlage verbindet die Stadt mit dem Kastell. Wege führen zwischen Kriegsdenkmälern und dem Hafen entlang.",
+        "walk": "Geh von der Esplanaden hinein, halte an den Gedenkorten und folge den Wegen zu Brunnen und Festungstor.",
+        "photoTip": "Nutze die Bäume als Rahmen für ein Denkmal und halte den Gehweg frei.",
+        "tip": "Der Park selbst ist ein kurzer Halt. Für Kirche, Brunnen und Kastell zusätzliche Zeit einplanen."
+      }
+    }
+  },
+  {
+    "slug": "medical-museion",
+    "name": {
+      "en": "Medical Museion",
+      "da": "Medicinsk Museion",
+      "zh": "医学博物馆",
+      "de": "Medizinhistorisches Museum"
+    },
+    "address": "Bredgade 62, 1260 København",
+    "stop": "Marmorkirken",
+    "operator": "Københavns Universitet",
+    "access": "museum",
+    "area": "harbour",
+    "source": "https://www.museion.ku.dk/en/visit/",
+    "photo": {
+      "url": "/nearby/medical-museion.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Medicinsk_Museion.jpg",
+      "author": "Orf3us",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "The museum occupies the former Royal Academy of Surgery. Its anatomical theatre and medical objects connect the history of teaching with changing ideas about the body.",
+        "walk": "Begin in the historic building on Bredgade, look for the anatomy theatre and pick an exhibition suited to your group.",
+        "photoTip": "Photograph the entrance from the street and check the museum’s photography rules inside.",
+        "tip": "Some displays include human remains. Read the museum’s visitor guidance if coming with children."
+      },
+      "da": {
+        "history": "Museet ligger i det tidligere Kongelige Kirurgiske Akademi. Det anatomiske teater og genstandene viser, hvordan læger har undervist og undersøgt kroppen.",
+        "walk": "Gå ind fra Bredgade, find det anatomiske teater, og vælg en udstilling, der passer til selskabet.",
+        "photoTip": "Fotografér indgangen fra gaden, og følg reglerne for foto på de enkelte udstillinger.",
+        "tip": "Nogle udstillinger viser menneskelige rester. Læs museets vejledning før et besøg med børn."
+      },
+      "zh": {
+        "history": "博物馆位于旧皇家外科学院。解剖阶梯教室和医疗藏品呈现丹麦医学如何教授、观察并理解人体。",
+        "walk": "从 Bredgade 的历史入口进馆，先了解解剖教室，再选适合同行者的展区。",
+        "photoTip": "在街边拍入口，馆内拍照前看各展区规则。",
+        "tip": "部分展品含人体遗存。带孩子同游可先阅读场馆提示。"
+      },
+      "de": {
+        "history": "Das Museum befindet sich in der ehemaligen Königlichen Chirurgischen Akademie. Anatomietheater und historische Instrumente zeigen, wie Medizin gelehrt und der Körper erforscht wurde.",
+        "walk": "Betritt das Gebäude von der Bredgade, suche das Anatomietheater und wähle eine Ausstellung für deine Gruppe.",
+        "photoTip": "Nimm den Eingang von der Straße auf. Innen gelten die Fotoregeln der Ausstellungen.",
+        "tip": "Einige Ausstellungen zeigen menschliche Überreste. Für einen Besuch mit Kindern vorher die Hinweise lesen."
+      }
+    }
+  },
+  {
+    "slug": "old-stage",
+    "name": {
+      "en": "Royal Danish Theatre – Old Stage",
+      "da": "Det Kongelige Teater – Gamle Scene",
+      "zh": "丹麦皇家剧院旧舞台",
+      "de": "Königliches Theater – Alte Bühne"
+    },
+    "address": "Kongens Nytorv 9, 1050 København",
+    "stop": "Kongens Nytorv",
+    "operator": "Det Kongelige Teater",
+    "access": "event",
+    "area": "harbour",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/the-royal-danish-theatres-old-stage-gdk422020",
+    "photo": {
+      "url": "/nearby/old-stage.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_Danish_Theatre,_Copenhagen.jpg",
+      "author": "Axel Kuhlmann",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "width": 960,
+      "height": 761
+    },
+    "text": {
+      "en": {
+        "history": "The 1874 Old Stage is a historic home for the Royal Danish Ballet. The masonry facade and its statues face the city’s principal square.",
+        "walk": "See the facade from Kongens Nytorv, locate the labelled theatre entrance, then return shortly before your performance.",
+        "photoTip": "Across the square, frame the entrance above the flowing pedestrian traffic.",
+        "tip": "A performance ticket is separate from viewing the facade. Check that your booking says Gamle Scene."
+      },
+      "da": {
+        "history": "Gamle Scene fra 1874 er en af Den Kongelige Ballets scener. Stenfacaden og dens figurer vender ud mod Kongens Nytorv.",
+        "walk": "Se facaden fra pladsen, find indgangen til Gamle Scene, og kom tilbage i god tid før forestillingen.",
+        "photoTip": "Fra den modsatte side af pladsen kan du fotografere portalen, når der er en åbning i menneskestrømmen.",
+        "tip": "Forestillinger kræver billet. Kontrollér, at spillestedet på billetten er Gamle Scene."
+      },
+      "zh": {
+        "history": "皇家剧院旧舞台于 1874 年启用，是丹麦皇家芭蕾舞团的演出地之一。石砌立面与人物雕像面向国王新广场。",
+        "walk": "先在广场看立面并确认标有 Gamle Scene 的入口，再按演出时间返回。",
+        "photoTip": "隔着广场把入口拍进画面，等人流留出空隙时按快门。",
+        "tip": "剧场演出需订票。购票和找入口时认准 Gamle Scene。"
+      },
+      "de": {
+        "history": "Die Alte Bühne von 1874 ist eine Spielstätte des Königlich Dänischen Balletts. Ihre steinerne Fassade mit Figuren blickt auf den Kongens Nytorv.",
+        "walk": "Sieh die Fassade vom Platz, suche den Eingang Gamle Scene und komm rechtzeitig zur Vorstellung zurück.",
+        "photoTip": "Von der anderen Platzseite lässt sich das Portal in einer Lücke im Fußgängerstrom fotografieren.",
+        "tip": "Für Vorstellungen brauchst du eine Karte. Achte auf den Spielort Gamle Scene."
+      }
+    }
+  },
+  {
+    "slug": "christiansborg",
+    "name": {
+      "en": "Christiansborg Palace",
+      "da": "Christiansborg Slot",
+      "zh": "克里斯蒂安堡宫",
+      "de": "Schloss Christiansborg"
+    },
+    "address": "Prins Jørgens Gård 1, 1218 København",
+    "stop": "Gammel Strand",
+    "operator": "The Royal Danish Collection",
+    "access": "museum",
+    "area": "oldTown",
+    "source": "https://denkongeligesamling.dk/en/christiansborg-palace/plan-your-visit/",
+    "photo": {
+      "url": "/nearby/christiansborg.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Christiansborg,_Copenhagen.jpg",
+      "author": "Tim Bartel from Cologne, Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "width": 960,
+      "height": 640
+    },
+    "text": {
+      "en": {
+        "history": "The present palace stands above remains of earlier castles on Slotsholmen. The Royal Reception Rooms, ruins, kitchens and stables each show a different side of the site.",
+        "walk": "Enter from Prins Jørgens Gård, locate the ticketed rooms you want to see, then take a separate walk across the public courtyards.",
+        "photoTip": "From the riding ground, line up the curving buildings with the palace tower.",
+        "tip": "Palace attractions, parliament and tower have separate access arrangements. Royal events can affect the reception rooms."
+      },
+      "da": {
+        "history": "Det nuværende slot på Slotsholmen står oven på rester af tidligere borge. Repræsentationslokalerne, ruinerne, køkkenet og staldene viser forskellige sider af stedet.",
+        "walk": "Start i Prins Jørgens Gård, find de rum, du vil besøge, og sæt særskilt tid af til de offentlige gårde.",
+        "photoTip": "Fra ridebanen kan du få de buede bygninger og tårnet med i samme billede.",
+        "tip": "De kongelige områder, Folketinget og tårnet har særskilt adgang. Kongelige arrangementer kan påvirke åbningen."
+      },
+      "zh": {
+        "history": "现宫殿建在宫堡岛历代城堡遗迹之上。皇家接待厅、遗址、厨房和马厩展示宫殿的不同用途。",
+        "walk": "从 Prins Jørgens Gård 进入，确认预约场馆位置，再把公共庭院单独走一圈。",
+        "photoTip": "从骑术场方向拍弧形建筑围出的空间和主塔。",
+        "tip": "王室参观区域、议会和塔楼各有规则。皇家活动可能影响接待厅开放。"
+      },
+      "de": {
+        "history": "Der heutige Palast steht über Resten früherer Burgen auf Slotsholmen. Empfangsräume, Ruinen, Küchen und Stallungen zeigen unterschiedliche Teile des Palastlebens.",
+        "walk": "Beginne im Prins Jørgens Gård, gehe zu den gebuchten Räumen und umrunde separat die öffentlichen Höfe.",
+        "photoTip": "Vom Reitplatz aus rahmen die geschwungenen Gebäude den Turm.",
+        "tip": "Parlament, Turm und Palasträume haben eigene Zugänge. Königliche Termine können den Besuch beeinflussen."
+      }
+    }
+  },
+  {
+    "slug": "national-museum",
+    "name": {
+      "en": "National Museum of Denmark",
+      "da": "Nationalmuseet",
+      "zh": "丹麦国家博物馆",
+      "de": "Dänisches Nationalmuseum"
+    },
+    "address": "Ny Vestergade 10, 1471 København",
+    "stop": "Rådhuspladsen",
+    "operator": "Nationalmuseet",
+    "access": "museum",
+    "area": "oldTown",
+    "source": "https://nationalmuseet.dk/en/page/opening-hours",
+    "photo": {
+      "url": "/nearby/national-museum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Denmark.jpg",
+      "author": "Jinny",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "The National Museum occupies the former Prince’s Palace. Denmark’s prehistoric objects, including the Sun Chariot, make an effective starting point before the later galleries.",
+        "walk": "Enter on Ny Vestergade, start in Danish prehistory, then pick one later collection depending on your interests.",
+        "photoTip": "Frame the symmetrical entrance from the pavement and check gallery rules before photographing objects.",
+        "tip": "A focused visit works better than rushing through every floor. Use the museum map to choose a second route."
+      },
+      "da": {
+        "history": "Nationalmuseet ligger i det tidligere Prinsens Palæ. Solvognen og andre fund fra oldtiden er et godt udgangspunkt inden de nyere samlinger.",
+        "walk": "Gå ind fra Ny Vestergade, begynd ved oldtiden, og vælg derefter en samling efter interesse.",
+        "photoTip": "Fotografér den symmetriske facade fra fortovet, og læs fotoreglerne i udstillingerne.",
+        "tip": "Brug oversigtskortet til at vælge de vigtigste afdelinger. Giv dig tid ved de genstande, du helst vil se."
+      },
+      "zh": {
+        "history": "国家博物馆坐落在旧王子宫。可先看太阳车等史前藏品，再通过近现代展厅理解后续历史。",
+        "walk": "走 Ny Vestergade 的入口，先参观丹麦史前展，再按兴趣选一个后续展区。",
+        "photoTip": "在街对面取景拍对称入口，馆内拍展品前看展厅提示。",
+        "tip": "馆藏跨度大，建议用平面图分两段走，留时间读重点展品的说明。"
+      },
+      "de": {
+        "history": "Das Nationalmuseum nutzt das frühere Prinzenpalais. Der Sonnenwagen und weitere Fundstücke aus der Vorgeschichte bieten einen Einstieg vor den späteren Sammlungen.",
+        "walk": "Geh von der Ny Vestergade hinein, beginne in der dänischen Vorgeschichte und wähle danach eine weitere Abteilung.",
+        "photoTip": "Nimm den symmetrischen Eingang vom Gehweg auf und prüfe innen die Fotoregeln.",
+        "tip": "Wähle die wichtigsten Abteilungen anhand des Plans. Für die besonderen Objekte lohnt sich Lesezeit."
+      }
+    }
+  },
+  {
+    "slug": "glyptotek",
+    "name": {
+      "en": "Ny Carlsberg Glyptotek",
+      "da": "Ny Carlsberg Glyptotek",
+      "zh": "新嘉士伯美术馆",
+      "de": "Ny Carlsberg Glyptotek"
+    },
+    "address": "Dantes Plads 7, 1556 København",
+    "stop": "København H",
+    "operator": "Ny Carlsberg Glyptotek",
+    "access": "museum",
+    "area": "oldTown",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/glyptoteket-gdk410562",
+    "photo": {
+      "url": "/nearby/glyptotek.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ny_Carlsberg_Glyptotek.jpg",
+      "author": "Sendelbach ( talk )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "Carl Jacobsen’s collection brought ancient Mediterranean sculpture and modern art together. The Winter Garden connects galleries with very different light and scale.",
+        "walk": "Enter from Dantes Plads, orient yourself at the Winter Garden, then choose the ancient galleries or modern paintings first.",
+        "photoTip": "Use the Winter Garden’s central axis for the glass roof and palms, keeping circulation clear.",
+        "tip": "Check gallery closures and ticket conditions for the day, particularly if you want to see a specific collection."
+      },
+      "da": {
+        "history": "Carl Jacobsen samlede antik middelhavsskulptur og nyere kunst. Vinterhaven forbinder sale med forskellige lysforhold og rumstørrelser.",
+        "walk": "Gå ind fra Dantes Plads, orientér dig i Vinterhaven, og vælg antikke skulpturer eller malerier først.",
+        "photoTip": "Brug Vinterhavens midterakse til glasloftet og palmerne, og hold gennemgangen fri.",
+        "tip": "Tjek eventuelle lukkede sale og billetreglerne, hvis du vil se en bestemt samling."
+      },
+      "zh": {
+        "history": "卡尔·雅各布森把古地中海雕塑与近现代艺术汇集在这里。冬季花园连接光线与尺度差异很大的展室。",
+        "walk": "从 Dantes Plads 入馆，在冬季花园确定方向，再选古代雕塑或近现代绘画作为第一站。",
+        "photoTip": "沿冬季花园中轴拍棕榈和玻璃顶，保持通道畅通。",
+        "tip": "为某件作品专程前往时，先查展厅是否开放及当日门票规则。"
+      },
+      "de": {
+        "history": "Carl Jacobsen vereinte antike mediterrane Skulptur und moderne Kunst. Der Wintergarten verbindet Räume mit sehr unterschiedlichem Licht und Maßstab.",
+        "walk": "Betritt das Museum am Dantes Plads, orientiere dich im Wintergarten und wähle zuerst Antike oder moderne Malerei.",
+        "photoTip": "Fotografiere Palmen und Glasdach von der Mittelachse und halte den Durchgang frei.",
+        "tip": "Wer ein bestimmtes Werk sehen möchte, sollte die Öffnung der jeweiligen Galerie prüfen."
+      }
+    }
+  },
+  {
+    "slug": "tivoli",
+    "name": {
+      "en": "Tivoli Gardens",
+      "da": "Tivoli",
+      "zh": "趣伏里公园",
+      "de": "Tivoli"
+    },
+    "address": "Vesterbrogade 3, 1630 København",
+    "stop": "København H",
+    "operator": "Tivoli A/S",
+    "access": "event",
+    "area": "oldTown",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/tivoli-gardens-gdk424504",
+    "photo": {
+      "url": "/nearby/tivoli.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tivoli_Gardens_Copenhagen.jpg",
+      "author": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "Opened in 1843, Tivoli combines gardens, theatres and rides in the city center. The wooden roller coaster and the Pantomime Theatre reveal different periods of the park’s history.",
+        "walk": "Enter from Vesterbrogade, circle the garden paths toward the lake, and save a second loop for the lights after dusk.",
+        "photoTip": "Look across the lake at dusk for reflections and illuminated pavilions.",
+        "tip": "Opening follows seasons and events. Park entry and ride access are different products."
+      },
+      "da": {
+        "history": "Tivoli åbnede i 1843 og forener have, teater og forlystelser. Trærutsjebanen og Pantomimeteatret viser forskellige perioder af havens historie.",
+        "walk": "Gå ind fra Vesterbrogade, tag en runde om søen, og vend tilbage, når lysene er tændt.",
+        "photoTip": "Fotografér over søen i skumringen for at få pavillonerne og deres spejlinger med.",
+        "tip": "Åbningen følger sæsoner og arrangementer. Entré og ture i forlystelserne har særskilte priser."
+      },
+      "zh": {
+        "history": "趣伏里 1843 年开园，在市中心把花园、剧场和游乐设施连在一起。木制过山车和哑剧剧场能看出公园不同时期的特色。",
+        "walk": "从 Vesterbrogade 进园，先绕湖走花园，再留一圈给入夜后的灯景。",
+        "photoTip": "傍晚隔湖取景，顺着亮起的亭台找水面倒影。",
+        "tip": "开园依季节和活动安排。入园票与游乐项目券分别查看。"
+      },
+      "de": {
+        "history": "Tivoli vereint seit 1843 Garten, Theater und Fahrgeschäfte. Holzachterbahn und Pantomimentheater erzählen von verschiedenen Phasen der Anlage.",
+        "walk": "Geh von der Vesterbrogade hinein, umrunde den See und halte bei Einbruch der Dunkelheit noch einmal an.",
+        "photoTip": "Fotografiere über den See, wenn sich die beleuchteten Pavillons im Wasser spiegeln.",
+        "tip": "Die Öffnung richtet sich nach Saison und Veranstaltungen. Eintritt und Fahrgeschäfte haben getrennte Angebote."
+      }
+    }
+  },
+  {
+    "slug": "city-hall",
+    "name": {
+      "en": "Copenhagen City Hall",
+      "da": "Københavns Rådhus",
+      "zh": "哥本哈根市政厅",
+      "de": "Kopenhagener Rathaus"
+    },
+    "address": "Rådhuspladsen 1, 1550 København",
+    "stop": "Rådhuspladsen",
+    "operator": "Københavns Kommune",
+    "access": "civic",
+    "area": "oldTown",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/copenhagen-city-hall-gdk447406",
+    "photo": {
+      "url": "/nearby/city-hall.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_City_Hall,_Denmark.jpg",
+      "author": "Axel Kuhlmann",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "width": 960,
+      "height": 638
+    },
+    "text": {
+      "en": {
+        "history": "Martin Nyrop’s brick City Hall opened in 1905. The gilded Absalon above the entrance and the National Romantic facade reward a close look.",
+        "walk": "Approach from Rådhuspladsen, examine the facade and entrance, then ask at the visitor entrance about the hall and any tours.",
+        "photoTip": "Step toward the far side of the square for the tower and broad facade in one frame.",
+        "tip": "The building is a working city hall. Check access for the interior and book any tower tour separately."
+      },
+      "da": {
+        "history": "Martin Nyrops rådhus i røde mursten åbnede i 1905. Den forgyldte Absalon over indgangen og den nationalromantiske facade er værd at se nærmere på.",
+        "walk": "Gå fra Rådhuspladsen til porten, og spørg ved besøgsindgangen om hallen og eventuelle rundvisninger.",
+        "photoTip": "Fra den fjerneste side af pladsen er der plads til både tårn og facade i billedet.",
+        "tip": "Rådhuset er en arbejdsplads. Undersøg adgang til hallen og eventuel reservation til tårnet."
+      },
+      "zh": {
+        "history": "马丁·尼罗普设计的红砖市政厅于 1905 年启用。门上的镀金阿布萨隆像和民族浪漫主义立面适合慢看。",
+        "walk": "从市政厅广场接近建筑，观察门厅和立面，再在访客入口询问大厅与导览安排。",
+        "photoTip": "从广场远端拍宽阔立面和高塔。",
+        "tip": "市政厅仍用于办公。入内参观及登塔导览先查当日安排。"
+      },
+      "de": {
+        "history": "Martin Nyrops Backsteinrathaus wurde 1905 eröffnet. Der vergoldete Absalon über dem Portal und die nationalromantische Fassade lohnen einen zweiten Blick.",
+        "walk": "Überquere den Rathausplatz, betrachte den Eingang und frage am Besucherzugang nach Halle und Führungen.",
+        "photoTip": "Von der entfernten Platzseite passen die breite Fassade und der Turm ins Bild.",
+        "tip": "Das Rathaus ist in Betrieb. Prüfe den Zugang und reserviere eine Turmführung separat."
+      }
+    }
+  },
+  {
+    "slug": "thorvaldsens-museum",
+    "name": {
+      "en": "Thorvaldsens Museum",
+      "da": "Thorvaldsens Museum",
+      "zh": "托瓦尔森博物馆",
+      "de": "Thorvaldsens Museum"
+    },
+    "address": "Bertel Thorvaldsens Plads 2, 1213 København",
+    "stop": "Gammel Strand",
+    "operator": "Københavns Kommune · Thorvaldsens Museum",
+    "access": "museum",
+    "area": "oldTown",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/thorvaldsens-museum-gdk410505",
+    "photo": {
+      "url": "/nearby/thorvaldsens-museum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Thorvaldsens_museum.jpg",
+      "author": "No machine-readable author provided. Alphalphi~commonswiki assumed (based on copyright claims).",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "The museum opened in 1848 for Bertel Thorvaldsen’s works and collections. Colored walls and patterned floors surround plaster models and finished sculptures.",
+        "walk": "Start in the main sculpture rooms, compare the models with finished figures, then circle the exterior toward the canal.",
+        "photoTip": "From the canal-side pavement, frame the colorful facade along its length.",
+        "tip": "This is a compact stop beside Christiansborg. Consult the museum for changing exhibitions and admission."
+      },
+      "da": {
+        "history": "Museet åbnede i 1848 for Bertel Thorvaldsens værker og samlinger. Farvede vægge og mønstrede gulve omgiver gipsmodeller og færdige skulpturer.",
+        "walk": "Sammenlign modeller og færdige figurer i salene, og gå derefter langs kanalen udenfor.",
+        "photoTip": "Fra kanalen kan du fotografere den farvede facade på langs.",
+        "tip": "Museet ligger tæt på Christiansborg. Se oplysninger om entré og særudstillinger inden besøget."
+      },
+      "zh": {
+        "history": "展馆于 1848 年开放，展出托瓦尔森的作品与收藏。彩墙、图案地砖与石膏模型及成品雕塑共同构成展览。",
+        "walk": "先在雕塑展厅比较模型和成品，出门后沿运河看外立面。",
+        "photoTip": "站在运河边步道，沿建筑长度拍摄彩色立面。",
+        "tip": "与克里斯蒂安堡宫相邻，适合加进同一趟行程。先查临展与门票。"
+      },
+      "de": {
+        "history": "Seit 1848 beherbergt das Museum Werke und Sammlungen Bertel Thorvaldsens. Farbige Wände und gemusterte Böden umgeben Gipsmodelle und fertige Skulpturen.",
+        "walk": "Vergleiche in den Skulpturensälen Modelle und fertige Figuren, dann geh außen am Kanal entlang.",
+        "photoTip": "Vom Uferweg erhältst du einen flachen Blick längs der farbigen Fassade.",
+        "tip": "Der kurze Museumsbesuch lässt sich mit Christiansborg verbinden. Prüfe Eintritt und Sonderausstellungen."
+      }
+    }
+  },
+  {
+    "slug": "danish-architecture-center",
+    "name": {
+      "en": "Danish Architecture Center",
+      "da": "Dansk Arkitektur Center",
+      "zh": "丹麦建筑中心",
+      "de": "Dänisches Architekturzentrum"
+    },
+    "address": "Bryghuspladsen 10, 1473 København",
+    "stop": "Gammel Strand",
+    "operator": "Dansk Arkitektur Center",
+    "access": "museum",
+    "area": "oldTown",
+    "source": "https://dac.dk/en/plan-your-visit",
+    "photo": {
+      "url": "/nearby/danish-architecture-center.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Blox_Danish_Architecture_Centre.jpg",
+      "author": "MPhernambucq",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 720
+    },
+    "text": {
+      "en": {
+        "history": "DAC occupies BLOX, a waterfront building assembled from offset volumes. The exhibitions examine buildings, streets and the ways people use them.",
+        "walk": "Enter from Bryghuspladsen, work through the current exhibitions, then walk the exterior harbour edge to read the building in context.",
+        "photoTip": "From the waterfront promenade, photograph the stacked glass forms against the harbour.",
+        "tip": "Check the current program for workshops and architecture walks, which may use separate bookings."
+      },
+      "da": {
+        "history": "DAC ligger i BLOX, der består af forskudte bygningsvolumener ved havnen. Udstillingerne handler om bygninger, gader og den måde, byen bliver brugt på.",
+        "walk": "Gå ind ved Bryghuspladsen, se udstillingerne, og betragt derefter bygningen fra havnestien.",
+        "photoTip": "Fra promenaden kan du få glasvolumenerne og havnen i samme billede.",
+        "tip": "Byvandringer og workshops kan kræve særskilt reservation."
+      },
+      "zh": {
+        "history": "丹麦建筑中心位于由错落体块构成的 BLOX。展览聚焦建筑、街道以及人与城市空间的关系。",
+        "walk": "从 Bryghuspladsen 入馆，看完展览后沿港边走一段，回看整个体块和周边环境。",
+        "photoTip": "在滨水步道取景，把叠起的玻璃盒子与港面放在一起。",
+        "tip": "建筑步行导览和工作坊可能另需预约，以场馆当期活动表为准。"
+      },
+      "de": {
+        "history": "Das Zentrum liegt im BLOX, einem aus versetzten Volumen gebildeten Neubau am Hafen. Die Ausstellungen erkunden Architektur, Straßen und Stadtnutzung.",
+        "walk": "Geh vom Bryghuspladsen hinein, besuche die Ausstellungen und betrachte den Bau anschließend vom Hafenweg.",
+        "photoTip": "Die gestapelten Glasvolumen lassen sich von der Promenade mit dem Hafen kombinieren.",
+        "tip": "Workshops und Architekturspaziergänge können eine eigene Buchung erfordern."
+      }
+    }
+  },
+  {
+    "slug": "black-diamond",
+    "name": {
+      "en": "The Black Diamond",
+      "da": "Den Sorte Diamant",
+      "zh": "黑钻石图书馆",
+      "de": "Der Schwarze Diamant"
+    },
+    "address": "Søren Kierkegaards Plads 1, 1221 København",
+    "stop": "Gammel Strand",
+    "operator": "Det Kgl. Bibliotek",
+    "access": "civic",
+    "area": "oldTown",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/the-black-diamond-royal-danish-library-gdk412214",
+    "photo": {
+      "url": "/nearby/black-diamond.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Black_Diamond_(Royal_Library),_Copenhagen.JPG",
+      "author": "Pudelek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 632
+    },
+    "text": {
+      "en": {
+        "history": "The Royal Danish Library’s harbour extension is clad in dark polished stone. A tall atrium opens the building toward the water and links back to the historic library.",
+        "walk": "Enter from the waterfront, look through the atrium, and check which exhibition rooms are open before crossing toward the courtyard.",
+        "photoTip": "Use the promenade for a facade view and the atrium for a photograph of the diagonal bridges and harbour light.",
+        "tip": "Public areas, reading rooms and ticketed events have different access requirements. Keep conversations quiet inside."
+      },
+      "da": {
+        "history": "Det Kongelige Biblioteks havneudvidelse er beklædt med mørk poleret sten. Atriet åbner sig mod vandet og forbinder den nye og den historiske bygning.",
+        "walk": "Gå ind fra havnen, se atriet og undersøg, hvilke udstillinger der er åbne, før du går videre mod gården.",
+        "photoTip": "Brug promenaden til facaden og atriet til de skrå broer og lyset fra havnen.",
+        "tip": "Offentlige områder, læsesale og arrangementer har forskellige adgangsregler. Tal dæmpet indendørs."
+      },
+      "zh": {
+        "history": "皇家图书馆新翼以深色抛光石材面向港口。高挑中庭引入水面光线，并连接后方的旧图书馆。",
+        "walk": "从水边入口进入，先看中庭，再按开放情况选择展厅或走向后侧庭院。",
+        "photoTip": "滨水步道适合拍立面，中庭适合拍斜向连桥与水面光线。",
+        "tip": "公共区域、阅览室和售票活动的开放规则各异。馆内请放低音量。"
+      },
+      "de": {
+        "history": "Die Hafenerweiterung der Königlichen Bibliothek ist mit dunklem poliertem Stein verkleidet. Ein hohes Atrium öffnet den Blick aufs Wasser und verbindet den Altbau.",
+        "walk": "Geh vom Wasser hinein, betrachte das Atrium und prüfe die geöffneten Ausstellungsräume auf dem Weg zum Hof.",
+        "photoTip": "Nimm die Fassade von der Promenade oder die schrägen Brücken im Atrium auf.",
+        "tip": "Für öffentliche Bereiche, Lesesäle und Veranstaltungen gelten verschiedene Regeln. Sprich im Gebäude leise."
+      }
+    }
+  },
+  {
+    "slug": "church-of-our-saviour",
+    "name": {
+      "en": "Church of Our Saviour",
+      "da": "Vor Frelsers Kirke",
+      "zh": "救世主教堂",
+      "de": "Erlöserkirche"
+    },
+    "address": "Sankt Annæ Gade 29, 1416 København",
+    "stop": "Christianshavn",
+    "operator": "Vor Frelsers Kirke",
+    "access": "towerChurch",
+    "area": "water",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/church-of-our-saviour-gdk410659",
+    "photo": {
+      "url": "/nearby/church-of-our-saviour.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_Our_Saviour,_Copenhagen.jpg",
+      "author": "Olivier Bruchez from Lausanne, Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "width": 640,
+      "height": 960
+    },
+    "text": {
+      "en": {
+        "history": "The Baroque church is recognizable by its gilded exterior spiral spire. The tower climb changes from enclosed stairs to a narrow open-air section above Christianshavn.",
+        "walk": "Walk from Christianshavn station via the canal, visit the church when open, then use the separate tower entrance if booked.",
+        "photoTip": "Photograph the spiral from the opposite canal bank for a wider view of the surrounding neighborhood.",
+        "tip": "The tower has steep stairs and may close in bad weather. Book a timed climb and decide on the exterior option if heights are uncomfortable."
+      },
+      "da": {
+        "history": "Barokkirken kendes på det forgyldte spir med den udvendige trappe. På tårnturen afløses indvendige trapper af et smalt stykke i det fri.",
+        "walk": "Gå langs kanalen fra Christianshavn, besøg kirkerummet, når det er åbent, og brug tårnets særskilte indgang med billet.",
+        "photoTip": "Fra den modsatte kanalbred kan du få spiret med sammen med kvarterets tage.",
+        "tip": "Tårnets stejle trapper passer ikke til alle, og vejret kan lukke ruten. Reservér en tid, hvis du vil op."
+      },
+      "zh": {
+        "history": "巴洛克式救世主教堂以镀金外螺旋塔尖著称。登塔先走室内楼梯，最后一段是暴露在户外的窄梯。",
+        "walk": "从 Christianshavn 地铁站沿运河步行，开放时先进教堂，预约登塔则找单独入口。",
+        "photoTip": "在运河对岸取景，把盘旋塔尖与街区屋顶一起拍进去。",
+        "tip": "陡梯不适合所有访客，恶劣天气也可能关闭。计划登塔可预订时段。"
+      },
+      "de": {
+        "history": "Die Barockkirche ist an der vergoldeten Außenspirale erkennbar. Auf geschlossene Treppen folgt oben eine schmale Strecke im Freien.",
+        "walk": "Geh von der Metro Christianshavn am Kanal entlang zur Kirche. Der gebuchte Turmaufstieg hat einen eigenen Eingang.",
+        "photoTip": "Vom gegenüberliegenden Kanalufer passt der Turm zusammen mit den Dächern ins Bild.",
+        "tip": "Steile Treppen und Wetter können den Turmbesuch einschränken. Reserviere bei Bedarf ein Zeitfenster."
+      }
+    }
+  },
+  {
+    "slug": "copenhagen-contemporary",
+    "name": {
+      "en": "Copenhagen Contemporary",
+      "da": "Copenhagen Contemporary",
+      "zh": "哥本哈根当代艺术中心",
+      "de": "Copenhagen Contemporary"
+    },
+    "address": "Refshalevej 173A, 1432 København",
+    "stop": "Refshaleøen",
+    "operator": "Copenhagen Contemporary",
+    "access": "museum",
+    "area": "water",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/copenhagen-contemporary-gdk1083932",
+    "photo": {
+      "url": "/nearby/copenhagen-contemporary.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_Contemporary_Refshale%C3%B8en.jpg",
+      "author": "Orf3us",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "width": 720,
+      "height": 960
+    },
+    "text": {
+      "en": {
+        "history": "A former industrial welding hall on Refshaleøen gives this art center room for large-scale installations. Each exhibition uses the height and darkness differently.",
+        "walk": "Follow signs from the Refshaleøen stop to the hall, check the current installations, then take the waterfront path back if time allows.",
+        "photoTip": "Frame the industrial entrance from the forecourt and follow each installation’s photography rules.",
+        "tip": "Look at the program before travelling out. Sound, darkness or flashing light can vary by installation."
+      },
+      "da": {
+        "history": "Den tidligere svejsehal på Refshaleøen giver plads til store kunstinstallationer. Udstillingerne bruger hallens højde, mørke og lyd på forskellige måder.",
+        "walk": "Følg skiltene fra Refshaleøen til hallen, vælg udstillingerne, og gå eventuelt langs havnen på vejen tilbage.",
+        "photoTip": "Fotografér industriindgangen fra forpladsen, og følg udstillingernes egne fotoregler.",
+        "tip": "Læs programmet før turen. Der kan være høj lyd, mørke eller blinkende lys i nogle værker."
+      },
+      "zh": {
+        "history": "雷夫斯哈勒岛的旧焊接厂房成为当代艺术中心。大型装置借助高挑空间，改变观众对光线、声音和尺度的感受。",
+        "walk": "从 Refshaleøen 站循指示走到展馆，按当期展览选路线，再沿港边步道返回。",
+        "photoTip": "从前庭取景拍工业建筑入口。各展览的馆内拍照规则可能不同。",
+        "tip": "专程前去前先看展览内容。部分装置会用到强声、昏暗空间或闪光。"
+      },
+      "de": {
+        "history": "Eine frühere Schweißhalle auf Refshaleøen bietet Platz für großformatige Installationen. Licht, Höhe und Klang spielen je nach Ausstellung eine andere Rolle.",
+        "walk": "Folge von der Haltestelle Refshaleøen den Schildern zur Halle, wähle die Ausstellungen und geh bei Zeit am Wasser zurück.",
+        "photoTip": "Fotografiere den Industrieeingang vom Vorplatz. Drinnen gelten die Regeln der jeweiligen Installation.",
+        "tip": "Prüfe das Programm vor der Anfahrt. Manche Werke nutzen Dunkelheit, lauten Ton oder Lichtblitze."
+      }
+    }
+  },
+  {
+    "slug": "danish-jewish-museum",
+    "name": {
+      "en": "Danish Jewish Museum",
+      "da": "Dansk Jødisk Museum",
+      "zh": "丹麦犹太博物馆",
+      "de": "Dänisches Jüdisches Museum"
+    },
+    "address": "Proviantpassagen 6, 1218 København",
+    "stop": "Gammel Strand",
+    "operator": "Dansk Jødisk Museum",
+    "access": "museum",
+    "area": "oldTown",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/the-danish-jewish-museum-gdk414481",
+    "photo": {
+      "url": "/nearby/danish-jewish-museum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Danish_Jewish_Museum_(02).jpg",
+      "author": "Doyle of London",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 960,
+      "height": 712
+    },
+    "text": {
+      "en": {
+        "history": "Daniel Libeskind designed angled interiors inside a historic building on Slotsholmen. The collection traces Jewish life in Denmark across several centuries.",
+        "walk": "Follow the signs into Proviantpassagen, move slowly through the sloping interiors, then continue toward the library garden.",
+        "photoTip": "Use the courtyard approach to show how the entrance sits among the older buildings.",
+        "tip": "Check museum guidance for accessibility and security before visiting. The entrance is in the passage away from the main road."
+      },
+      "da": {
+        "history": "Daniel Libeskind tegnede skrå rum i den historiske bygning på Slotsholmen. Samlingen fortæller om flere hundrede års jødisk liv i Danmark.",
+        "walk": "Følg skiltene til Proviantpassagen, gå roligt gennem rummene, og fortsæt til Bibliotekshaven bagefter.",
+        "photoTip": "Fra gården kan du vise indgangen i sammenhæng med de gamle bygninger.",
+        "tip": "Tjek tilgængelighed og sikkerhedsregler inden besøget. Indgangen ligger i passagen."
+      },
+      "zh": {
+        "history": "丹尼尔·里伯斯金在宫堡岛的旧建筑里设计了倾斜展厅，用建筑与藏品讲述丹麦犹太社群几个世纪的历史。",
+        "walk": "循标志进入 Proviantpassagen，慢走倾斜的展厅，出馆可接着去皇家图书馆花园。",
+        "photoTip": "在前往入口的庭院方向取景，能看见展馆与旧建筑的关系。",
+        "tip": "先查看无障碍与安检规定。博物馆入口在通道内。"
+      },
+      "de": {
+        "history": "Daniel Libeskind entwarf schräge Räume in einem historischen Haus auf Slotsholmen. Die Sammlung erzählt mehrere Jahrhunderte jüdischen Lebens in Dänemark.",
+        "walk": "Folge den Schildern in die Proviantpassagen, geh langsam durch die schrägen Räume und weiter zum Bibliotheksgarten.",
+        "photoTip": "Vom Hof aus lässt sich der Zugang im Zusammenhang mit den historischen Bauten zeigen.",
+        "tip": "Informiere dich über Barrierefreiheit und Sicherheitsregeln. Der Eingang liegt in der Passage."
+      }
+    }
+  },
+  {
+    "slug": "nikolaj-kunsthal",
+    "name": {
+      "en": "Nikolaj Contemporary Art Center",
+      "da": "Nikolaj Kunsthal",
+      "zh": "尼古拉当代艺术馆",
+      "de": "Nikolaj Kunsthal"
+    },
+    "address": "Nikolaj Plads 10, 1067 København",
+    "stop": "Kongens Nytorv",
+    "operator": "Københavns Kommune · Nikolaj Kunsthal",
+    "access": "museum",
+    "area": "oldTown",
+    "source": "https://nikolajkunsthal.kk.dk/en/visit/plan-your-visit",
+    "photo": {
+      "url": "/nearby/nikolaj-kunsthal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Copenhagen_Nikolaj_Kunsthall_IMG_5448.jpg",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 640,
+      "height": 960
+    },
+    "text": {
+      "en": {
+        "history": "The former St Nicholas Church now houses contemporary art. Its old tower and tall church volumes give installations a distinctive setting.",
+        "walk": "Leave Strøget at Nikolaj Plads, circle the tower base, then enter to see how the current show uses the church interior.",
+        "photoTip": "From the square, step back from the base for a clear view of the tower above the former church.",
+        "tip": "Exhibitions and public access vary during installation periods. Check the calendar before making a special trip."
+      },
+      "da": {
+        "history": "Den tidligere Sankt Nikolaj Kirke rummer nu samtidskunst. Det gamle tårn og de høje kirkerum præger mødet med installationerne.",
+        "walk": "Drej fra Strøget ind på Nikolaj Plads, gå rundt om tårnet, og se, hvordan udstillingen bruger kirkerummet.",
+        "photoTip": "Træd et stykke tilbage på pladsen for at få tårnet og taget med.",
+        "tip": "Udstillingsskift kan ændre åbningen. Tjek kalenderen før en særskilt tur."
+      },
+      "zh": {
+        "history": "旧圣尼古拉教堂改为当代艺术展馆。原来的塔楼和高挑教堂空间给装置作品留下很大的发挥余地。",
+        "walk": "从 Strøget 折入 Nikolaj Plads，绕塔基一圈，再入内看当期作品如何使用教堂空间。",
+        "photoTip": "在广场上退后一些，把塔身连同旧教堂屋顶拍进去。",
+        "tip": "换展施工期间的开放时间可能调整，专程去之前看展历。"
+      },
+      "de": {
+        "history": "In der ehemaligen Nikolaikirche wird zeitgenössische Kunst gezeigt. Der alte Turm und der hohe Kirchenraum geben Installationen einen besonderen Rahmen.",
+        "walk": "Biege vom Strøget zum Nikolaj Plads ab, umrunde den Turm und sieh, wie die aktuelle Ausstellung den Kirchenraum nutzt.",
+        "photoTip": "Tritt auf dem Platz für einen Blick auf Turm und Kirchendach zurück.",
+        "tip": "Ausstellungswechsel können die Öffnung beeinflussen. Prüfe den Kalender vor dem Besuch."
+      }
+    }
+  },
+  {
+    "slug": "torvehallerne",
+    "name": {
+      "en": "Torvehallerne Food Market",
+      "da": "TorvehallerneKBH",
+      "zh": "托夫哈勒讷美食市场",
+      "de": "Markthallen Torvehallerne"
+    },
+    "address": "Frederiksborggade 21, 1362 København",
+    "stop": "Nørreport",
+    "operator": "TorvehallerneKBH",
+    "access": "market",
+    "area": "gardens",
+    "source": "https://www.visitcopenhagen.com/copenhagen/planning/torvehallerne-gdk545401",
+    "photo": {
+      "url": "/nearby/torvehallerne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Torvehallerne_-_Copenhagen.jpg",
+      "author": "Donatingpictures",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 717,
+      "height": 960
+    },
+    "text": {
+      "en": {
+        "history": "Two glass market halls and the outdoor space between them form a food stop near Nørreport. The stalls make it easy to compare takeaway meals and things to carry into the garden.",
+        "walk": "Start at the Frederiksborggade side, walk through both halls before buying, then use the outdoor area for a pause.",
+        "photoTip": "From the plaza, use the glass fronts and outdoor stalls to show the market layout.",
+        "tip": "Entry is free. Individual stall hours and seating differ, particularly around lunch and weekends."
+      },
+      "da": {
+        "history": "To glashaller og de udendørs boder danner madmarkedet ved Nørreport. Her kan du finde en hurtig frokost eller proviant til Kongens Have.",
+        "walk": "Start ved Frederiksborggade, se begge haller, inden du køber, og tag en pause udenfor.",
+        "photoTip": "Et billede fra pladsen viser både glasfacaderne og boderne i det fri.",
+        "tip": "Der er fri adgang. Åbningstider og siddepladser varierer fra bod til bod."
+      },
+      "zh": {
+        "history": "两座玻璃市场大厅和中间的室外摊位组成 Nørreport 旁的美食市场。可以先走一圈，比较即食午餐和适合带去公园的食物。",
+        "walk": "从 Frederiksborggade 进市场，逛完两座大厅再挑食物，在室外区域稍歇。",
+        "photoTip": "从广场拍玻璃立面和室外摊位，让人一眼看出市场布局。",
+        "tip": "入场免费。各摊位营业时间与座位不同，周末午餐高峰更适合买外带。"
+      },
+      "de": {
+        "history": "Zwei verglaste Hallen und Außenstände bilden den Lebensmittelmarkt bei Nørreport. Das Angebot reicht von einem Mittagessen bis zum Proviant für den Königsgarten.",
+        "walk": "Beginne an der Frederiksborggade, geh durch beide Hallen und mache draußen eine Pause.",
+        "photoTip": "Zeige vom Platz aus die Glasfronten zusammen mit den Außenständen.",
+        "tip": "Der Zugang ist frei. Öffnungszeiten und Sitzplätze sind von Stand zu Stand unterschiedlich."
+      }
+    }
+  }
+]
