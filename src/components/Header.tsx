@@ -30,7 +30,7 @@ export default function Header({ nearbyLabel }: { nearbyLabel?: string }) {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         <a href={prefix || '/'} className="font-display text-lg font-semibold tracking-tight" style={{ color: scrolled ? 'var(--text-primary)' : '#fff' }}>
-          The King's Garden
+          {t('siteName')}
         </a>
 
         <nav className="hidden lg:flex items-center gap-5">

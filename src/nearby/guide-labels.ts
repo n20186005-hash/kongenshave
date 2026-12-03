@@ -54,7 +54,7 @@ export const guideLabels: Record<Locale, GuideLabels> = {
     stayByArea: {
       gardens: '住北门站附近，步行串联国王花园、市场和东堡垒公园旁的美术馆。',
       harbour: '住国王新广场或大理石教堂地铁站附近，走路就能串联新港、王宫区和港边。',
-      oldTown: '以蒂沃利为重点就住市政厅广场附近。想多逛宫堡岛，可选老海滨广场站附近。',
+      oldTown: '以趣伏里公园为重点就住市政厅广场附近。想多逛宫堡岛，可选Gammel Strand 站附近。',
       water: '喜欢运河散步就住克里斯蒂安港站附近。住国王新广场也能搭地铁过港。',
     },
     startAt: (station) => `从 ${station} 出发。打开景点地图，按步行导航前往入口。`,

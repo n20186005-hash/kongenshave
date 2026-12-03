@@ -43,6 +43,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+const royalCollection = {
+  en: 'The Royal Danish Collection',
+  zh: '丹麦王室收藏机构',
+  de: 'Die Königliche Dänische Sammlung',
+  da: 'Den Kongelige Samling',
+};
+
 function GuideSection({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="space-y-3">
@@ -67,6 +74,7 @@ export default async function AttractionPage({ params }: Props) {
     .filter((item) => item.area === place.area && item.slug !== place.slug)
     .sort((first, second) => Number(second.stop === place.stop) - Number(first.stop === place.stop))
     .slice(0, 3);
+  const operator = place.operator === royalCollection.en ? royalCollection[locale] : place.operator;
   const transit = guide.startAt(place.stop);
   const next = related[0];
   const nextLabel = next ? guide.pairWith(next.name[locale]) : t.all;
@@ -83,7 +91,7 @@ export default async function AttractionPage({ params }: Props) {
   const facts = [
     [guide.localName, place.name.da],
     [t.address, place.address],
-    [t.operator, place.operator],
+    [t.operator, operator],
     [guide.area, t.areas[place.area]],
     [t.arrival, place.stop],
   ];
@@ -146,7 +154,7 @@ export default async function AttractionPage({ params }: Props) {
             </ul>
           </GuideSection>
           <GuideSection title={guide.about}>
-            <p><strong>{t.operator}</strong> · {place.operator}</p>
+            <p><strong>{t.operator}</strong> · {operator}</p>
             <p>{history}</p>
           </GuideSection>
           <GuideSection title={guide.basic}>

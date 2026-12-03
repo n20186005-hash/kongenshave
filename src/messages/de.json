@@ -4,6 +4,9 @@
     "description": "Planen Sie Ihren Besuch im Königsgarten (Kongens Have) in Kopenhagen – Dänemarks ältester königlicher Garten. Kostenloser Eintritt, Öffnungszeiten, Anfahrt, Tipps zur Rosenborg Burg, Picknickplätze & Fotos."
   },
   "header": {
+    "siteName": "Königsgarten",
+    "switchLanguage": "Sprache wechseln",
+    "toggleTheme": "Farbschema wechseln",
     "home": "Start",
     "gallery": "Galerie",
     "reviews": "Bewertungen",
@@ -195,6 +198,10 @@
     ]
   },
   "gallery": {
+    "previousPhoto": "Vorheriges Foto",
+    "nextPhoto": "Nächstes Foto",
+    "closePhoto": "Foto schließen",
+    "photoAlt": {"1": "Panorama des Königsgartens", "2": "Schloss Rosenborg und Burggraben", "3": "Lindenallee", "4": "Rosengarten", "5": "Schwäne im Burggraben", "6": "Kirschblüte im Frühling", "7": "Garten im Sommer", "8": "Herbstlaub", "9": "Schloss Rosenborg", "10": "Gartenweg", "11": "Sonniger Nachmittag", "12": "Beleuchtung bei Nacht", "13": "Ausruhen auf der Wiese", "14": "Schnee im Winter"},
     "title": "Fotogalerie",
     "subtitle": "Der Königsgarten im Jahresverlauf",
     "captions": [
@@ -256,7 +263,7 @@
     "officialLinks": {
       "council": "Visit Denmark",
       "tourism": "Visit Copenhagen",
-      "england": "Copenhagen Card"
+      "cityPass": "Copenhagen Card"
     },
     "disclaimer": "Diese Website ist ein unabhängiges touristisches Informationsprojekt Dritter. Wir sind weder mit der lokalen Regierung noch mit anderen offiziellen Institutionen verbunden."
   },

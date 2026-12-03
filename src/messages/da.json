@@ -4,6 +4,9 @@
     "description": "Planlæg dit besøg i Kongens Have i København – Danmarks ældste kongelige have. Gratis adgang, åbningstider, transport, tips til Rosenborg Slot, picnicpladser & fotos."
   },
   "header": {
+    "siteName": "Kongens Have",
+    "switchLanguage": "Skift sprog",
+    "toggleTheme": "Skift farvetema",
     "home": "Forside",
     "gallery": "Galleri",
     "reviews": "Anmeldelser",
@@ -195,6 +198,10 @@
     ]
   },
   "gallery": {
+    "previousPhoto": "Forrige foto",
+    "nextPhoto": "Næste foto",
+    "closePhoto": "Luk foto",
+    "photoAlt": {"1": "Panorama over Kongens Have", "2": "Rosenborg Slot og voldgraven", "3": "Lindealléen", "4": "Rosenhaven", "5": "Svaner i voldgraven", "6": "Kirsebærblomster om foråret", "7": "Haven om sommeren", "8": "Efterårsløv", "9": "Rosenborg Slot", "10": "Havesti", "11": "Solrig eftermiddag", "12": "Aftenbelysning", "13": "Afslapning på græsplænen", "14": "Vinter med sne"},
     "title": "Fotogalleri",
     "subtitle": "Kongens Have gennem årstiderne",
     "captions": [
@@ -256,7 +263,7 @@
     "officialLinks": {
       "council": "Visit Denmark",
       "tourism": "Visit Copenhagen",
-      "england": "Copenhagen Card"
+      "cityPass": "Copenhagen Card"
     },
     "disclaimer": "Dette website er et uafhængigt turistinformationsprojekt fra tredjepart. Vi er ikke tilknyttet den lokale regering eller andre officielle institutioner."
   },

@@ -3,6 +3,7 @@ import { useLocale } from 'next-intl';
 
 export default function Footer() {
   const t = useTranslations('footer');
+  const header = useTranslations('header');
   const locale = useLocale();
   const prefix = locale === 'en' ? '' : `/${locale}`;
 
@@ -15,7 +16,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row justify-between items-start gap-8 mb-8">
           <div className="max-w-md">
             <h3 className="font-display text-lg font-semibold mb-1" style={{ color: 'var(--text-primary)' }}>
-              The King's Garden
+              {header('siteName')}
             </h3>
             <p className="text-xs mb-4" style={{ color: 'var(--text-muted)' }}>
               {t('officialResourcesTitle')}
@@ -28,7 +29,7 @@ export default function Footer() {
                 {t('officialLinks.tourism')}
               </a>
               <a href="https://www.copenhagencard.com/" target="_blank" rel="noopener noreferrer" className="hover:underline text-sm" style={{ color: 'var(--accent)' }}>
-                {t('officialLinks.england')}
+                {t('officialLinks.cityPass')}
               </a>
             </div>
           </div>

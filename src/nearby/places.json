@@ -42,7 +42,7 @@
         "walk": "从 Øster Voldgade 一侧进宫，先看历史房间，再按指示去宝库，最后回到国王花园。",
         "photoTip": "在护城河对面的园路取景，为铜绿尖塔留出上方空间。",
         "tip": "城堡需要单独购票。宫室与宝库分处不同楼层，建议与免费花园分开安排时间。",
-        "planning": "先留时间看楼上的宫室，再下到宝库。宫内要走楼梯，带婴儿车可把园林与宫殿分成两段安排。"
+        "planning": "先留时间看楼上的宫室，再下到宝库。宫内要走楼梯，想少爬楼梯，可以把宫殿和花园分开安排。"
       },
       "de": {
         "history": "Christian IV. ließ das Schloss im Stil der niederländischen Renaissance als Rückzugsort bauen. Auf die schlanken Türme folgen prächtige Räume und die Kronjuwelen im Untergeschoss.",
@@ -244,14 +244,14 @@
         "walk": "Start with the Islamic collection, then make time for the smaller rooms in the townhouse before crossing to the garden.",
         "photoTip": "Photograph the townhouse front from the garden side of Kronprinsessegade.",
         "tip": "Admission is free. Check the museum guidance before bringing children or large bags.",
-        "planning": "Pick one material to follow through the Islamic collection, such as ceramics or manuscripts. The smaller rooms reward a slower pace."
+        "planning": "Pick one type of object to follow through the Islamic collection, such as ceramics or manuscripts. The smaller rooms reward a slower pace."
       },
       "da": {
         "history": "C. L. Davids tidligere byhus rummer islamisk kunst, europæisk kunsthåndværk og dansk maleri. Se især på detaljerne i manuskripter, keramik og metalarbejde.",
         "walk": "Begynd i den islamiske samling, og fortsæt gennem byhusets mindre rum, før du krydser gaden til haven.",
         "photoTip": "Fotografér facaden fra havesiden af Kronprinsessegade.",
         "tip": "Der er gratis adgang. Læs museets råd om børn og store tasker inden besøget.",
-        "planning": "Følg ét materiale i den islamiske samling, for eksempel keramik eller håndskrifter. De små rum fortjener god tid."
+        "planning": "Følg én type genstand i den islamiske samling, for eksempel keramik eller håndskrifter. De små rum fortjener god tid."
       },
       "zh": {
         "history": "大卫原来的城市住宅收藏伊斯兰艺术、欧洲工艺和丹麦绘画。手抄本、陶器与金属器适合近看纹样和表面。",
@@ -265,7 +265,7 @@
         "walk": "Beginne bei der islamischen Sammlung, besuche die kleineren Räume und geh danach über die Straße in den Garten.",
         "photoTip": "Nimm die Fassade von der Gartenseite der Kronprinsessegade auf.",
         "tip": "Der Eintritt ist frei. Hinweise für Kinder und größere Taschen stehen beim Museum.",
-        "planning": "Verfolge in der islamischen Sammlung ein Material, etwa Keramik oder Handschriften. Die kleinen Räume lohnen sich für einen ruhigen Besuch."
+        "planning": "Verfolge in der islamischen Sammlung eine Objektgruppe, etwa Keramik oder Handschriften. Die kleinen Räume lohnen sich für einen ruhigen Besuch."
       }
     }
   },
@@ -319,7 +319,7 @@
         "walk": "Gehe von der Købmagergade die Rampe hinauf, halte bei geöffnetem Ausstellungssaal an und steige dann zur Plattform.",
         "photoTip": "Oben lohnen sich die Altstadttürme. Auf der Rampe warte auf einen freien Blick in die Kurve.",
         "tip": "Die letzten Stufen bleiben auch bei Nutzung der Rampe erforderlich.",
-        "planning": "Nach der Spiralrampe folgen oben noch Stufen. Für einen kürzeren Besuch konzentriere dich auf Rampe und Bibliothekssaal."
+        "planning": "Nach der Spiralrampe folgen oben noch Stufen. Wenn du dir die steilen Stufen am Ende sparen möchtest, konzentriere dich auf die Rampe und den Bibliothekssaal."
       }
     }
   },
@@ -427,7 +427,7 @@
         "walk": "Starte am Metroausgang, umrunde die bepflanzte Mitte und geh weiter in Richtung Nyhavn.",
         "photoTip": "Am Rand der Bepflanzung lassen sich Reiterstandbild und Alte Bühne gemeinsam aufnehmen.",
         "tip": "Rechne mit Straßenquerungen. Der Platz eignet sich als Treffpunkt vor dem Hafenspaziergang.",
-        "planning": "Orientiere dich am Reiterstandbild. Suche das Alte Theater und den Übergang zu Nyhavn, bevor du zum Wasser gehst."
+        "planning": "Orientiere dich am Reiterstandbild. Halte nach der Alten Bühne des Königlichen Theaters und dem Übergang zu Nyhavn Ausschau, bevor du zum Wasser gehst."
       }
     }
   },

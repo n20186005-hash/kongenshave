@@ -4,6 +4,9 @@
     "description": "Plan your visit to The King's Garden (Kongens Have) in Copenhagen — Denmark's oldest royal garden. Free admission, opening hours, how to get there, Rosenborg Castle tips, picnic spots & stunning photos."
   },
   "header": {
+    "siteName": "The King's Garden",
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle theme",
     "home": "Home",
     "gallery": "Gallery",
     "reviews": "Reviews",
@@ -195,6 +198,10 @@
     ]
   },
   "gallery": {
+    "previousPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "closePhoto": "Close photo",
+    "photoAlt": {"1": "King’s Garden panorama", "2": "Rosenborg Castle and the moat", "3": "Linden avenue", "4": "Rose garden", "5": "Swans in the moat", "6": "Spring cherry blossoms", "7": "Garden in summer", "8": "Autumn foliage", "9": "Rosenborg Castle", "10": "Garden path", "11": "Sunny afternoon", "12": "Night lighting", "13": "Relaxing on the lawn", "14": "Winter snow"},
     "title": "Photo Gallery",
     "subtitle": "The King's Garden Through the Seasons",
     "captions": [
@@ -256,7 +263,7 @@
     "officialLinks": {
       "council": "Visit Denmark",
       "tourism": "Visit Copenhagen",
-      "england": "Copenhagen Card"
+      "cityPass": "Copenhagen Card"
     },
     "disclaimer": "This website is an independent third-party tourist information project. We are not affiliated with the local government or any other official institutions."
   },
