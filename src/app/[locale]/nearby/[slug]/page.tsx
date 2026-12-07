@@ -43,6 +43,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+const davidGuideTitle = {
+  en: 'Three ways to look at art from the Islamic world',
+  da: 'Tre måder at se på kunst fra islams verden',
+  zh: '用三条线索看伊斯兰世界艺术',
+  de: 'Drei Zugänge zur Kunst aus der islamischen Welt',
+};
+
 const royalCollection = {
   en: 'The Royal Danish Collection',
   zh: '丹麦王室收藏机构',
@@ -142,6 +149,7 @@ export default async function AttractionPage({ params }: Props) {
         <article className="mx-auto max-w-4xl space-y-9 px-6 py-10 leading-relaxed sm:space-y-11">
           <GuideSection title={guide.discover}>
             <p>{planning}</p>
+            {place.slug === 'david-collection' && <a className="underline" href={localizedPath(locale, '/nearby/david-collection/islamic-art')} style={{ color: 'var(--accent)' }}>{davidGuideTitle[locale]} →</a>}
           </GuideSection>
           <GuideSection title={guide.advice}>
             <p>{tip}</p>

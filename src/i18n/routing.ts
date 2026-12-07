@@ -15,6 +15,7 @@ export const routing = defineRouting({
     '/things-to-do': '/things-to-do',
     '/nearby': '/nearby',
     '/nearby/[slug]': '/nearby/[slug]',
+    '/nearby/david-collection/islamic-art': '/nearby/david-collection/islamic-art',
   },
 });
 
