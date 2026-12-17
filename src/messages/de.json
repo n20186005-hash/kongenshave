@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Der Königsgarten (Kongens Have) Kopenhagen – Kostenloser königlicher Garten, Öffnungszeiten & Besucherführer",
-    "description": "Planen Sie Ihren Besuch im Königsgarten (Kongens Have) in Kopenhagen – Dänemarks ältester königlicher Garten. Kostenloser Eintritt, Öffnungszeiten, Anfahrt, Tipps zur Rosenborg Burg, Picknickplätze & Fotos."
+    "title": "Kongens Have in Kopenhagen | Eingänge und Öffnungszeiten",
+    "description": "So kommen Sie von Nørreport in den Königsgarten von Kopenhagen. Der Park ist kostenlos. Für Schloss Rosenborg gelten eigene Öffnungszeiten und Zeitfenster."
   },
   "header": {
     "siteName": "Königsgarten",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "title": "Der Königsgarten",
-    "subtitle": "Kopenhavns ältester königlicher Garten & Hans-Christian-Andersens Märchenwelt",
+    "subtitle": "Kongens Have in Kopenhagen · Freier Eintritt in den Garten",
     "rating": "4,6(13.430)",
     "reviewCount": "13.430 Bewertungen",
     "hours": "Saisonale Öffnungszeiten",
@@ -25,23 +25,21 @@
   },
   "intro": {
     "title": "Entdecken Sie den Königsgarten",
-    "description": "Ganz ehrlich: Wenn Sie das erste Mal in den Königsgarten kommen, fühlen Sie sich vielleicht, als wären Sie in ein Märchen von Hans Christian Andersen getreten. Ich kam an einem Maitag an, die Luft erfüllt vom Duft frisch gemähten Grases und zartem Rosenparfüm. Sonnenlicht fiel durch die Lindenäste und warf flackernde Schatten auf den Boden, und die kubischen Hecken standen wie grüne Bausteine ordentlich an der Allee.\n\nGehen Sie die Lindenallee hinunter, sehen Sie aus der Ferne die kupfergrüne Spitze der Rosenborg Burg in der Sonne glänzen. Das Wassergrabenwasser ist kristallklar, mehrere weiße Schwäne schwimmen gemächlich und tauchen ab und zu den Kopf ins Gefieder. Die Rasenflächen sind bereits belebt: Menschen breiten karierte Decken für ein Picknick aus, andere liegen in der Sonne, und ein paar Kinder jagen Schmetterlinge, ihr Lachen so klar wie Windspiele.\n\nWas den Königsgarten am meisten berührt, ist seine unprätentiöse Wärme. Es gibt keine strengen Wachen, keine teuren Tickets. Sie können einfach auf einer Bank sitzen, den Wolken nachsehen und dem Wind lauschen, der durch die Blätter rauscht.",
+    "description": "Kongens Have ist der Kopenhagener Königsgarten, auf englischen Karten auch King’s Garden genannt. Für einen Spaziergang unter Linden folgen Sie ab Nørreport der Gothersgade. Haben Sie bereits ein Zeitfenster für die Kronjuwelen gebucht, gehen Sie über die Øster Voldgade direkt zum Schloss.",
     "visitGuide": {
-      "title": "Besuchstipps",
+      "title": "Im Königsgarten",
       "items": [
-        "Besuchen Sie vor 9 Uhr morgens oder nach 16 Uhr, um Reisegruppen zu meiden",
-        "Der Königsgarten ist kostenlos; für die Rosenborg Burg ist ein Eintritt erforderlich",
-        "Rosen blühen im Sommer; Juni bis August ist die beste Zeit zum Anschauen",
-        "Bringen Sie eigene Speisen für ein entspanntes Picknick auf dem Rasen mit"
+        "Brauche ich für den Blick aufs Schloss eine Karte? Die Alleen und der Blick vom Wassergraben auf Rosenborg sind kostenlos.",
+        "Welcher Eingang liegt auf dem Weg von Nyhavn? Gehen Sie über den Kongens Nytorv und die Gothersgade bis zur Ecke Kronprinsessegade.",
+        "Ist der Park um 18 Uhr noch offen? Von November bis Februar schließen die Tore um 17 Uhr, von Mai bis August erst um 22 Uhr."
       ]
     },
     "alsoKnownAs": {
-      "title": "Highlights",
+      "title": "Im Schloss Rosenborg",
       "items": [
-        "Dänemarks ältester königlicher Garten mit 400 Jahren Geschichte",
-        "Rosenborg Burg & Königs Schatzkammer",
-        "Meisterwerk der nordischen Renaissance-Landschaft",
-        "Hans-Christian-Andersens Märcheninspiration"
+        "Wo zeige ich meine Karte vor? Gehen Sie zur Øster Voldgade 4A und folgen Sie den Schildern zum Schlosseingang.",
+        "Öffnet das Schloss mit dem Park? Das Museum hat eigene Öffnungszeiten. Prüfen Sie vorab Ihren Besuchstag im Kalender.",
+        "Was bedeutet der Zehnminutentakt? Er regelt den Einlass. Die Uhrzeit auf der Karte gibt den Beginn an, die Besichtigung darf länger als zehn Minuten dauern."
       ]
     }
   },
@@ -51,7 +49,7 @@
       {
         "id": "history",
         "title": "400 Jahre königliche Geschichte",
-        "content": "Dieser heute voller Lachen erfüllte Garten hat über 400 Jahre königliche Geschichte. 1606 ließ der ehrgeizige dänische König Christian IV. ihn anlegen. Ursprünglich war er nur ein königliches Jagdgebiet und Gemüsegarten, der den Palast mit frischen Produkten versorgte. 1634 wurde mitten im Garten die Rosenborg Burg errichtet, wodurch er zur königlichen Sommerresidenz wurde, die nur Adligen und der Königsfamilie zugänglich war.\n\nEnde des 18. Jahrhunderts, mit der Verbreitung demokratischer Ideen, öffnete sich der Königsgarten für die Öffentlichkeit und wurde Kopenhavns erster öffentlicher Park. Im 19. Jahrhundert wurde der Garten umfassend renoviert, wobei Rosengarten, Skulpturen und Alleen hinzukamen, die das heutige Bild prägen."
+        "content": "Christian IV. ließ den Garten Anfang des 17. Jahrhunderts anlegen. Neben dem Lustgarten gab es hier Obst und Gemüse für den Hof im Kopenhagener Schloss. Seit den 1770er-Jahren ist der Garten öffentlich zugänglich."
       },
       {
         "id": "architecture",
@@ -65,8 +63,8 @@
       },
       {
         "id": "rosenborg",
-        "title": "Rosenborg Burg",
-        "content": "Die Rosenborg Burg ist das auffälligste Gebäude im Zentrum des Gartens, 1634 als Sommerpalast von König Christian IV. von Dänemark erbaut. Heute beherbergt die Burg die dänischen Kronjuwelen, den berühmten Bernsteinraum und Porträts verstorbener Monarchen.\n\nDie Rosenborg Burg ist geöffnet 10:00–17:00 (montags geschlossen, im Juni–Aug montags geöffnet). Eintritt: 140 DKK Erwachsene, 70 DKK Studenten, unter 17 kostenlos. Wir empfehlen 1–2 Std. für Ihren Besuch."
+        "title": "Schloss Rosenborg",
+        "content": "Die Türme von Rosenborg sehen Sie schon vom Garten aus. Für die Kronjuwelen in der Schatzkammer benötigen Sie eine Eintrittskarte für das Schloss. Der Einlass erfolgt alle zehn Minuten. In der Hauptsaison können die Zeitfenster ausverkauft sein."
       }
     ]
   },
@@ -82,8 +80,8 @@
     "cityValue": "Kopenhagen",
     "googleRating": "Google-Bewertung",
     "phone": "Telefon",
-    "address": "Adresse",
-    "addressValue": "Øster Voldgade 4A, 1307 København, Dänemark"
+    "address": "Parkeingang",
+    "addressValue": "Gothersgade × Kronprinsessegade, København"
   },
   "hours": {
     "title": "Öffnungszeiten",
@@ -93,8 +91,8 @@
     "winterTime": "07:00–17:00",
     "shoulder": "März, April, September und Oktober",
     "shoulderTime": "März/Okt. 07:00–19:00* · Apr./Sept. 07:00–21:00",
-    "rosenborg": "Rosenborg Burg",
-    "rosenborgTime": "10:00–17:00 (montags geschlossen, im Juni–Aug geöffnet)",
+    "rosenborg": "Schloss Rosenborg",
+    "rosenborgTime": "Eigener Museumskalender mit Öffnungszeiten und Einlasszeiten für Ihren Besuchstag.",
     "tip": "*Im März und Oktober ändern sich die Öffnungszeiten mit der Zeitumstellung. Prüfen Sie vor Ihrem Besuch die offiziellen Öffnungszeiten.",
     "source": "Offizielle Öffnungszeiten des Gartens"
   },
@@ -102,50 +100,53 @@
     "title": "Eintrittspreise",
     "garden": "Der Königsgarten",
     "gardenPrice": "Kostenloser Eintritt, kein Ticket nötig",
-    "rosenborg": "Rosenborg Burg (inkl. Königs Schatzkammer)",
+    "rosenborg": "Schloss Rosenborg mit Schatzkammer",
     "adults": "Erwachsene",
-    "adultsPrice": "140 DKK",
+    "adultsPrice": "140 DKK online / 150 DKK vor Ort",
     "students": "Studenten",
-    "studentsPrice": "70 DKK",
-    "under17": "Unter 17",
+    "studentsPrice": "100 DKK",
+    "under17": "Unter 18 Jahren",
     "under17Price": "Kostenlos",
     "card": "Copenhagen Card",
-    "cardPrice": "~399 DKK/24 Std., beinhaltet freien Eintritt zur Rosenborg Burg und öffentliche Verkehrsmittel"
+    "cardPrice": "Zeigen Sie den QR-Code der App an der Kasse vor, um eine Eintrittskarte zu erhalten. Mit der Copenhagen Card lässt sich online kein Zeitfenster reservieren.",
+    "official": "Offizielle Öffnungszeiten und Eintrittskarten für Rosenborg"
   },
   "transport": {
     "title": "Anfahrt",
     "metro": "Metro (sehr empfohlen)",
-    "metroDesc": "Nehmen Sie von Terminal 3 (T3) des Flughafens die Metro Linie M2 direkt zum Nørreport Bahnhof (ca. 15 Min). Ausgang 5, dann 5 Min zum Haupteingang. Ticket: 36 DKK (3-Zonen-Ticket), rund um die Uhr.",
+    "metroDesc": "Die Linien M1 und M2 halten in Nørreport. Folgen Sie für den Park den Schildern zur Gothersgade.",
     "train": "Zug",
-    "trainDesc": "Nehmen Sie den DSB-Regionalzug vom unterirdischen Bahnhof am T3 direkt zum Kopenhagener Hauptbahnhof in 13 Min. 10 Min zu Fuß oder Umstieg auf Bus 1A/2A. Ticket: 36 DKK.",
+    "trainDesc": "Prüfen Sie vor dem Umsteigen am Hauptbahnhof, ob Ihr Regionalzug auch in Nørreport hält.",
     "bus": "Bus 5C",
-    "busDesc": "Nehmen Sie den Bus 5C von der Haltestelle vor T3 direkt zum Nørreport Bahnhof in ca. 35 Min, dann 5 Min zu Fuß. Ticket: 36 DKK.",
+    "busDesc": "Prüfen Sie, ob Ihr Bus 5C an der Station Nørreport hält. Von dort geht es zu Fuß über die Gothersgade weiter.",
     "taxi": "Taxi",
-    "taxiDesc": "Fahrzeit: ca. 20–25 Min. Kosten: 250–300 DKK tagsüber, 300–350 DKK nachts/am Wochenende. Kreditkarten akzeptiert.",
+    "taxiDesc": "Nennen Sie für den Garten die Ecke Gothersgade und Kronprinsessegade, für das Museum die Øster Voldgade 4A.",
     "rideshare": "Fahrgemeinschaft",
-    "rideshareDesc": "Nutzen Sie Uber oder Bolt zum Buchen einer Fahrt. Preise etwa 20 % niedriger als Taxis, ca. 200–280 DKK.",
+    "rideshareDesc": "Wählen Sie als Ziel ein Gartentor und prüfen Sie, ob die Markierung an der Straße liegt.",
     "fromAirport": "Vom Kopenhagener Flughafen",
-    "fromAirportDesc": "Nehmen Sie die Metro Linie M2 direkt zum Nørreport Bahnhof (ca. 15 Min) oder den Regionalzug bzw. Bus 5C. Die Metro ist die schnellste Option.",
+    "fromAirportDesc": "Nehmen Sie ab Flughafen die Metro M2 bis Nørreport. Folgen Sie dort der Gothersgade in Richtung Innenstadt.",
     "fromStation": "Vom Kopenhagener Hauptbahnhof",
-    "fromStationDesc": "Nehmen Sie die Metro Linie 2 oder 6 zum Nørreport Bahnhof, 5 Min vom Ausgang zu Fuß.",
+    "fromStationDesc": "Nehmen Sie ab København H eine S-Bahn mit Halt in Nørreport. Prüfen Sie die Anzeige am Bahnsteig.",
     "fromNyhavn": "Von Nyhavn",
-    "fromNyhavnDesc": "15 Min Fußweg nach Norden entlang der Gothersgade, vorbei an bunten historischen Häusern.",
+    "fromNyhavnDesc": "Überqueren Sie den Kongens Nytorv und folgen Sie der Gothersgade bis zum Tor an der Ecke Kronprinsessegade.",
     "cycling": "Fahrrad",
-    "cyclingDesc": "Kopenhagen ist fahrradfreundlich, mehrere Fahrradparkplätze nahe dem Garten, ca. 30 DKK/Std. für eine einfache Fahrt."
+    "cyclingDesc": "Stellen Sie Ihr Fahrrad vor dem Tor ab und erkunden Sie die Alleen zu Fuß."
   },
   "route": {
     "title": "Empfohlene Route",
-    "overview": "Empfohlen ab etwa 9 Uhr. Starten Sie am Haupteingang, gehen Sie die Lindenallee zur Rosenborg Burg hinunter, besuchen Sie den Rosengarten, dann entlang des Wassergrabens, um Schwäne zu füttern, und machen Sie schließlich ein Picknick auf dem Rasen. Die gesamte Tour dauert etwa 2–3 Std., plus 1–2 Std. für die Rosenborg Burg.",
+    "overview": "Für eine kurze Runde gehen Sie durch die Allee bis zum Wassergraben und dann zurück zur Gothersgade. Mit einem gebuchten Zeitfenster empfiehlt es sich, zuerst das Schloss zu besuchen.",
     "steps": [
-      "Verlassen Sie den Nørreport Bahnhof durch Ausgang 5, überqueren Sie die Straße und betreten Sie den Haupteingang des Königsgartens. Zuerst sehen Sie die ordentlich gestutzte Lindenallee",
-      "Gehen Sie die Lindenallee hinunter, und in der Mitte der Allee sehen Sie die Bronzestatue von Christian IV., dem Erbauer des Königsgartens",
-      "Gehen Sie weiter zum Platz vor der Rosenborg Burg, dem besten Spot für eine Gesamtaufnahme der Burg",
-      "Betreten Sie den Rosengarten von der linken Seite des Platzes, bewundern Sie über 100 verschiedene Rosenarten. Juni–August ist die beste Zeit",
-      "Gehen Sie zum hinteren Teil der Rosenborg Burg und schlendern Sie entlang des Wassergrabens, wo Sie Schwäne und Enten sehen können. Bringen Sie etwas Brotkrümel zum Füttern mit",
-      "Gehen Sie zum Kinderspielplatz in der nordöstlichen Ecke des Gartens, mit vintage Holzspielgeräten, perfekt für Familien mit Kindern",
-      "Suchen Sie sich einen sonnigen Rasen, breiten Sie eine Decke aus und genießen Sie ein entspanntes Picknick",
-      "Verlassen Sie schließlich den Garten durch das Westtor und gehen Sie 5 Min zum Runden Turm, um Ihre Kopenhagen-Tour fortzusetzen"
-    ]
+      "Gehen Sie ab Nørreport auf der Gothersgade in Richtung Kongens Nytorv, von den Seen weg.",
+      "Folgen Sie dem Parkzaun auf der linken Seite bis zur Kronprinsessegade.",
+      "Gehen Sie durch das Ecktor und folgen Sie der Allee in den Garten.",
+      "Halten Sie zwischen den Bäumen nach den grünen Turmspitzen Ausschau und folgen Sie den Wegen zum Schloss.",
+      "Auf der Gartenseite des Wassergrabens haben Sie einen schönen Blick auf Rosenborg. Hier können Sie ohne Museumsbesuch umkehren.",
+      "Für eine längere Runde gehen Sie an den Blumenbeeten vorbei und halten nach der Statue von Hans Christian Andersen Ausschau.",
+      "Gehen Sie in Richtung Kronprinsessegade und legen Sie auf dem Rasen eine Pause ein.",
+      "Verlassen Sie den Park gegenüber der Dronningens Tværgade oder gehen Sie über das Tor an der Gothersgade zurück nach Nørreport."
+    ],
+    "picnic": "Picknickplätze im Königsgarten",
+    "guide": "Besuch im Schloss Rosenborg"
   },
   "photoSpots": {
     "title": "Foto-Spots",
@@ -201,7 +202,22 @@
     "previousPhoto": "Vorheriges Foto",
     "nextPhoto": "Nächstes Foto",
     "closePhoto": "Foto schließen",
-    "photoAlt": {"1": "Panorama des Königsgartens", "2": "Schloss Rosenborg und Burggraben", "3": "Lindenallee", "4": "Rosengarten", "5": "Schwäne im Burggraben", "6": "Kirschblüte im Frühling", "7": "Garten im Sommer", "8": "Herbstlaub", "9": "Schloss Rosenborg", "10": "Gartenweg", "11": "Sonniger Nachmittag", "12": "Beleuchtung bei Nacht", "13": "Ausruhen auf der Wiese", "14": "Schnee im Winter"},
+    "photoAlt": {
+      "1": "Panorama des Königsgartens",
+      "2": "Schloss Rosenborg und Burggraben",
+      "3": "Lindenallee",
+      "4": "Rosengarten",
+      "5": "Schwäne im Burggraben",
+      "6": "Kirschblüte im Frühling",
+      "7": "Garten im Sommer",
+      "8": "Herbstlaub",
+      "9": "Schloss Rosenborg",
+      "10": "Gartenweg",
+      "11": "Sonniger Nachmittag",
+      "12": "Beleuchtung bei Nacht",
+      "13": "Ausruhen auf der Wiese",
+      "14": "Schnee im Winter"
+    },
     "title": "Fotogalerie",
     "subtitle": "Der Königsgarten im Jahresverlauf",
     "captions": [
@@ -249,7 +265,7 @@
   },
   "mapSection": {
     "title": "Anfahrt",
-    "subtitle": "Øster Voldgade 4A, 1307 København, Dänemark",
+    "subtitle": "Gothersgade × Kronprinsessegade, København",
     "openMaps": "Auf Google Maps ansehen"
   },
   "footer": {

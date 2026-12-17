@@ -1,8 +1,10 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 export default function RouteSection() {
+  const locale = useLocale();
+  const prefix = locale === 'en' ? '' : '/' + locale;
   const t = useTranslations('route');
 
   return (
@@ -17,7 +19,10 @@ export default function RouteSection() {
         <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
 
         <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}>
-          {t('overview')}
+          {t('overview')}{' '}
+          <a className="underline" href={prefix + '/nearby/rosenborg-castle'}>{t('guide')}</a>
+          {' · '}
+          <a className="underline" href={prefix + '/picnic-spots'}>{t('picnic')}</a>
         </p>
 
         <div className="relative">

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Kongens Have København – Gratis kongelig have, åbningstider & besøgsguide",
-    "description": "Planlæg dit besøg i Kongens Have i København – Danmarks ældste kongelige have. Gratis adgang, åbningstider, transport, tips til Rosenborg Slot, picnicpladser & fotos."
+    "title": "Kongens Have i København | Indgange og åbningstider",
+    "description": "Find vej fra Nørreport til Kongens Have via Gothersgade. Se havens åbningstider, og find den rette indgang, hvis du har billet til Rosenborg Slot."
   },
   "header": {
     "siteName": "Kongens Have",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "title": "Kongens Have",
-    "subtitle": "Københavns ældste kongelige have & H.C. Andersens eventyrverden",
+    "subtitle": "Midt i København · Gratis adgang til haven året rundt",
     "rating": "4,6(13.430)",
     "reviewCount": "13.430 anmeldelser",
     "hours": "Åbningstider efter sæson",
@@ -25,23 +25,21 @@
   },
   "intro": {
     "title": "Opdag Kongens Have",
-    "description": "Ærligt talt: Første gang du træder ind i Kongens Have, føler du måske, at du er trådt ind i et H.C. Andersen-eventyr. Jeg ankom en majmorgen, luften fyldt med duften af friskklippet græs og mild rosenduft. Sollys filtrede sig gennem lindegrenene og kastede flagrende skygger på jorden, og de kubiske hækker stod som grønne byggeklodser pænt langs alléen.\n\nGår du ned ad lindealléen, kan du se Rosenborg Slots kobbergrønne spir glimte i solen langt væk. Graven er krystalklar, flere hvide svaner svømmer stille og dykker indimellem hovedet i fjerene. Plænerne er allerede i gang: Folk breder ternede tæpper ud til picnic, andre ligger i solen, og nogle få børn jagter sommerfugle, deres latter så klar som vindspil.\n\nDet der rører mig mest ved Kongens Have er dens uanstrengte varme. Der er ingen strenge vagter, ingen dyre billetter. Du kan blot sidde på en bænk, se skyerne drive forbi og lytte til vinden ruske i bladene.",
+    "description": "Kongens Have i København hedder King’s Garden på engelske kort. Fra Nørreport kan du vælge mellem to veje. Følg Gothersgade, hvis du vil spadsere under lindetræerne. Har du bestilt tid til at se kronjuvelerne, så gå direkte til slottet ad Øster Voldgade.",
     "visitGuide": {
-      "title": "Besøgstips",
+      "title": "En tur i haven",
       "items": [
-        "Besøg før kl. 9 om morgenen eller efter kl. 16 for at undgå rundvisninger",
-        "Kongens Have er gratis; Rosenborg Slot kræver entré",
-        "Roserne blomstrer om sommeren; juni–august er den bedste periode",
-        "Tag din egen mad med til en afslappet picnic på plænen"
+        "Skal jeg købe billet for at se slottet udefra? Du kan frit gå ad alléerne og fotografere Rosenborg fra haven.",
+        "Hvilken indgang ligger på vejen fra Nyhavn? Gå via Kongens Nytorv ad Gothersgade til hjørnet af Kronprinsessegade.",
+        "Kan jeg gå en tur kl. 18? Fra november til februar lukker haven kl. 17. Fra maj til august er der åbent til kl. 22."
       ]
     },
     "alsoKnownAs": {
-      "title": "Højdepunkter",
+      "title": "Et besøg på Rosenborg",
       "items": [
-        "Danmarks ældste kongelige have med 400 års historie",
-        "Rosenborg Slot & Kongens Skatkammer",
-        "Nordisk renæssance-landskabsmesterværk",
-        "H.C. Andersens eventyrinspiration"
+        "Hvor viser jeg min billet? Gå til Øster Voldgade 4A, og følg skiltene til slotsindgangen.",
+        "Har slottet åbent samtidig med haven? Slottet har egne åbningstider. Slå datoen op inden besøget.",
+        "Hvorfor er der ti minutter mellem tiderne? Gæsterne lukkes ind i hold. Tidspunktet på billetten angiver, hvornår du kan gå ind, og du har mere end ti minutter til besøget."
       ]
     }
   },
@@ -51,7 +49,7 @@
       {
         "id": "history",
         "title": "400 år kongelig historie",
-        "content": "Denne have fyldt med latter i dag har over 400 års kongelig historie. I 1606 beordrede den ambitiøse danske konge Christian 4. den anlagt. Oprindeligt var det kun et kongeligt jagtområde og køkkenhave, der forsynede slottet med friske varer. I 1634 blev Rosenborg Slot bygget midt i haven, hvilket gjorde den til sommerresidens, kun tilgængelig for adelen og kongefamilien.\n\nSidst i 1700-tallet, med udbredelsen af demokratiske idéer, åbnede Kongens Have for offentligheden og blev Københavns første offentlige park. I 1800-tallet gennemgik haven store renoveringer, hvor der kom rosarium, skulpturer og alléer, hvilket dannede det layout, vi ser i dag."
+        "content": "Christian 4. anlagde haven i begyndelsen af 1600-tallet. Her kunne kongen nyde sin fritid, mens gartnerne dyrkede frugt og grønt til hoffet på Københavns Slot. Siden 1770’erne har haven været åben for offentligheden."
       },
       {
         "id": "architecture",
@@ -66,7 +64,7 @@
       {
         "id": "rosenborg",
         "title": "Rosenborg Slot",
-        "content": "Rosenborg Slot er den mest iøjnefaldende bygning midt i haven, bygget i 1634 som sommerpalads for den danske konge Christian 4. I dag huser slottet de danske kronjuveler, det berømte ravkammer og portrætter af afdøde monarker.\n\nRosenborg Slot er åbent 10:00–17:00 (lukket mandag, åbent mandag juni–aug). Entré: 140 DKK voksne, 70 DKK studerende, gratis under 17. Vi anbefaler 1–2 timer til dit besøg."
+        "content": "Fra haven kan du se Rosenborgs spir. Vil du se kronjuvelerne i Skatkammeret, skal du have en billet til slottet. Der er indgangstider hvert tiende minut. Bestil i god tid i højsæsonen, hvor tiderne kan blive udsolgt."
       }
     ]
   },
@@ -82,8 +80,8 @@
     "cityValue": "København",
     "googleRating": "Google-vurdering",
     "phone": "Telefon",
-    "address": "Adresse",
-    "addressValue": "Øster Voldgade 4A, 1307 København, Danmark"
+    "address": "Indgang til haven",
+    "addressValue": "Gothersgade × Kronprinsessegade, København"
   },
   "hours": {
     "title": "Åbningstider",
@@ -94,7 +92,7 @@
     "shoulder": "Marts, april, september og oktober",
     "shoulderTime": "Mar/okt kl. 07.00–19.00* · apr/sep kl. 07.00–21.00",
     "rosenborg": "Rosenborg Slot",
-    "rosenborgTime": "10:00–17:00 (lukket mandag, åbent mandag juni–aug)",
+    "rosenborgTime": "Se slottets egen kalender for åbningstider og ledige tider på dagen.",
     "tip": "*Tiderne i marts og oktober ændres ved skift til sommer- og vintertid. Tjek de officielle åbningstider før dit besøg.",
     "source": "Havens officielle åbningstider"
   },
@@ -104,48 +102,51 @@
     "gardenPrice": "Gratis adgang, ingen billet nødvendig",
     "rosenborg": "Rosenborg Slot (inkl. Kongens Skatkammer)",
     "adults": "Voksne",
-    "adultsPrice": "140 DKK",
+    "adultsPrice": "140 kr. online / 150 kr. ved indgangen",
     "students": "Studerende",
-    "studentsPrice": "70 DKK",
-    "under17": "Under 17",
+    "studentsPrice": "100 DKK",
+    "under17": "Under 18 år",
     "under17Price": "Gratis",
     "card": "Copenhagen Card",
-    "cardPrice": "~399 DKK/24 timer, inkluderer gratis adgang til Rosenborg Slot og offentlig transport"
+    "cardPrice": "Vis QR-koden i appen i billetsalget for at få en billet. Med Copenhagen Card kan du ikke bestille en indgangstid online.",
+    "official": "Rosenborgs officielle åbningstider og billetter"
   },
   "transport": {
     "title": "Sådan kommer du hertil",
     "metro": "Metro (stærkt anbefalet)",
-    "metroDesc": "Tag metro linje M2 fra Terminal 3 (T3) i lufthavnen direkte til Nørreport Station (ca. 15 min). Udgang 5 og 5 min til hovedindgangen. Billet: 36 DKK (3-zoners billet), døgnet rundt.",
+    "metroDesc": "Både M1 og M2 standser på Nørreport. Følg skiltene mod Gothersgade for at komme til haven.",
     "train": "Tog",
-    "trainDesc": "Tag DSB-regionaltoget fra undergrundsstationen ved T3 direkte til Københavns Hovedbanegård på 13 min. 10 min til fods eller skift til bus 1A/2A. Billet: 36 DKK.",
+    "trainDesc": "Kommer du med regionaltog, så se efter Nørreport på stoplisten, inden du skifter på København H.",
     "bus": "Bus 5C",
-    "busDesc": "Tag bus 5C fra stoppestedet uden for T3 direkte til Nørreport Station på ca. 35 min, derefter 5 min til fods. Billet: 36 DKK.",
+    "busDesc": "Tjek, at din 5C standser ved Nørreport, og fortsæt til fods ad Gothersgade.",
     "taxi": "Taxa",
-    "taxiDesc": "Køretid: ca. 20–25 min. Pris: 250–300 DKK i dagtimerne, 300–350 DKK om natten/weekend. Kreditkort accepteres.",
+    "taxiDesc": "Bed chaufføren om at sætte dig af ved hjørnet af Gothersgade og Kronprinsessegade eller ved Øster Voldgade 4A, hvis du skal på slottet.",
     "rideshare": "Delebil",
-    "rideshareDesc": "Brug Uber eller Bolt til at bestille en tur. Priser ca. 20 % lavere end taxa, ca. 200–280 DKK.",
+    "rideshareDesc": "Vælg et sted ved en af lågerne som destination, så nålen ikke står midt i haven.",
     "fromAirport": "Fra Københavns Lufthavn",
-    "fromAirportDesc": "Tag metro linje M2 direkte til Nørreport Station (ca. 15 min), eller tag regionaltoget eller bus 5C. Metroen er den hurtigste mulighed.",
+    "fromAirportDesc": "Tag metro M2 fra lufthavnen til Nørreport. Find Gothersgade i retning mod Indre By.",
     "fromStation": "Fra Københavns Hovedbanegård",
-    "fromStationDesc": "Tag metro linje 2 eller 6 til Nørreport Station, 5 min til fods fra udgangen.",
+    "fromStationDesc": "Tag et S-tog fra København H, der standser på Nørreport. Tjek afgangen på perronen.",
     "fromNyhavn": "Fra Nyhavn",
-    "fromNyhavnDesc": "15 min gang mod nord langs Gothersgade, forbi farverige historiske huse.",
+    "fromNyhavnDesc": "Kryds Kongens Nytorv, og følg Gothersgade til indgangen ved Kronprinsessegade.",
     "cycling": "Cykling",
-    "cyclingDesc": "København er cykelvenlig, flere cykelparkeringspladser nær haven, ca. 30 DKK/time for en enkelt tur."
+    "cyclingDesc": "Stil cyklen uden for lågen, og fortsæt til fods ad alléerne."
   },
   "route": {
     "title": "Anbefalet rute",
-    "overview": "Anbefales at besøge ca. kl. 9. Start ved hovedindgangen, gå ned ad lindealléen til Rosenborg Slot, besøg rosariet, derefter langs graven for at fodre svaner, og til sidst en picnic på plænen. Hele turen tager ca. 2–3 timer, plus 1–2 timer hvis du besøger Rosenborg Slot.",
+    "overview": "På den korte tur følger du alléen til udsigten over voldgraven og går tilbage til Gothersgade. Har du billet til slottet, kan du gemme gåturen til bagefter.",
     "steps": [
-      "Forlad Nørreport Station gennem udgang 5, kryds gaden og træd ind i Kongens Haves hovedindgang. Det første du ser er den pænt klippede lindeallé",
-      "Gå ned ad lindealléen, og midt i alléen ser du Christian 4.s bronzestatue, skaberen af Kongens Have",
-      "Fortsæt frem til pladsen foran Rosenborg Slot, som er det bedste sted at tage hele slottet på foto",
-      "Gå ind i rosariet fra pladsens venstre side, beundr over 100 forskellige rosenarter. Juni–august er den bedste periode",
-      "Gå rundt bag Rosenborg Slot og slentrer langs graven, hvor du kan se svaner og ænder. Husk at tage brødkrummer med til at fodre dem",
-      "Gå til legepladsen i havens nordøstlige hjørne, med vintage trælegeudstyr, perfekt til familier med børn",
-      "Find en solrig plæne, bred et tæppe ud og nyd en afslappet picnic",
-      "Forlad til sidst haven gennem vestporten, og gå 5 min til Rundetårn for at fortsætte din København-tur"
-    ]
+      "Gå fra Nørreport ad Gothersgade mod Kongens Nytorv, væk fra Søerne.",
+      "Følg gitteret på venstre hånd frem til Kronprinsessegade.",
+      "Gå ind på hjørnet, og følg alléen ind i haven.",
+      "Kig efter Rosenborgs grønne spir mellem træerne, og følg stierne mod slottet.",
+      "Stop på havesiden af voldgraven for at tage et billede. Her kan du vende om uden at gå ind på museet.",
+      "Vil du gå længere, så følg stierne forbi blomsterbedene, og kig efter statuen af H.C. Andersen.",
+      "Gå tilbage mod Kronprinsessegade, og hold en pause på plænen.",
+      "Gå ud ved Dronningens Tværgade, eller gå tilbage til lågen ved Gothersgade og videre til Nørreport."
+    ],
+    "picnic": "Gode steder til en picnic",
+    "guide": "Besøg Rosenborg Slot"
   },
   "photoSpots": {
     "title": "Fotopladser",
@@ -201,7 +202,22 @@
     "previousPhoto": "Forrige foto",
     "nextPhoto": "Næste foto",
     "closePhoto": "Luk foto",
-    "photoAlt": {"1": "Panorama over Kongens Have", "2": "Rosenborg Slot og voldgraven", "3": "Lindealléen", "4": "Rosenhaven", "5": "Svaner i voldgraven", "6": "Kirsebærblomster om foråret", "7": "Haven om sommeren", "8": "Efterårsløv", "9": "Rosenborg Slot", "10": "Havesti", "11": "Solrig eftermiddag", "12": "Aftenbelysning", "13": "Afslapning på græsplænen", "14": "Vinter med sne"},
+    "photoAlt": {
+      "1": "Panorama over Kongens Have",
+      "2": "Rosenborg Slot og voldgraven",
+      "3": "Lindealléen",
+      "4": "Rosenhaven",
+      "5": "Svaner i voldgraven",
+      "6": "Kirsebærblomster om foråret",
+      "7": "Haven om sommeren",
+      "8": "Efterårsløv",
+      "9": "Rosenborg Slot",
+      "10": "Havesti",
+      "11": "Solrig eftermiddag",
+      "12": "Aftenbelysning",
+      "13": "Afslapning på græsplænen",
+      "14": "Vinter med sne"
+    },
     "title": "Fotogalleri",
     "subtitle": "Kongens Have gennem årstiderne",
     "captions": [
@@ -249,7 +265,7 @@
   },
   "mapSection": {
     "title": "Sådan kommer du hertil",
-    "subtitle": "Øster Voldgade 4A, 1307 København, Danmark",
+    "subtitle": "Gothersgade × Kronprinsessegade, København",
     "openMaps": "Se på Google Maps"
   },
   "footer": {

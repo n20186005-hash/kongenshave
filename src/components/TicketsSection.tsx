@@ -1,8 +1,9 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 
 export default function TicketsSection() {
+  const locale = useLocale();
   const t = useTranslations('tickets');
 
   return (
@@ -53,6 +54,11 @@ export default function TicketsSection() {
               <PriceRow label={t('students')} value={t('studentsPrice')} />
               <PriceRow label={t('under17')} value={t('under17Price')} isFree />
             </div>
+            <a className="mt-4 inline-block underline" href={locale === 'da'
+              ? 'https://denkongeligesamling.dk/rosenborg-slot/planlaeg-dit-besoeg/'
+              : 'https://denkongeligesamling.dk/en/rosenborg-castle/plan-your-visit/'}>
+              {t('official')}
+            </a>
           </div>
         </div>
 

@@ -4,7 +4,7 @@ import { routing } from '@/i18n/routing';
 import { copy } from '@/nearby/labels';
 import { places } from '@/nearby/places';
 import NearbyPlaces from '@/components/NearbyPlaces';
-import { setRequestLocale } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
@@ -37,13 +37,13 @@ export default async function HomePage({
     da: `${baseUrl}/da`,
   };
   const url = localeUrls[locale] ?? localeUrls.en;
+  const meta = await getTranslations({ locale, namespace: 'meta' });
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'TouristAttraction',
     name: "The King's Garden (Kongens Have)",
     alternateName: ['Kongens Have', 'King’s Garden', 'Kongens Have Copenhagen', '国王花园'],
-    description:
-      "Denmark's oldest royal garden in central Copenhagen, beside Rosenborg Castle. Free admission, open daily year-round.",
+    description: meta('description'),
     url,
     image: [
       `${baseUrl}/gallery/images%20(1).jpg`,
@@ -54,15 +54,14 @@ export default async function HomePage({
     publicAccess: true,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Øster Voldgade 4A',
+      streetAddress: 'Gothersgade × Kronprinsessegade',
       addressLocality: 'København',
-      postalCode: '1307',
       addressCountry: 'DK',
     },
     geo: {
       '@type': 'GeoCoordinates',
-      latitude: 55.685,
-      longitude: 12.5791,
+      latitude: 55.6852905,
+      longitude: 12.5798452,
     },
     aggregateRating: {
       '@type': 'AggregateRating',

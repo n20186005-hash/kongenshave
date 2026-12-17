@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "The King's Garden (Kongens Have), Copenhagen — Free Royal Garden, Opening Hours & Visitor Guide",
-    "description": "Plan your visit to The King's Garden (Kongens Have) in Copenhagen — Denmark's oldest royal garden. Free admission, opening hours, how to get there, Rosenborg Castle tips, picnic spots & stunning photos."
+    "title": "King’s Garden Copenhagen (Kongens Have) | Gates & Hours",
+    "description": "Find the free King’s Garden in Copenhagen, walk from Nørreport to the Gothersgade gate and check when you need a separate ticket for Rosenborg Castle."
   },
   "header": {
     "siteName": "The King's Garden",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "title": "The King's Garden",
-    "subtitle": "Copenhagen's Oldest Royal Garden & Hans Christian Andersen's Fairytale Escape",
+    "subtitle": "Kongens Have in Copenhagen · Free garden entry, seasonal hours",
     "rating": "4.6(13,430)",
     "reviewCount": "13,430 reviews",
     "hours": "Seasonal opening hours",
@@ -25,23 +25,21 @@
   },
   "intro": {
     "title": "Discover The King's Garden",
-    "description": "Honestly, the first time you walk into The King's Garden, you might think you've stepped into a Hans Christian Andersen fairytale. I arrived on a May morning, the air filled with the scent of freshly cut grass and delicate rose perfume. Sunlight filtered through the linden branches, casting dappled shadows on the ground, and the cube-shaped hedges stood like green building blocks, neatly lined along the avenue.\n\nWalking down the linden avenue, you can see the copper-green spire of Rosenborg Castle glinting in the sun from afar. The moat water is crystal clear, with several white swans swimming leisurely, occasionally dipping their heads to preen their feathers. The lawns are already busy: people spread checkered blankets for picnics, others lie in the sun, and a few children chase butterflies, their laughter as clear as wind chimes.\n\nWhat touches me most about The King's Garden is its unpretentious warmth. There are no stern guards, no expensive tickets. You can just sit on any bench, watch the clouds drift by, and listen to the wind rustle through the leaves.",
+    "description": "In Copenhagen, the King’s Garden and Kongens Have are the same park. Choose your destination before leaving Nørreport. For a walk under the lime trees, follow Gothersgade. For a timed visit to the Crown Jewels, take Øster Voldgade straight to the castle entrance.",
     "visitGuide": {
-      "title": "Visit Tips",
+      "title": "Visiting the garden",
       "items": [
-        "Recommended to visit before 9 AM or after 4 PM to avoid tour groups",
-        "The King's Garden is free; Rosenborg Castle requires admission",
-        "Roses bloom in summer; June-August is the best viewing period",
-        "Bring your own food for a relaxing picnic on the lawn"
+        "Do I need a ticket? Entry to the lawns and avenues is free, even if you plan to photograph Rosenborg from outside.",
+        "Which gate is near Nyhavn? Walk via Kongens Nytorv along Gothersgade to the corner of Kronprinsessegade.",
+        "Can I walk here at 6 pm? From November through February the gates close at 5 pm. In summer, May through August, they stay open until 10 pm."
       ]
     },
     "alsoKnownAs": {
-      "title": "Highlights",
+      "title": "Visiting Rosenborg",
       "items": [
-        "Denmark's oldest royal garden with 400 years of history",
-        "Rosenborg Castle & Royal Treasury",
-        "Nordic Renaissance landscape masterpiece",
-        "Hans Christian Andersen's fairytale inspiration"
+        "Where do I show my ticket? Head to Øster Voldgade 4A and follow the signs to the castle entrance.",
+        "Does an open garden mean the castle is open? The museum has its own calendar. Check your date before planning the walk.",
+        "What does the ten-minute interval mean? It spaces out arrival times. Your ticket gives the time to enter, not a ten-minute limit on your visit."
       ]
     }
   },
@@ -51,7 +49,7 @@
       {
         "id": "history",
         "title": "400 Years of Royal History",
-        "content": "This garden full of laughter today has over 400 years of royal history. In 1606, the ambitious Danish King Christian IV ordered its construction. Originally, it was just a royal hunting ground and vegetable garden, providing fresh produce for the palace. In 1634, Rosenborg Castle was built in the center of the garden, making it the royal summer residence, accessible only to nobles and the royal family.\n\nAt the end of the 18th century, with the spread of democratic ideas, The King's Garden opened to the public, becoming Copenhagen's first public park. In the 19th century, the garden underwent major renovations, adding a rose garden, sculptures and avenues, forming the layout we see today."
+        "content": "Christian IV laid out the garden in the early 1600s. Fruit and vegetables from the kitchen garden went to the royal table at Copenhagen Castle. The public has been able to walk here since the 1770s."
       },
       {
         "id": "architecture",
@@ -66,7 +64,7 @@
       {
         "id": "rosenborg",
         "title": "Rosenborg Castle",
-        "content": "Rosenborg Castle is the most striking building in the garden center, built in 1634 as the summer palace of King Christian IV of Denmark. Today, the castle houses the Danish Crown Jewels, the famous Amber Room, and portraits of past monarchs.\n\nRosenborg Castle is open 10:00-17:00 (closed Mondays, open Mondays Jun-Aug). Admission: 140 DKK adults, 70 DKK students, free under 17. We recommend allowing 1-2 hours for your visit."
+        "content": "You can see Rosenborg’s towers from the park. The Crown Jewels are inside the Treasury and require museum admission. Tickets are issued for entry slots ten minutes apart. Book ahead in busy periods, when your preferred time may sell out."
       }
     ]
   },
@@ -82,8 +80,8 @@
     "cityValue": "Copenhagen",
     "googleRating": "Google Rating",
     "phone": "Phone",
-    "address": "Address",
-    "addressValue": "Øster Voldgade 4A, 1307 København, Denmark"
+    "address": "Garden entrance",
+    "addressValue": "Gothersgade × Kronprinsessegade, København"
   },
   "hours": {
     "title": "Opening Hours",
@@ -94,7 +92,7 @@
     "shoulder": "March, April, September and October",
     "shoulderTime": "Mar/Oct 07:00–19:00* · Apr/Sep 07:00–21:00",
     "rosenborg": "Rosenborg Castle",
-    "rosenborgTime": "10:00-17:00 (closed Mondays, open Mondays Jun-Aug)",
+    "rosenborgTime": "Separate museum calendar. Check your date and entry time.",
     "tip": "*March and October hours change with the switch between standard time and daylight saving time. Check the official timetable before visiting.",
     "source": "Official garden timetable"
   },
@@ -104,48 +102,51 @@
     "gardenPrice": "Free admission, no ticket required",
     "rosenborg": "Rosenborg Castle (including Royal Treasury)",
     "adults": "Adults",
-    "adultsPrice": "140 DKK",
+    "adultsPrice": "140 DKK online / 150 DKK at the door",
     "students": "Students",
-    "studentsPrice": "70 DKK",
-    "under17": "Under 17",
+    "studentsPrice": "100 DKK",
+    "under17": "Under 18",
     "under17Price": "Free",
     "card": "Copenhagen Card",
-    "cardPrice": "~399 DKK/24 hours, includes free entry to Rosenborg Castle and public transport"
+    "cardPrice": "Show the app’s QR code at the ticket desk to collect a museum ticket. Cardholders cannot reserve a time slot online.",
+    "official": "Official Rosenborg hours and tickets"
   },
   "transport": {
     "title": "How to Get Here",
     "metro": "Metro (Most Recommended)",
-    "metroDesc": "Take Metro Line M2 from Terminal 3 (T3) of the airport, directly to Nørreport Station (approx. 15 minutes). Exit 5 and walk 5 minutes to the main entrance. Ticket: 36 DKK (3-zone ticket), operates 24/7.",
+    "metroDesc": "Both M1 and M2 stop at Nørreport. For the garden, look for signs to Gothersgade.",
     "train": "Train",
-    "trainDesc": "Take the DSB regional train from the underground train station at T3, directly to Copenhagen Central Station in 13 minutes. Walk 10 minutes or transfer to bus 1A/2A. Ticket: 36 DKK.",
+    "trainDesc": "If you arrive by regional train, check whether it stops at Nørreport before changing at København H.",
     "bus": "Bus 5C",
-    "busDesc": "Take bus 5C from the bus stop outside T3, directly to Nørreport Station in approx. 35 minutes, then walk 5 minutes. Ticket: 36 DKK.",
+    "busDesc": "If taking the 5C, check that your bus serves Nørreport and get off there for the walk along Gothersgade.",
     "taxi": "Taxi",
-    "taxiDesc": "Journey time: approx. 20-25 minutes. Cost: 250-300 DKK during the day, 300-350 DKK at night/weekends. Credit cards accepted.",
+    "taxiDesc": "Give the driver the street corner for the garden or Øster Voldgade 4A for the museum.",
     "rideshare": "Rideshare",
-    "rideshareDesc": "Use Uber or Bolt apps to book a ride. Prices are about 20% lower than taxis, approx. 200-280 DKK.",
+    "rideshareDesc": "Check the drop-off pin before booking. The middle of the park is a walking destination.",
     "fromAirport": "From Copenhagen Airport",
-    "fromAirportDesc": "Take Metro Line M2 directly to Nørreport Station (approx. 15 minutes), or take the regional train or bus 5C. The metro is the fastest option.",
+    "fromAirportDesc": "Take the M2 from Copenhagen Airport to Nørreport. At street level, look for Gothersgade towards the city centre.",
     "fromStation": "From Copenhagen Central Station",
-    "fromStationDesc": "Take Metro Line 2 or 6 to Nørreport Station, walk 5 minutes from the exit.",
+    "fromStationDesc": "From København H, take an S-train stopping at Nørreport. Check the platform display for the next departure.",
     "fromNyhavn": "From Nyhavn",
-    "fromNyhavnDesc": "15-minute walk north along Gothersgade Street, enjoy colorful historic houses along the way.",
+    "fromNyhavnDesc": "Cross Kongens Nytorv and follow Gothersgade to Kronprinsessegade. The park gate is at the junction.",
     "cycling": "Cycling",
-    "cyclingDesc": "Copenhagen is bike-friendly, multiple bike parking spots near the garden, ~30 DKK/hour for single ride."
+    "cyclingDesc": "Park your bike outside the gate and explore the avenues on foot."
   },
   "route": {
     "title": "Recommended Route",
-    "overview": "Recommended to visit around 9 AM. Start from the main entrance, walk down the linden avenue to Rosenborg Castle, visit the rose garden, then walk along the moat to feed swans, and finally have a picnic on the lawn. The whole tour takes about 2-3 hours, add 1-2 hours if visiting Rosenborg Castle.",
+    "overview": "For a short walk, follow the avenue to a view of Rosenborg and return to Gothersgade. If you have a castle ticket, start at the museum and save the garden for afterwards.",
     "steps": [
-      "Exit Nørreport Station through Exit 5, cross the street and enter the main entrance of The King's Garden. The first thing you'll see is the neatly trimmed linden avenue",
-      "Walk down the linden avenue, and in the middle of the avenue you'll see the bronze statue of Christian IV, the builder of The King's Garden",
-      "Continue forward to the square in front of Rosenborg Castle, which is the best spot to take a full view of the castle",
-      "Enter the rose garden from the left side of the square, admire over 100 different varieties of roses. June-August is the best viewing period",
-      "Walk around to the back of Rosenborg Castle and stroll along the moat, where you can see swans and ducks. Remember to bring some bread crumbs to feed them",
-      "Walk to the children's playground in the northeast corner of the garden, which has vintage wooden play equipment, perfect for families with kids",
-      "Find a sunny lawn, spread a blanket, and enjoy a leisurely picnic",
-      "Finally, exit through the west gate of the garden, and walk 5 minutes to the Round Tower to continue your Copenhagen tour"
-    ]
+      "At Nørreport, find Gothersgade and walk towards Kongens Nytorv, away from the lakes.",
+      "Keep the garden railings on your left until you reach Kronprinsessegade.",
+      "Enter at the corner and take the tree-lined avenue into the garden.",
+      "Look between the trees for Rosenborg’s green spires. Follow the paths towards the castle for a clearer view.",
+      "Stop on the garden side of the moat for a photo. You can turn back here without entering the museum.",
+      "For a longer walk, follow the paths past the flower beds and look for the statue of Hans Christian Andersen.",
+      "Head towards the Kronprinsessegade side for a break on the lawn.",
+      "Leave at Dronningens Tværgade for the city streets, or return to the Gothersgade gate and retrace your steps to Nørreport."
+    ],
+    "picnic": "Picnic spots in the garden",
+    "guide": "Rosenborg Castle visitor guide"
   },
   "photoSpots": {
     "title": "Photo Spots",
@@ -201,7 +202,22 @@
     "previousPhoto": "Previous photo",
     "nextPhoto": "Next photo",
     "closePhoto": "Close photo",
-    "photoAlt": {"1": "King’s Garden panorama", "2": "Rosenborg Castle and the moat", "3": "Linden avenue", "4": "Rose garden", "5": "Swans in the moat", "6": "Spring cherry blossoms", "7": "Garden in summer", "8": "Autumn foliage", "9": "Rosenborg Castle", "10": "Garden path", "11": "Sunny afternoon", "12": "Night lighting", "13": "Relaxing on the lawn", "14": "Winter snow"},
+    "photoAlt": {
+      "1": "King’s Garden panorama",
+      "2": "Rosenborg Castle and the moat",
+      "3": "Linden avenue",
+      "4": "Rose garden",
+      "5": "Swans in the moat",
+      "6": "Spring cherry blossoms",
+      "7": "Garden in summer",
+      "8": "Autumn foliage",
+      "9": "Rosenborg Castle",
+      "10": "Garden path",
+      "11": "Sunny afternoon",
+      "12": "Night lighting",
+      "13": "Relaxing on the lawn",
+      "14": "Winter snow"
+    },
     "title": "Photo Gallery",
     "subtitle": "The King's Garden Through the Seasons",
     "captions": [
@@ -249,7 +265,7 @@
   },
   "mapSection": {
     "title": "How to Get Here",
-    "subtitle": "Øster Voldgade 4A, 1307 København, Denmark",
+    "subtitle": "Gothersgade × Kronprinsessegade, København",
     "openMaps": "View on Google Maps"
   },
   "footer": {
