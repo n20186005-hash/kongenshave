@@ -97,6 +97,9 @@ export default async function HomePage({
         <Reviews />
         <MapEmbed />
         <div id="nearby" className="section-padding mx-auto max-w-5xl scroll-mt-16">
+          <a className="mb-6 block rounded-xl bg-nature-800 px-5 py-4 font-semibold text-white underline" href={(locale === 'en' ? '' : '/' + locale) + '/nearby/copenhagen-travel-map'}>
+            {{"en":"King’s Garden map • Five ways to explore Copenhagen","zh":"国王花园地图 · 五条路线看哥本哈根","de":"Kongens Have und Kopenhagen auf fünf Routen","da":"Kongens Have på kortet • Fem ture i København"}[locale]} →
+          </a>
           <NearbyPlaces locale={locale} heading={copy[locale].nearby} list={places.slice(0, 6)} showAll />
         </div>
       </main>

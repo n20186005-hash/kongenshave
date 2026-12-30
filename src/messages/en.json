@@ -284,8 +284,10 @@
     "disclaimer": "This website is an independent third-party tourist information project. We are not affiliated with the local government or any other official institutions."
   },
   "privacy": {
+    "partnerHeading": "Klook affiliate links",
+    "partnerText": "After you click the sponsored link, your browser sends our partner and ad identifiers (aid and aff_adid) to Klook. Klook may process your IP address and browser details and use third-party cookies to attribute bookings. Our cookie settings do not control Klook.",
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: April 2026",
+    "lastUpdated": "Last updated: December 2026",
     "sections": [
       {
         "heading": "1. Information Collection",
@@ -293,11 +295,11 @@
       },
       {
         "heading": "2. Use of Information",
-        "content": "The information we collect is used solely to provide, maintain, and improve our services, and to communicate with you. We do not sell or share your personal information with third parties for marketing purposes."
+        "content": "We use information to run and improve the site and respond to enquiries. We do not sell personal data. Bookings via sponsored links may earn us a commission."
       },
       {
         "heading": "3. Cookies and Tracking",
-        "content": "We use cookies and similar tracking technologies to track the activity on our website and hold certain information. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent."
+        "content": "Cookies or browser storage may save language and theme settings. The map loads no Klook tracking on opening. Manage cookies in your browser."
       },
       {
         "heading": "4. Data Security",

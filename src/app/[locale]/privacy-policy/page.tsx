@@ -67,6 +67,11 @@ function PrivacyContent() {
               </p>
             </div>
           ))}
+          <section id="klook">
+            <h2 className="font-display text-xl font-semibold mb-3">{t('partnerHeading')}</h2>
+            <p className="leading-relaxed">{t('partnerText')}</p>
+            <a className="underline" href="https://www.klook.com/en-SG/policy/" rel="noreferrer">Klook · {t('title')} ↗</a>
+          </section>
         </div>
       </div>
     </div>

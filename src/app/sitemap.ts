@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority,
       });
     }
-    for (const path of ['/nearby', ...places.map(placePath), '/nearby/david-collection/islamic-art']) {
+    for (const path of ['/nearby', '/nearby/copenhagen-travel-map', ...places.map(placePath), '/nearby/david-collection/islamic-art']) {
       const { canonical, languages } = nearbyAlternates(locale, path);
       entries.push({ url: canonical, alternates: { languages } });
     }

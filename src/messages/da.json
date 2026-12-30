@@ -284,8 +284,10 @@
     "disclaimer": "Dette website er et uafhængigt turistinformationsprojekt fra tredjepart. Vi er ikke tilknyttet den lokale regering eller andre officielle institutioner."
   },
   "privacy": {
+    "partnerHeading": "Partnerlinks til Klook",
+    "partnerText": "Når du klikker på reklamelinket, sender browseren vores partner- og annonce-id (aid og aff_adid) til Klook. Klook kan behandle din IP-adresse og browseroplysninger og bruge tredjepartscookies til at knytte bookinger til linket. Vores cookieindstillinger gælder ikke hos Klook.",
     "title": "Privatlivspolitik",
-    "lastUpdated": "Sidst opdateret: april 2026",
+    "lastUpdated": "Sidst opdateret: december 2026",
     "sections": [
       {
         "heading": "1. Indsamling af oplysninger",
@@ -293,11 +295,11 @@
       },
       {
         "heading": "2. Brug af oplysninger",
-        "content": "De oplysninger vi indsamler bruges udelukkende til at levere, vedligeholde og forbedre vores tjenester samt til at kommunikere med dig. Vi sælger eller deler ikke dine personlige oplysninger med tredjeparter til marketingformål."
+        "content": "Vi bruger oplysninger til at drive og forbedre siden og besvare henvendelser. Vi sælger ikke dine personoplysninger. Vi kan modtage provision ved booking via reklamelinks."
       },
       {
         "heading": "3. Cookies og sporing",
-        "content": "Vi bruger cookies og lignende sporingsteknologier til at følge aktivitet på vores website og gemme visse oplysninger. Du kan instruere din browser til at afvise alle cookies eller til at angive, når en cookie sendes."
+        "content": "Sprog og visning kan gemmes i cookies eller i browseren. Kortet indlæser ikke sporing fra Klook, når du åbner det. Administrér cookies i browseren."
       },
       {
         "heading": "4. Datasikkerhed",

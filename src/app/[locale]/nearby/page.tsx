@@ -45,6 +45,9 @@ export default async function NearbyPage({ params }: Props) {
           </div>
         </div>
         <div className="mx-auto max-w-5xl space-y-12 px-6 py-12">
+          <a className="mb-6 block rounded-xl bg-nature-800 px-5 py-4 font-semibold text-white underline" href={localizedPath(locale, '/nearby/copenhagen-travel-map')}>
+            {{"en":"King’s Garden map • Five ways to explore Copenhagen","zh":"国王花园地图 · 五条路线看哥本哈根","de":"Kongens Have und Kopenhagen auf fünf Routen","da":"Kongens Have på kortet • Fem ture i København"}[locale]} →
+          </a>
           {areas.map((area) => (
             <NearbyPlaces key={area} locale={locale} heading={t.areas[area]} list={places.filter((place) => place.area === area)} />
           ))}

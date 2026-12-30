@@ -284,8 +284,10 @@
     "disclaimer": "Diese Website ist ein unabhängiges touristisches Informationsprojekt Dritter. Wir sind weder mit der lokalen Regierung noch mit anderen offiziellen Institutionen verbunden."
   },
   "privacy": {
+    "partnerHeading": "Partnerlinks zu Klook",
+    "partnerText": "Beim Klick auf den Werbelink übermittelt der Browser unsere Partner- und Anzeigenkennungen (aid und aff_adid) an Klook. Klook kann IP-Adresse und Browserdaten verarbeiten und Cookies von Drittanbietern zur Zuordnung von Buchungen einsetzen. Unsere Cookie-Einstellungen gelten nicht für Klook.",
     "title": "Datenschutzerklärung",
-    "lastUpdated": "Zuletzt aktualisiert: April 2026",
+    "lastUpdated": "Zuletzt aktualisiert: Dezember 2026",
     "sections": [
       {
         "heading": "1. Datenerfassung",
@@ -293,11 +295,11 @@
       },
       {
         "heading": "2. Verwendung der Daten",
-        "content": "Die von uns erfassten Daten dienen ausschließlich der Bereitstellung, Wartung und Verbesserung unserer Dienste sowie der Kommunikation mit Ihnen. Wir verkaufen oder teilen Ihre personenbezogenen Daten nicht zu Marketingzwecken mit Dritten."
+        "content": "Wir nutzen Daten zum Betrieb und zur Verbesserung der Website und zur Beantwortung von Anfragen. Wir verkaufen keine personenbezogenen Daten. Bei Buchungen über Werbelinks können wir eine Provision erhalten."
       },
       {
         "heading": "3. Cookies und Tracking",
-        "content": "Wir verwenden Cookies und ähnliche Tracking-Technologien, um die Aktivität auf unserer Website zu verfolgen und bestimmte Informationen zu speichern. Sie können Ihren Browser anweisen, alle Cookies abzulehnen oder anzuzeigen, wenn ein Cookie gesendet wird."
+        "content": "Sprache und Darstellung können in Cookies oder im Browserspeicher hinterlegt werden. Beim Öffnen der Karte wird kein Klook-Tracking geladen. Cookies lassen sich im Browser verwalten."
       },
       {
         "heading": "4. Datensicherheit",
